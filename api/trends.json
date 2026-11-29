@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T01:32:41.690550+08:00",
-  "total_titles_processed": 314,
+  "generated_at": "2026-11-30T07:52:00.201496+08:00",
+  "total_titles_processed": 456,
   "failed_sources": [],
   "trends": [
     {
@@ -8,22 +8,22 @@
       "match_count": 2,
       "titles": [
         {
-          "title": "美股科技股暗盘多数拉升",
-          "url": "https://www.toutiao.com/trending/7713602971811974682/",
-          "source": "今日头条",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时32分"
-        },
-        {
           "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
           "url": "https://wallstreetcn.com/articles/3786929",
           "source": "华尔街见闻",
           "ranks": [
             8
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[01时32分 ~ 07时52分]"
+        },
+        {
+          "title": "美股科技股暗盘多数拉升",
+          "url": "https://www.toutiao.com/trending/7713602971811974682/",
+          "source": "今日头条",
+          "ranks": [
+            7
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -43,8 +43,8 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时32分"
+          "appearance_count": 3,
+          "time_info": "[01时32分 ~ 07时52分]"
         }
       ]
     },
@@ -60,8 +60,8 @@
             5
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时32分"
+          "appearance_count": 3,
+          "time_info": "[01时32分 ~ 07时52分]"
         }
       ]
     },
@@ -74,11 +74,12 @@
           "url": "https://www.cls.cn/detail/2547251",
           "source": "财联社热门",
           "ranks": [
-            6
+            6,
+            8
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时32分"
+          "appearance_count": 3,
+          "time_info": "[01时32分 ~ 07时52分]"
         }
       ]
     },
@@ -91,11 +92,12 @@
           "url": "https://www.cls.cn/detail/2547321",
           "source": "财联社热门",
           "ranks": [
-            9
+            9,
+            11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时32分"
+          "appearance_count": 3,
+          "time_info": "[01时32分 ~ 07时52分]"
         }
       ]
     }
