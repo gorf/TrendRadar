@@ -1,89 +1,57 @@
 {
-  "generated_at": "2026-11-29T16:29:07.681019+08:00",
-  "total_titles_processed": 663,
+  "generated_at": "2026-11-30T01:32:41.690550+08:00",
+  "total_titles_processed": 314,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 5,
+      "match_count": 2,
       "titles": [
         {
-          "title": "【早报】国常会：加力发挥“国家队”稳市作用；深夜，美股存储股全线大爆发；黄金、白银，同步反弹",
-          "url": "https://www.cls.cn/detail/2547143",
-          "source": "财联社热门",
+          "title": "美股科技股暗盘多数拉升",
+          "url": "https://www.toutiao.com/trending/7713602971811974682/",
+          "source": "今日头条",
           "ranks": [
-            1,
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时10分 ~ 16时29分]"
-        },
-        {
-          "title": "美股收盘：AI交易强势反弹 纳指涨超2% Anthropic涨近11%",
-          "url": "https://www.cls.cn/detail/2547125",
-          "source": "财联社热门",
-          "ranks": [
-            3,
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时10分 ~ 16时29分]"
-        },
-        {
-          "title": "特朗普拯救黄仁勋，也救了美股！高盛交易员感叹“全市场命运系于一人，这是好事还是坏事，管他呢！”",
-          "url": "https://wallstreetcn.com/articles/3786888",
-          "source": "华尔街见闻",
-          "ranks": [
-            3,
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时10分 ~ 08时19分]"
-        },
-        {
-          "title": "反弹的风吹到美股科技板块 巴西ETF盘前涨超14% | 今夜看点",
-          "url": "https://www.cls.cn/detail/2547015",
-          "source": "财联社热门",
-          "ranks": [
-            10,
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时10分 ~ 08时19分]"
-        },
-        {
-          "title": "美股三大指数全线收涨：存储概念爆发，中概股普遍上扬",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34580217",
-          "source": "澎湃新闻",
-          "ranks": [
-            17
+            7
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "02时10分"
+          "time_info": "01时32分"
+        },
+        {
+          "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
+          "url": "https://wallstreetcn.com/articles/3786929",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时32分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "证监会",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "周末要闻汇总：事关资本市场，国务院、央行、证监会最新部署来了",
+          "url": "https://www.cls.cn/detail/2547429",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时32分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek",
-      "match_count": 3,
+      "match_count": 1,
       "titles": [
-        {
-          "title": "怎么看 DeepSeek 将多个核心算子优化至华为昇腾 950 的硬件极限，这对国产算力意味着什么？",
-          "url": "https://www.zhihu.com/question/2110027159284863346",
-          "source": "知乎",
-          "ranks": [
-            1,
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时10分 ~ 08时19分]"
-        },
         {
           "title": "吧友被DeepSeek封禁100年",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370551&amp;topic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4",
@@ -92,86 +60,8 @@
             5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[16时28分 ~ 16时29分]"
-        },
-        {
-          "title": "病毒吧曝假deepseek藏银狐木马",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370146&amp;topic_name=%E7%97%85%E6%AF%92%E5%90%A7%E6%9B%9D%E5%81%87deepseek%E8%97%8F%E9%93%B6%E7%8B%90%E6%9C%A8%E9%A9%AC",
-          "source": "贴吧",
-          "ranks": [
-            30
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时10分 ~ 08时19分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "黄金价格最新预测",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E9%87%91%E4%BB%B7%E6%A0%BC%E6%9C%80%E6%96%B0%E9%A2%84%E6%B5%8B%23&t=31&band_rank=29&Refer=top",
-          "source": "微博",
-          "ranks": [
-            29
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[16时28分 ~ 16时29分]"
-        },
-        {
-          "title": "重回3600美元！国际金价三周来首次周线上涨，多家华尔街投行看多2027年",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34583076",
-          "source": "澎湃新闻",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
           "appearance_count": 1,
-          "time_info": "02时10分"
-        },
-        {
-          "title": "国际金价大幅上涨重返3650美元",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34581237",
-          "source": "澎湃新闻",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时10分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "证监会",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "*ST瑞茂：收到证监会立案告知书",
-          "url": "https://flash.jin10.com/detail/20261129153450205800",
-          "source": "金十数据",
-          "ranks": [
-            13
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "16时29分"
-        },
-        {
-          "title": "证监会严肃查处南京路宝宝总",
-          "url": "https://s.weibo.com/weibo?q=%23%E8%AF%81%E7%9B%91%E4%BC%9A%E4%B8%A5%E8%82%83%E6%9F%A5%E5%A4%84%E5%8D%97%E4%BA%AC%E8%B7%AF%E5%AE%9D%E5%AE%9D%E6%80%BB%23&t=31&band_rank=20&Refer=top",
-          "source": "微博",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时19分"
+          "time_info": "01时32分"
         }
       ]
     },
@@ -184,13 +74,11 @@
           "url": "https://www.cls.cn/detail/2547251",
           "source": "财联社热门",
           "ranks": [
-            5,
-            4,
             6
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时10分 ~ 16时29分]"
+          "appearance_count": 1,
+          "time_info": "01时32分"
         }
       ]
     },
@@ -206,25 +94,8 @@
             9
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[16时28分 ~ 16时29分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "美存储芯片与光通信领涨，纳指涨2.3%，金银铜齐涨，美债跌，原油冲高转跌",
-          "url": "https://wallstreetcn.com/articles/3786838",
-          "source": "华尔街见闻",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
           "appearance_count": 1,
-          "time_info": "02时10分"
+          "time_info": "01时32分"
         }
       ]
     }
