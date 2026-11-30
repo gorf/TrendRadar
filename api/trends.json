@@ -1,8 +1,47 @@
 {
-  "generated_at": "2026-11-30T15:22:00.638076+08:00",
-  "total_titles_processed": 703,
+  "generated_at": "2026-12-01T05:01:36.415240+08:00",
+  "total_titles_processed": 315,
   "failed_sources": [],
   "trends": [
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "OpenAI提议为超级智能设定共同限制，要求安全措施先行",
+          "url": "https://flash.jin10.com/detail/20261201035719736800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时01分"
+        },
+        {
+          "title": "OpenAI：进展应要求提供充分保障措施的证明。 人们必须继续掌控未来。 提出相关原则，其中包括应对超级智能相对于人类的智能程度设定不断演进的限制。 我们宁愿永远不构建超级智能，也不愿以放弃人类对自身未来控制权的方式构建它。 提议在超越连续的能力阈值之前，应要求证明已具备充分的保障措施。",
+          "url": "https://wallstreetcn.com/livenews/3208152",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            29
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时01分"
+        },
+        {
+          "title": "OpenAI总裁Brockman布罗克曼：应限制人工智能（AI）的智能水平相对于人类的程度。",
+          "url": "https://wallstreetcn.com/livenews/3208151",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            30
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时01分"
+        }
+      ]
+    },
     {
       "keyword_group": "DeepSeek",
       "match_count": 2,
@@ -12,109 +51,22 @@
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370551&amp;topic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4",
           "source": "贴吧",
           "ranks": [
-            5,
-            8
+            10
           ],
           "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[01时32分 ~ 15时22分]"
-        },
-        {
-          "title": "DeepSeek刷新纪录！中国大模型周调用量是海外模型9倍",
-          "url": "https://wallstreetcn.com/livenews/3207692",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            13
-          ],
-          "is_new": true,
           "appearance_count": 1,
-          "time_info": "15时22分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "马斯克最新爆料：谷歌意向租用SpaceX更多算力 GPU平均租赁价格呈上行趋势",
-          "url": "https://www.cls.cn/detail/2547251",
-          "source": "财联社热门",
-          "ranks": [
-            6,
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时32分 ~ 07时52分]"
+          "time_info": "05时01分"
         },
         {
-          "title": "怎么看谷歌 Play 将在 2027 年 3 月起向全球公布开发者的住址和电话？",
-          "url": "https://www.zhihu.com/question/2109616246459311330",
+          "title": "竞猜：DeepSeek V4.1 Pro 的参数和能力会不会超过 Kimi K3？甚至其它更牛的模型？",
+          "url": "https://www.zhihu.com/question/2093374650101274367",
           "source": "知乎",
           "ranks": [
-            14
+            15
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[15时21分 ~ 15时22分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "chatgpt openai",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "【早报】苏州光通信产业基地二期启动，总投资150亿元；OpenAI起诉苹果窃密",
-          "url": "https://www.cls.cn/detail/2547321",
-          "source": "财联社热门",
-          "ranks": [
-            9,
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时32分 ~ 07时52分]"
-        },
-        {
-          "title": "网传 RSA 已被 OpenAI 与 Anthropic 攻破，该传闻可信度如何？",
-          "url": "https://www.zhihu.com/question/2109395585832858299",
-          "source": "知乎",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[15时21分 ~ 15时22分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "金十图示：2026年11月30日（周一）上海金午盘价为783.84元/克，较国际金价(783.21元/克)，高0.63元/克",
-          "url": "https://flash.jin10.com/detail/20261130150816331800",
-          "source": "金十数据",
-          "ranks": [
-            5
-          ],
-          "is_new": true,
           "appearance_count": 1,
-          "time_info": "15时22分"
-        },
-        {
-          "title": "金价结束两周连跌，下个接力的会是谁？",
-          "url": "https://flash.jin10.com/detail/20261130150218571800",
-          "source": "金十数据",
-          "ranks": [
-            14
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时22分"
+          "time_info": "05时01分"
         }
       ]
     },
@@ -123,43 +75,77 @@
       "match_count": 2,
       "titles": [
         {
-          "title": "美股抄底力量消失了？散户11月个股净卖出创疫情以来最差纪录",
-          "url": "https://wallstreetcn.com/articles/3786929",
+          "title": "全球股市强势延续，美股存储走高，闪迪大涨10%，油涨金跌",
+          "url": "https://wallstreetcn.com/articles/3786985",
           "source": "华尔街见闻",
           "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时32分 ~ 07时52分]"
-        },
-        {
-          "title": "美股科技股暗盘多数拉升",
-          "url": "https://www.toutiao.com/trending/7713602971811974682/",
-          "source": "今日头条",
-          "ranks": [
-            7
+            3
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "01时32分"
+          "time_info": "05时01分"
+        },
+        {
+          "title": "美股存储股高开高走 闪迪涨超10%",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%AD%98%E5%82%A8%E8%82%A1%E9%AB%98%E5%BC%80%E9%AB%98%E8%B5%B0+%E9%97%AA%E8%BF%AA%E6%B6%A8%E8%B6%8510%25",
+          "source": "百度热搜",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时01分"
         }
       ]
     },
     {
-      "keyword_group": "证监会",
+      "keyword_group": "谷歌 google gemini",
       "match_count": 1,
       "titles": [
         {
-          "title": "周末要闻汇总：事关资本市场，国务院、央行、证监会最新部署来了",
-          "url": "https://www.cls.cn/detail/2547429",
-          "source": "财联社热门",
+          "title": "gemini 新用户黑五优惠开始了吗？",
+          "url": "https://www.zhihu.com/question/2109717560790889537",
+          "source": "知乎",
           "ranks": [
-            1
+            16
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时32分 ~ 07时52分]"
+          "appearance_count": 1,
+          "time_info": "05时01分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "10年期美债收益率在11月份大致持稳，可比实际收益率累涨超18个基点",
+          "url": "https://wallstreetcn.com/livenews/3208175",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时01分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美元",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "美元指数在11月涨超2.4%，月度收官日创去年3月以来最高",
+          "url": "https://wallstreetcn.com/livenews/3208173",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时01分"
         }
       ]
     }
