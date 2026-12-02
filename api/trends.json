@@ -1,195 +1,89 @@
 {
-  "generated_at": "2026-12-01T17:53:48.807464+08:00",
-  "total_titles_processed": 587,
+  "generated_at": "2026-12-02T15:44:12.301318+08:00",
+  "total_titles_processed": 314,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "chatgpt openai",
-      "match_count": 6,
+      "keyword_group": "DeepSeek",
+      "match_count": 2,
       "titles": [
         {
-          "title": "新闻蒸馏器｜两巨头同日提出给AI“踩刹车”：Anthropic推迟训练，OpenAI主张设限",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34597691",
-          "source": "澎湃新闻",
-          "ranks": [
-            8
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时53分"
-        },
-        {
-          "title": "与OpenAI大战升级！苹果称跳槽高管窃取至少481项商业机密",
-          "url": "https://www.cls.cn/detail/2549136",
-          "source": "财联社热门",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时53分"
-        },
-        {
-          "title": "ChatGPT发布四周年",
-          "url": "https://search.bilibili.com/all?keyword=ChatGPT%E5%8F%91%E5%B8%83%E5%9B%9B%E5%91%A8%E5%B9%B4",
+          "title": "DeepSeek为什么坚持国产化",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E4%B8%BA%E4%BB%80%E4%B9%88%E5%9D%9A%E6%8C%81%E5%9B%BD%E4%BA%A7%E5%8C%96",
           "source": "bilibili 热搜",
           "ranks": [
-            11
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时53分"
-        },
-        {
-          "title": "OpenAI提议为超级智能设定共同限制，要求安全措施先行",
-          "url": "https://flash.jin10.com/detail/20261201035719736800",
-          "source": "金十数据",
-          "ranks": [
-            24
+            4
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时01分"
+          "appearance_count": 2,
+          "time_info": "[15时43分 ~ 15时44分]"
         },
-        {
-          "title": "OpenAI：进展应要求提供充分保障措施的证明。 人们必须继续掌控未来。 提出相关原则，其中包括应对超级智能相对于人类的智能程度设定不断演进的限制。 我们宁愿永远不构建超级智能，也不愿以放弃人类对自身未来控制权的方式构建它。 提议在超越连续的能力阈值之前，应要求证明已具备充分的保障措施。",
-          "url": "https://wallstreetcn.com/livenews/3208152",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            29
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时01分"
-        },
-        {
-          "title": "OpenAI总裁Brockman布罗克曼：应限制人工智能（AI）的智能水平相对于人类的程度。",
-          "url": "https://wallstreetcn.com/livenews/3208151",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            30
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时01分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek",
-      "match_count": 4,
-      "titles": [
         {
           "title": "吧友被DeepSeek封禁100年",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28370551&amp;topic_name=%E5%90%A7%E5%8F%8B%E8%A2%ABDeepSeek%E5%B0%81%E7%A6%81100%E5%B9%B4",
           "source": "贴吧",
           "ranks": [
-            10,
-            15
+            21
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[05时01分 ~ 17时53分]"
-        },
+          "time_info": "[15时43分 ~ 15时44分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 2,
+      "titles": [
         {
-          "title": "算力告急，腾讯、阿里、字节、DeepSeek，密集出招",
-          "url": "https://wallstreetcn.com/livenews/3208516",
-          "source": "华尔街见闻-快讯",
+          "title": "英伟达三连涨！标普三连涨，VIX跌破20，10年期美债收益率大涨重返5%，原油大涨",
+          "url": "https://wallstreetcn.com/articles/3787069",
+          "source": "华尔街见闻",
           "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时53分"
-        },
-        {
-          "title": "报道：DeepSeek正招聘具身方向人才",
-          "url": "https://wallstreetcn.com/livenews/3208501",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时53分"
-        },
-        {
-          "title": "竞猜：DeepSeek V4.1 Pro 的参数和能力会不会超过 Kimi K3？甚至其它更牛的模型？",
-          "url": "https://www.zhihu.com/question/2093374650101274367",
-          "source": "知乎",
-          "ranks": [
-            15
+            2
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时01分"
+          "appearance_count": 2,
+          "time_info": "[15时43分 ~ 15时44分]"
+        },
+        {
+          "title": "美联储加息预期全面引爆！10年期美债收益率重新升破5%",
+          "url": "https://www.cls.cn/detail/2550251",
+          "source": "财联社热门",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时43分 ~ 15时44分]"
         }
       ]
     },
     {
       "keyword_group": "美股",
-      "match_count": 3,
+      "match_count": 2,
       "titles": [
         {
-          "title": "全球股市强势延续，美股存储走高，闪迪大涨10%，油涨金跌",
-          "url": "https://wallstreetcn.com/articles/3786985",
-          "source": "华尔街见闻",
+          "title": "【早报】美国政府，或将入股英伟达；美股存储、光通信板块，全线拉升；原油大涨、黄金下行",
+          "url": "https://www.cls.cn/detail/2550187",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[15时43分 ~ 15时44分]"
+        },
+        {
+          "title": "美股收盘：三大指数集体收涨 英伟达引领AI概念股走高",
+          "url": "https://www.cls.cn/detail/2550170",
+          "source": "财联社热门",
           "ranks": [
             3
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时01分"
-        },
-        {
-          "title": "Anthropic美股盘前跌超3%，此前表示推迟发布下一代AI模型。",
-          "url": "https://wallstreetcn.com/livenews/3208497",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            14
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时53分"
-        },
-        {
-          "title": "美股存储股高开高走 闪迪涨超10%",
-          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%AD%98%E5%82%A8%E8%82%A1%E9%AB%98%E5%BC%80%E9%AB%98%E8%B5%B0+%E9%97%AA%E8%BF%AA%E6%B6%A8%E8%B6%8510%25",
-          "source": "百度热搜",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时01分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "谷歌正式回应封号事件",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E6%AD%A3%E5%BC%8F%E5%9B%9E%E5%BA%94%E5%B0%81%E5%8F%B7%E4%BA%8B%E4%BB%B6",
-          "source": "bilibili 热搜",
-          "ranks": [
-            8
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "17时53分"
-        },
-        {
-          "title": "gemini 新用户黑五优惠开始了吗？",
-          "url": "https://www.zhihu.com/question/2109717560790889537",
-          "source": "知乎",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时01分"
+          "appearance_count": 2,
+          "time_info": "[15时43分 ~ 15时44分]"
         }
       ]
     },
@@ -198,49 +92,15 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%",
-          "url": "https://wallstreetcn.com/articles/3787038",
-          "source": "华尔街见闻",
+          "title": "投行给金价画线，为何时间点比价格更值得琢磨？",
+          "url": "https://flash.jin10.com/detail/20261202150513017800",
+          "source": "金十数据",
           "ranks": [
-            6
+            22
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "17时53分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "10年期美债收益率在11月份大致持稳，可比实际收益率累涨超18个基点",
-          "url": "https://wallstreetcn.com/livenews/3208175",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时01分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美元",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "美元指数在11月涨超2.4%，月度收官日创去年3月以来最高",
-          "url": "https://wallstreetcn.com/livenews/3208173",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时01分"
+          "time_info": "15时44分"
         }
       ]
     }
