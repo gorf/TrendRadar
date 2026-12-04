@@ -1,11 +1,116 @@
 {
-  "generated_at": "2026-12-05T00:45:39.243400+08:00",
-  "total_titles_processed": 310,
+  "generated_at": "2026-12-05T07:43:30.802032+08:00",
+  "total_titles_processed": 449,
   "failed_sources": [],
   "trends": [
     {
+      "keyword_group": "美股",
+      "match_count": 9,
+      "titles": [
+        {
+          "title": "美股下周迈入23小时交易时代 亚洲投资者将迎来哪些变化？",
+          "url": "https://www.cls.cn/detail/2553320",
+          "source": "财联社热门",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
+        },
+        {
+          "title": "一图看懂 | A股、美股进入盘中联动时代！纳斯达克“23小时”交易制下周一开启",
+          "url": "https://www.cls.cn/detail/2552678",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时45分"
+        },
+        {
+          "title": "纳指ETF收跌超2.6%，与新兴市场ETF领跌美股大类资产类ETF",
+          "url": "https://wallstreetcn.com/livenews/3210914",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "周五（12月4日），美股行业ETF多数收跌，半导体ETF跌6.05%，全球科技股指数ETF、科技行业ETF至多跌3.82%，网络股指数ETF跌0.7%，医疗业ETF涨1.57%。 标普500指数的11个板块中，信息技术/科技板块跌3.84%——成分股高意公司Coherent跌9.53%、甲骨文跌9.44%跌幅第二大，电信板块跌1.32%，可选消费板块跌1.09%。",
+          "url": "https://wallstreetcn.com/livenews/3210912",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美股收盘：纳指跌超2% 英伟达跌近8%",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E7%BA%B3%E6%8C%87%E8%B7%8C%E8%B6%852%25+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%B7%8C%E8%BF%918%25",
+          "source": "百度热搜",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "美股收盘：AI交易再遭重击 英伟达领衔芯片股大跌 三大指数集体收低",
+          "url": "https://www.cls.cn/detail/2553719",
+          "source": "财联社热门",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "ModExus Solutions股价在美股盘后飙升60%，消息面上据称三星即将以150亿美元将其收购。",
+          "url": "https://flash.jin10.com/detail/20261205051730008800",
+          "source": "金十数据",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "金十图示：2026年12月04日（周五）美股热门股票行情一览（美股收盘）",
+          "url": "https://flash.jin10.com/detail/20261205050553987800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
+        {
+          "title": "金十图示：2026年12月04日（周五）热门中概股行情一览（美股收盘）",
+          "url": "https://flash.jin10.com/detail/20261205050552014800",
+          "source": "金十数据",
+          "ranks": [
+            24
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        }
+      ]
+    },
+    {
       "keyword_group": "chatgpt openai",
-      "match_count": 5,
+      "match_count": 6,
       "titles": [
         {
           "title": "市场消息：OpenAI在新闻机构版权诉讼中的胜诉判决被推翻。",
@@ -34,11 +139,12 @@
           "url": "https://wallstreetcn.com/articles/3787342",
           "source": "华尔街见闻",
           "ranks": [
-            9
+            9,
+            6
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
         },
         {
           "title": "OpenAI：加州政府机构获得ChatGPT企业版，无需支付每用户月度平台费，使用费享五折优惠。",
@@ -50,6 +156,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时45分"
+        },
+        {
+          "title": "怎么看 OpenAI 业绩暴雷不及预期， 2026 Q4 营收比预期低了 20%，连续两月没增长 ？",
+          "url": "https://www.zhihu.com/question/2112231007864803989",
+          "source": "知乎",
+          "ranks": [
+            11
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
         },
         {
           "title": "OpenAI：与加利福尼亚州建立新合作伙伴关系，向加州及地方政府工作人员提供人工智能工具。",
@@ -76,8 +193,8 @@
             2
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
         },
         {
           "title": "证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》征求意见",
@@ -87,8 +204,8 @@
             4
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
         },
         {
           "title": "证监会首次系统立规“老鼠仓”，程序化交易抄算法抄模型也纳入",
@@ -98,8 +215,8 @@
             4
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
         },
         {
           "title": "证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见",
@@ -109,8 +226,8 @@
             12
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
         }
       ]
     },
@@ -123,11 +240,12 @@
           "url": "https://m.thepaper.cn/newsDetail_forward_34608322",
           "source": "澎湃新闻",
           "ranks": [
-            10
+            10,
+            12
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
         },
         {
           "title": "金融监管部门要求“提前退保”不实",
@@ -137,8 +255,8 @@
             11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
         },
         {
           "title": "金融监管部门要求提前退保系谣言",
@@ -148,15 +266,27 @@
             11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
         }
       ]
     },
     {
       "keyword_group": "美债",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
+        {
+          "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
+          "url": "https://wallstreetcn.com/articles/3787395",
+          "source": "华尔街见闻",
+          "ranks": [
+            3,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
+        },
         {
           "title": "非农远逊预期，美债收益率下行，美股科技大跌，英伟达重挫8%，量子计算回撤",
           "url": "https://wallstreetcn.com/articles/3787343",
@@ -169,60 +299,61 @@
           "time_info": "00时45分"
         },
         {
-          "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
-          "url": "https://wallstreetcn.com/articles/3787395",
-          "source": "华尔街见闻",
+          "title": "两年期美债收益率在美国非农日跌约8.2个基点，实际收益率本周涨超15.5个基点",
+          "url": "https://wallstreetcn.com/livenews/3210911",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            3
+            5
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时45分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "一图看懂 | A股、美股进入盘中联动时代！纳斯达克“23小时”交易制下周一开启",
-          "url": "https://www.cls.cn/detail/2552678",
-          "source": "财联社热门",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
-        },
-        {
-          "title": "美股下周迈入23小时交易时代 亚洲投资者将迎来哪些变化？",
-          "url": "https://www.cls.cn/detail/2553320",
-          "source": "财联社热门",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时45分"
+          "time_info": "07时43分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
+        {
+          "title": "DeepSeek 明确高危领域达标模型无充足安全缓冲证据将停止开源，落地难点有哪些？",
+          "url": "https://www.zhihu.com/question/2112152076054688842",
+          "source": "知乎",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "07时43分"
+        },
         {
           "title": "DeepSeek联手华为硬气",
           "url": "https://www.toutiao.com/trending/7714272308736720932/",
           "source": "今日头条",
           "ranks": [
-            20
+            20,
+            30
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[00时45分 ~ 07时43分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "国际金价在非农日涨超1.5%，现货白银本周涨超5.7%",
+          "url": "https://wallstreetcn.com/livenews/3210899",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时45分"
+          "time_info": "07时43分"
         }
       ]
     }
