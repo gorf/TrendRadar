@@ -1,12 +1,34 @@
 {
-  "generated_at": "2026-12-07T05:41:44.935280+08:00",
-  "total_titles_processed": 312,
+  "generated_at": "2026-12-07T11:10:15.109469+08:00",
+  "total_titles_processed": 532,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 4,
+      "match_count": 8,
       "titles": [
+        {
+          "title": "美股12月7日启动23小时交易",
+          "url": "https://www.douyin.com/hot/2784851",
+          "source": "抖音",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时09分 ~ 11时10分]"
+        },
+        {
+          "title": "今天，美股开始“23小时交易”",
+          "url": "https://wallstreetcn.com/articles/3787459",
+          "source": "华尔街见闻",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时09分 ~ 11时10分]"
+        },
         {
           "title": "明起美股要通宵交易了，美股交易与A股将重合3.5小时",
           "url": "https://wallstreetcn.com/livenews/3211117",
@@ -19,6 +41,52 @@
           "time_info": "05时41分"
         },
         {
+          "title": "剑指亚洲市场！美股即将开启23小时交易时代，流动性风险待解",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34639782",
+          "source": "澎湃新闻",
+          "ranks": [
+            20,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[05时41分 ~ 11时10分]"
+        },
+        {
+          "title": "美股步入“不眠时代”：23小时博弈明晨开启，科技巨头将成主战场？",
+          "url": "https://www.cls.cn/detail/2553990",
+          "source": "财联社热门",
+          "ranks": [
+            9,
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[05时41分 ~ 11时10分]"
+        },
+        {
+          "title": "美股23小时交易制度意味什么",
+          "url": "https://www.toutiao.com/trending/7716103043648851519/",
+          "source": "今日头条",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时09分 ~ 11时10分]"
+        },
+        {
+          "title": "美股",
+          "url": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%82%A1&t=31&band_rank=26&Refer=top",
+          "source": "微博",
+          "ranks": [
+            26
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[11时09分 ~ 11时10分]"
+        },
+        {
           "title": "美股将进入23小时交易时代",
           "url": "https://wallstreetcn.com/livenews/3211114",
           "source": "华尔街见闻-快讯",
@@ -28,28 +96,46 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时41分"
-        },
+        }
+      ]
+    },
+    {
+      "keyword_group": "证监会",
+      "match_count": 3,
+      "titles": [
         {
-          "title": "美股步入“不眠时代”：23小时博弈明晨开启，科技巨头将成主战场？",
-          "url": "https://www.cls.cn/detail/2553990",
+          "title": "周末要闻汇总：事关内幕交易，证监会公开征求意见；上海徐家汇气温今再创新百年纪录",
+          "url": "https://www.cls.cn/detail/2554072",
           "source": "财联社热门",
           "ranks": [
-            9
+            3
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时41分"
+          "appearance_count": 3,
+          "time_info": "[05时41分 ~ 11时10分]"
         },
         {
-          "title": "剑指亚洲市场！美股即将开启23小时交易时代，流动性风险待解",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34639782",
-          "source": "澎湃新闻",
+          "title": "【早报】证监会发声，事关上市公司分红、收购监管；美股本周进入“23小时交易”时代；美国司法部长：目前没有证据显示黄仁勋涉嫌犯罪",
+          "url": "https://www.cls.cn/detail/2554220",
+          "source": "财联社热门",
           "ranks": [
-            20
+            1
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时41分"
+          "appearance_count": 2,
+          "time_info": "[11时09分 ~ 11时10分]"
+        },
+        {
+          "title": "证监会就公司治理专项行动进展情况答记者问",
+          "url": "https://www.cls.cn/detail/2554106",
+          "source": "财联社热门",
+          "ranks": [
+            10,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[05时41分 ~ 11时10分]"
         }
       ]
     },
@@ -93,36 +179,8 @@
       ]
     },
     {
-      "keyword_group": "证监会",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "周末要闻汇总：事关内幕交易，证监会公开征求意见；上海徐家汇气温今再创新百年纪录",
-          "url": "https://www.cls.cn/detail/2554072",
-          "source": "财联社热门",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时41分"
-        },
-        {
-          "title": "证监会就公司治理专项行动进展情况答记者问",
-          "url": "https://www.cls.cn/detail/2554106",
-          "source": "财联社热门",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时41分"
-        }
-      ]
-    },
-    {
       "keyword_group": "chatgpt openai",
-      "match_count": 1,
+      "match_count": 3,
       "titles": [
         {
           "title": "OpenAI和Anthropic罕见联合确认“攻破密码学底层，研究成果已封存”，给出“后量子转移”6个月大限",
@@ -134,6 +192,73 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时41分"
+        },
+        {
+          "title": "OpenAI将开设首家快闪店，推广AI助手Dots",
+          "url": "https://flash.jin10.com/detail/20261207104004544800",
+          "source": "金十数据",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时10分"
+        },
+        {
+          "title": "OpenAI增长放缓引发担忧 软银信用风险创17年新高",
+          "url": "https://flash.jin10.com/detail/20261207100324184800",
+          "source": "金十数据",
+          "ranks": [
+            23
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时10分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "DeepSeek等入股瓦力科技 后者业务含智能机器人",
+          "url": "https://wallstreetcn.com/livenews/3211217",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时10分"
+        },
+        {
+          "title": "DeepSeek等入股瓦力科技 后者业务含智能机器人",
+          "url": "https://flash.jin10.com/detail/20261207102307388800",
+          "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时10分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "金十图示：2026年12月07日（周一）上海金早盘价为808.71元/克，较国际金价(808.11元/克)，高0.6元/克",
+          "url": "https://flash.jin10.com/detail/20261207101904536800",
+          "source": "金十数据",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时10分"
         }
       ]
     }
