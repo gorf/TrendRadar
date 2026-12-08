@@ -1,50 +1,83 @@
 {
-  "generated_at": "2026-12-08T12:08:24.868313+08:00",
-  "total_titles_processed": 312,
+  "generated_at": "2026-12-09T00:26:39.155293+08:00",
+  "total_titles_processed": 315,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 2,
+      "match_count": 4,
       "titles": [
         {
-          "title": "美股收盘：英伟达阴霾不散三大指数集体收跌 中概股逆势走强",
-          "url": "https://www.cls.cn/detail/2555518",
+          "title": "英伟达盘前反弹 美股三大期指携手走高 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2556644",
           "source": "财联社热门",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
+        },
+        {
+          "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
+          "url": "https://wallstreetcn.com/articles/3787583",
+          "source": "华尔街见闻",
           "ranks": [
             7
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时08分"
+          "time_info": "00时26分"
         },
         {
-          "title": "美股开启23小时交易，QDII基金的“时差”消失了吗？",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34646934",
+          "title": "美股开启23小时交易时代，A股、港股定价逻辑生变？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34652415",
           "source": "澎湃新闻",
           "ranks": [
-            18
+            19
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时08分"
+          "time_info": "00时26分"
+        },
+        {
+          "title": "经济日报关注美股延长交易时间，称：资本市场平稳健康运行，亦是做好全年经济工作的重要一环",
+          "url": "https://wallstreetcn.com/livenews/3212276",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
         }
       ]
     },
     {
-      "keyword_group": "chatgpt openai",
-      "match_count": 1,
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 2,
       "titles": [
         {
-          "title": "英伟达、微软、OpenAI宣布结盟",
-          "url": "https://www.baidu.com/s?wd=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%81%E5%BE%AE%E8%BD%AF%E3%80%81OpenAI%E5%AE%A3%E5%B8%83%E7%BB%93%E7%9B%9F",
-          "source": "百度热搜",
+          "title": "美国三大股指转跌，费城银行指数跌1.2%、至少创4月份以来盘中新低，半导体指数跌0.8%，小盘股指跌0.5%。 闪迪跌4.3%，Nebius跌3.2%，特斯拉跌超2.4%，Anthropic、谷歌A跌超1%，中概股ETF CQQQ涨1.4%，SK海力士ADR涨1.9%，软件ETF涨3.1%。",
+          "url": "https://wallstreetcn.com/livenews/3212287",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            16
+            8
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时08分"
+          "time_info": "00时26分"
+        },
+        {
+          "title": "怎么看 Google 宣布 Gemini 4 引入 SSD 持久化 KV Cache，全球缓存未命中量减半？",
+          "url": "https://www.zhihu.com/question/2113539353624561171",
+          "source": "知乎",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时26分"
         }
       ]
     }
