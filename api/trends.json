@@ -1,22 +1,34 @@
 {
-  "generated_at": "2026-12-09T00:26:39.155293+08:00",
-  "total_titles_processed": 315,
+  "generated_at": "2026-12-09T10:23:56.484992+08:00",
+  "total_titles_processed": 546,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 4,
+      "match_count": 8,
       "titles": [
+        {
+          "title": "美股收盘：三大指数V型收涨 英伟达五连跌 网络安全板块重新活跃",
+          "url": "https://www.cls.cn/detail/2556788",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时23分"
+        },
         {
           "title": "英伟达盘前反弹 美股三大期指携手走高 | 今夜看点",
           "url": "https://www.cls.cn/detail/2556644",
           "source": "财联社热门",
           "ranks": [
-            5
+            5,
+            6
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时26分"
+          "appearance_count": 2,
+          "time_info": "[00时26分 ~ 10时23分]"
         },
         {
           "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
@@ -28,6 +40,28 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时26分"
+        },
+        {
+          "title": "美股“全天候交易”首秀：亚洲资金抢滩，华尔街的定价权要变天了？",
+          "url": "https://wallstreetcn.com/articles/3787586",
+          "source": "华尔街见闻",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时23分"
+        },
+        {
+          "title": "网络攻击惊魂！摩根大通被曝数据泄露，三大美股指“闪跌”",
+          "url": "https://wallstreetcn.com/articles/3787635",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时23分"
         },
         {
           "title": "美股开启23小时交易时代，A股、港股定价逻辑生变？",
@@ -50,13 +84,35 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时26分"
+        },
+        {
+          "title": "美股三大指数V型收涨 英伟达五连跌",
+          "url": "https://www.toutiao.com/trending/7717073810834345508/",
+          "source": "今日头条",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时23分"
         }
       ]
     },
     {
       "keyword_group": "谷歌 google gemini",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
+        {
+          "title": "谷歌NanoBanana3发布",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CNanoBanana3%E5%8F%91%E5%B8%83",
+          "source": "bilibili 热搜",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时23分"
+        },
         {
           "title": "美国三大股指转跌，费城银行指数跌1.2%、至少创4月份以来盘中新低，半导体指数跌0.8%，小盘股指跌0.5%。 闪迪跌4.3%，Nebius跌3.2%，特斯拉跌超2.4%，Anthropic、谷歌A跌超1%，中概股ETF CQQQ涨1.4%，SK海力士ADR涨1.9%，软件ETF涨3.1%。",
           "url": "https://wallstreetcn.com/livenews/3212287",
@@ -78,6 +134,68 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时26分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "如何看待微软 AI CEO 表示「我们是故意落后 OpenAI 和 Anthropic 的」？",
+          "url": "https://www.zhihu.com/question/2113749979558954389",
+          "source": "知乎",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时23分"
+        },
+        {
+          "title": "AMD确认明年初开源李飞飞世界模型 ChatGPT推出智能体专属邮箱 | 环球市场",
+          "url": "https://www.cls.cn/detail/2556820",
+          "source": "财联社热门",
+          "ranks": [
+            12
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时23分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "黄金",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "国家统计局称，11月同比看，黄金饰品价格由上月上涨4.5%转为下降8.5%，为2022年3月以来首次转降，影响CPI同比下降约0.05个百分点。",
+          "url": "https://wallstreetcn.com/livenews/3212485",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时23分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望",
+          "url": "https://wallstreetcn.com/articles/3787583",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时23分"
         }
       ]
     }
