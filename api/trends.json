@@ -1,12 +1,23 @@
 {
-  "generated_at": "2026-12-10T00:12:54.439986+08:00",
-  "total_titles_processed": 315,
+  "generated_at": "2026-12-10T14:40:22.358336+08:00",
+  "total_titles_processed": 570,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 3,
+      "match_count": 6,
       "titles": [
+        {
+          "title": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
+          "url": "https://www.cls.cn/detail/2558013",
+          "source": "财联社热门",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时40分"
+        },
         {
           "title": "市场静候美联储利率决议与英伟达季报 美股期指走低 | 今夜看点",
           "url": "https://www.cls.cn/detail/2557780",
@@ -19,6 +30,17 @@
           "time_info": "00时12分"
         },
         {
+          "title": "美股收盘：标普、纳指最后时刻暴拉翻红 美光科技涨超11%",
+          "url": "https://www.cls.cn/detail/2558006",
+          "source": "财联社热门",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时40分"
+        },
+        {
           "title": "网络攻击惊魂！摩根大通被曝数据泄露，三大美股指“闪跌”",
           "url": "https://wallstreetcn.com/articles/3787635",
           "source": "华尔街见闻",
@@ -28,6 +50,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时12分"
+        },
+        {
+          "title": "台积电美股夜盘下跌0.7%。",
+          "url": "https://wallstreetcn.com/livenews/3213216",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时40分"
         },
         {
           "title": "美股费城半导体指数涨超2.2%，成分股美光科技涨8%领跑。",
@@ -44,8 +77,19 @@
     },
     {
       "keyword_group": "谷歌 google gemini",
-      "match_count": 1,
+      "match_count": 4,
       "titles": [
+        {
+          "title": "谷歌AI攻克数学难题展现何种能力",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E5%B1%95%E7%8E%B0%E4%BD%95%E7%A7%8D%E8%83%BD%E5%8A%9B",
+          "source": "bilibili 热搜",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时40分"
+        },
         {
           "title": "谷歌：与南非总统府及斯泰伦博斯大学政策创新实验室合作，共同设计“政策指南针”。",
           "url": "https://flash.jin10.com/detail/20261210000258775800",
@@ -56,6 +100,84 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "00时12分"
+        },
+        {
+          "title": "破解比特币私钥要多久？谷歌研究：13台量子计算机只需21秒内！",
+          "url": "https://www.cls.cn/detail/2558174",
+          "source": "财联社热门",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时40分"
+        },
+        {
+          "title": "谷歌AI用17.8亿行代码攻克数学猜想",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E7%94%A817.8%E4%BA%BF%E8%A1%8C%E4%BB%A3%E7%A0%81%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E7%8C%9C%E6%83%B3",
+          "source": "bilibili 热搜",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时40分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望",
+          "url": "https://wallstreetcn.com/articles/3787583",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时12分"
+        },
+        {
+          "title": "美联储鹰派加息，美股巨震三大指数平收，美光飙升11%，美债黄金齐涨，盘后英伟达涨4%",
+          "url": "https://wallstreetcn.com/articles/3787694",
+          "source": "华尔街见闻",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时40分"
+        },
+        {
+          "title": "美联储如期加息，美债收益率与美股双双下跌，美元指数走弱，黄金走强",
+          "url": "https://wallstreetcn.com/articles/3787729",
+          "source": "华尔街见闻",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时40分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "银行消保 金融监管 人民银行",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "印尼官员称，印尼金融监管机构将建立资本市场执法新机制。",
+          "url": "https://flash.jin10.com/detail/20261210142232152800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时40分"
         }
       ]
     },
@@ -68,28 +190,12 @@
           "url": "https://wallstreetcn.com/articles/3787681",
           "source": "华尔街见闻",
           "ranks": [
-            9
+            9,
+            10
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望",
-          "url": "https://wallstreetcn.com/articles/3787583",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
+          "appearance_count": 2,
+          "time_info": "[00时12分 ~ 14时40分]"
         }
       ]
     }
