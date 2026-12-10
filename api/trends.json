@@ -1,201 +1,189 @@
 {
-  "generated_at": "2026-12-10T14:40:22.358336+08:00",
-  "total_titles_processed": 570,
+  "generated_at": "2026-12-11T07:53:47.203573+08:00",
+  "total_titles_processed": 314,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 6,
+      "match_count": 5,
       "titles": [
         {
-          "title": "【早报】美联储加息落地；美股存储股，全线大涨；美国参议员提案：全美暂停新建AIDC一年",
-          "url": "https://www.cls.cn/detail/2558013",
-          "source": "财联社热门",
+          "title": "AI担忧叠加美联储加息前景，美股指重挫3%，英伟达跌超5%，美元创21个月新高，金银大跌",
+          "url": "https://wallstreetcn.com/articles/3787760",
+          "source": "华尔街见闻",
           "ranks": [
             2
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时40分"
+          "time_info": "07时53分"
         },
         {
-          "title": "市场静候美联储利率决议与英伟达季报 美股期指走低 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2557780",
+          "title": "美股收盘：AI“鬼故事”拖累纳指跌超3% 特朗普怒斥美联储",
+          "url": "https://www.cls.cn/detail/2559197",
           "source": "财联社热门",
           "ranks": [
             5
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "00时12分"
+          "time_info": "07时53分"
         },
         {
-          "title": "美股收盘：标普、纳指最后时刻暴拉翻红 美光科技涨超11%",
-          "url": "https://www.cls.cn/detail/2558006",
-          "source": "财联社热门",
-          "ranks": [
-            5
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时40分"
-        },
-        {
-          "title": "网络攻击惊魂！摩根大通被曝数据泄露，三大美股指“闪跌”",
-          "url": "https://wallstreetcn.com/articles/3787635",
-          "source": "华尔街见闻",
+          "title": "美股大跌，特朗普炮轰美联储",
+          "url": "https://news.ifeng.com/c/8yktqF5hJj1",
+          "source": "凤凰网",
           "ranks": [
             6
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "00时12分"
+          "time_info": "07时53分"
         },
         {
-          "title": "台积电美股夜盘下跌0.7%。",
-          "url": "https://wallstreetcn.com/livenews/3213216",
-          "source": "华尔街见闻-快讯",
+          "title": "美股3大指数大跌 英伟达逼近年内低点",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A13%E5%A4%A7%E6%8C%87%E6%95%B0%E5%A4%A7%E8%B7%8C+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%80%BC%E8%BF%91%E5%B9%B4%E5%86%85%E4%BD%8E%E7%82%B9",
+          "source": "百度热搜",
           "ranks": [
-            13
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时40分"
-        },
-        {
-          "title": "美股费城半导体指数涨超2.2%，成分股美光科技涨8%领跑。",
-          "url": "https://wallstreetcn.com/livenews/3212856",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            30
+            14
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "00时12分"
+          "time_info": "07时53分"
+        },
+        {
+          "title": "华尔街担忧美联储加息过猛：美股全线大跌，黄金白银同步跳水！",
+          "url": "https://flash.jin10.com/detail/20261211064232669800",
+          "source": "金十数据",
+          "ranks": [
+            29
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时53分"
         }
       ]
     },
     {
-      "keyword_group": "谷歌 google gemini",
+      "keyword_group": "DeepSeek",
       "match_count": 4,
       "titles": [
         {
-          "title": "谷歌AI攻克数学难题展现何种能力",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E9%9A%BE%E9%A2%98%E5%B1%95%E7%8E%B0%E4%BD%95%E7%A7%8D%E8%83%BD%E5%8A%9B",
-          "source": "bilibili 热搜",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时40分"
-        },
-        {
-          "title": "谷歌：与南非总统府及斯泰伦博斯大学政策创新实验室合作，共同设计“政策指南针”。",
-          "url": "https://flash.jin10.com/detail/20261210000258775800",
-          "source": "金十数据",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时12分"
-        },
-        {
-          "title": "破解比特币私钥要多久？谷歌研究：13台量子计算机只需21秒内！",
-          "url": "https://www.cls.cn/detail/2558174",
+          "title": "【早报】深夜，美股全线重挫；以色列政坛迎重大变局；黄金价格，大幅收跌；DeepSeek，计划在明年2月初前提交IPO文件",
+          "url": "https://www.cls.cn/detail/2559209",
           "source": "财联社热门",
           "ranks": [
-            13
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时40分"
-        },
-        {
-          "title": "谷歌AI用17.8亿行代码攻克数学猜想",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAI%E7%94%A817.8%E4%BA%BF%E8%A1%8C%E4%BB%A3%E7%A0%81%E6%94%BB%E5%85%8B%E6%95%B0%E5%AD%A6%E7%8C%9C%E6%83%B3",
-          "source": "bilibili 热搜",
-          "ranks": [
-            28
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "14时40分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望",
-          "url": "https://wallstreetcn.com/articles/3787583",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
+            4
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "00时12分"
+          "time_info": "07时53分"
         },
         {
-          "title": "美联储鹰派加息，美股巨震三大指数平收，美光飙升11%，美债黄金齐涨，盘后英伟达涨4%",
-          "url": "https://wallstreetcn.com/articles/3787694",
+          "title": "报道：DeepSeek拟在2月初前提交IPO申请，目标估值2500亿美元",
+          "url": "https://wallstreetcn.com/articles/3787792",
           "source": "华尔街见闻",
           "ranks": [
-            4
+            5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时40分"
+          "time_info": "07时53分"
         },
         {
-          "title": "美联储如期加息，美债收益率与美股双双下跌，美元指数走弱，黄金走强",
-          "url": "https://wallstreetcn.com/articles/3787729",
-          "source": "华尔街见闻",
+          "title": "DeepSeek谋IPO 估值或冲破1.6万亿超越阿里巴巴",
+          "url": "https://www.cls.cn/detail/2559116",
+          "source": "财联社热门",
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时40分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "银行消保 金融监管 人民银行",
-      "match_count": 1,
-      "titles": [
+          "time_info": "07时53分"
+        },
         {
-          "title": "印尼官员称，印尼金融监管机构将建立资本市场执法新机制。",
-          "url": "https://flash.jin10.com/detail/20261210142232152800",
-          "source": "金十数据",
+          "title": "美方调查了DeepSeek，有一个惊人发现！",
+          "url": "https://news.ifeng.com/c/8ykbFPsQ1ZI",
+          "source": "凤凰网",
           "ranks": [
-            7
+            12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "14时40分"
+          "time_info": "07时53分"
         }
       ]
     },
     {
       "keyword_group": "chatgpt openai",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "OpenAI聘请优步资深营销高管担任新任CMO",
+          "url": "https://flash.jin10.com/detail/20261211073722465800",
+          "source": "金十数据",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时53分"
+        },
+        {
+          "title": "如何看待 OpenAI 被曝解散数学团队？若消息为真，为什么在这个节点踩刹车？",
+          "url": "https://www.zhihu.com/question/2114405290032620392",
+          "source": "知乎",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时53分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "公司承诺工作满十年发黄金胸章，拖了半年没发，女子称金价降了已亏几千块，希望把差价补上，公司应该补吗？",
+          "url": "https://www.zhihu.com/question/2113958733361438845",
+          "source": "知乎",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时53分"
+        },
+        {
+          "title": "国际金价在美国CPI发布日跌3.9%，白银跌8.1%",
+          "url": "https://wallstreetcn.com/livenews/3213670",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时53分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
       "match_count": 1,
       "titles": [
         {
-          "title": "SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成",
-          "url": "https://wallstreetcn.com/articles/3787681",
-          "source": "华尔街见闻",
+          "title": "10年期美债收益率在美国CPI发布日跌4个基点",
+          "url": "https://wallstreetcn.com/livenews/3213688",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            9,
-            10
+            9
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时12分 ~ 14时40分]"
+          "appearance_count": 1,
+          "time_info": "07时53分"
         }
       ]
     }
