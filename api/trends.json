@@ -1,12 +1,56 @@
 {
-  "generated_at": "2026-12-11T07:53:47.203573+08:00",
-  "total_titles_processed": 314,
+  "generated_at": "2026-12-11T22:27:13.982727+08:00",
+  "total_titles_processed": 604,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 5,
+      "match_count": 17,
       "titles": [
+        {
+          "title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
+          "url": "https://wallstreetcn.com/articles/3787760",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[22时26分 ~ 22时27分]"
+        },
+        {
+          "title": "全线重挫，美股“这一次跌得不一样”！华尔街担心“美联储终结牛市”",
+          "url": "https://wallstreetcn.com/articles/3787857",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[22时26分 ~ 22时27分]"
+        },
+        {
+          "title": "油价回落提供支撑 美股科技股抛压有所缓和 纳指期货转涨 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2560202",
+          "source": "财联社热门",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[22时26分 ~ 22时27分]"
+        },
+        {
+          "title": "戴尔科技美股盘前跌6.7%，恐将连续第二个交易日下跌，此前英伟达宣布改变商业模式。",
+          "url": "https://wallstreetcn.com/livenews/3214180",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时27分"
+        },
         {
           "title": "AI担忧叠加美联储加息前景，美股指重挫3%，英伟达跌超5%，美元创21个月新高，金银大跌",
           "url": "https://wallstreetcn.com/articles/3787760",
@@ -30,6 +74,28 @@
           "time_info": "07时53分"
         },
         {
+          "title": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储",
+          "url": "https://wallstreetcn.com/articles/3787832",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[22时26分 ~ 22时27分]"
+        },
+        {
+          "title": "特朗普将美股大跌归咎于加息，美联储2027年将加息几次？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34675177",
+          "source": "澎湃新闻",
+          "ranks": [
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[22时26分 ~ 22时27分]"
+        },
+        {
           "title": "美股大跌，特朗普炮轰美联储",
           "url": "https://news.ifeng.com/c/8yktqF5hJj1",
           "source": "凤凰网",
@@ -41,6 +107,17 @@
           "time_info": "07时53分"
         },
         {
+          "title": "周五美股盘前你需要了解的全球要闻",
+          "url": "https://wallstreetcn.com/livenews/3214171",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时27分"
+        },
+        {
           "title": "美股3大指数大跌 英伟达逼近年内低点",
           "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A13%E5%A4%A7%E6%8C%87%E6%95%B0%E5%A4%A7%E8%B7%8C+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E9%80%BC%E8%BF%91%E5%B9%B4%E5%86%85%E4%BD%8E%E7%82%B9",
           "source": "百度热搜",
@@ -50,6 +127,61 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "07时53分"
+        },
+        {
+          "title": "金十数据整理：每日美股市场要闻速递（2026-12-11）",
+          "url": "https://flash.jin10.com/detail/20261211215016287800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时27分"
+        },
+        {
+          "title": "贝莱德称美股抛售并非市场恐慌所致 买家观望与流动性不足加剧跌势",
+          "url": "https://wallstreetcn.com/livenews/3214159",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时27分"
+        },
+        {
+          "title": "Corcept美股盘前涨幅扩大至35%。",
+          "url": "https://wallstreetcn.com/livenews/3214156",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时27分"
+        },
+        {
+          "title": "油价暴跌重塑美股板块表现 能源股承压、航空股逆势大涨",
+          "url": "https://flash.jin10.com/detail/20261211214324444800",
+          "source": "金十数据",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时27分"
+        },
+        {
+          "title": "从板块轮动到全面抛售 美股避险逻辑正在失效",
+          "url": "https://flash.jin10.com/detail/20261211214237781800",
+          "source": "金十数据",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "22时27分"
         },
         {
           "title": "华尔街担忧美联储加息过猛：美股全线大跌，黄金白银同步跳水！",
@@ -115,6 +247,45 @@
       ]
     },
     {
+      "keyword_group": "金价",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "国际金价下跌水贝为何人满为患",
+          "url": "https://www.toutiao.com/trending/7718003929941806628/",
+          "source": "今日头条",
+          "ranks": [
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[22时26分 ~ 22时27分]"
+        },
+        {
+          "title": "公司承诺工作满十年发黄金胸章，拖了半年没发，女子称金价降了已亏几千块，希望把差价补上，公司应该补吗？",
+          "url": "https://www.zhihu.com/question/2113958733361438845",
+          "source": "知乎",
+          "ranks": [
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时53分"
+        },
+        {
+          "title": "国际金价在美国CPI发布日跌3.9%，白银跌8.1%",
+          "url": "https://wallstreetcn.com/livenews/3213670",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "07时53分"
+        }
+      ]
+    },
+    {
       "keyword_group": "chatgpt openai",
       "match_count": 2,
       "titles": [
@@ -135,34 +306,6 @@
           "source": "知乎",
           "ranks": [
             11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时53分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "公司承诺工作满十年发黄金胸章，拖了半年没发，女子称金价降了已亏几千块，希望把差价补上，公司应该补吗？",
-          "url": "https://www.zhihu.com/question/2113958733361438845",
-          "source": "知乎",
-          "ranks": [
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时53分"
-        },
-        {
-          "title": "国际金价在美国CPI发布日跌3.9%，白银跌8.1%",
-          "url": "https://wallstreetcn.com/livenews/3213670",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            27
           ],
           "is_new": false,
           "appearance_count": 1,
