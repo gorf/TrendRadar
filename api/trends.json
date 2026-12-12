@@ -1,105 +1,72 @@
 {
-  "generated_at": "2026-12-12T15:31:27.611436+08:00",
-  "total_titles_processed": 313,
+  "generated_at": "2026-12-13T07:53:09.884675+08:00",
+  "total_titles_processed": 312,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "chatgpt openai",
-      "match_count": 4,
+      "match_count": 3,
       "titles": [
         {
-          "title": "OpenClaw：我们刚刚发布了OpenClaw 2026.12.10，这是一个小补丁，可确保GPT-6.3 Astra与您的ChatGPT订阅正常配合使用。",
-          "url": "https://flash.jin10.com/detail/20261212145530331800",
-          "source": "金十数据",
+          "title": "OpenAI重磅发布GPT-6.3 Astra！原生音视频感知，性能和成本碾压Fable 5.2",
+          "url": "https://wallstreetcn.com/articles/3787933",
+          "source": "华尔街见闻",
           "ranks": [
-            2
+            9
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时31分"
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 07时53分]"
         },
         {
           "title": "OpenAI中国首家实体公司来了：不做大模型，专攻供应链",
           "url": "https://www.cls.cn/detail/2560254",
           "source": "财联社热门",
           "ranks": [
-            7
+            12
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时31分"
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 07时53分]"
         },
         {
-          "title": "OpenAI 在中国开公司了，瞄准苹果供应链",
-          "url": "https://wallstreetcn.com/articles/3787900",
-          "source": "华尔街见闻",
+          "title": "如何评价 OpenAI 刚刚发布的证明了拓展黎曼，ABC，Schanuel 猜想，以及算术张量几何新分支？",
+          "url": "https://www.zhihu.com/question/2115273409206694942",
+          "source": "知乎",
           "ranks": [
-            9
+            13
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时31分"
-        },
-        {
-          "title": "OpenAI Codex产品负责人：GPT-6.3 Astra 能很好地应对时间限制。可以试着对它说“快点，我2分钟内需要这个”或者“你可以花20分钟处理这个，没问题，这不急，而且我希望它非常完善”。",
-          "url": "https://flash.jin10.com/detail/20261212142312908800",
-          "source": "金十数据",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时31分"
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 07时53分]"
         }
       ]
     },
     {
       "keyword_group": "美股",
-      "match_count": 4,
+      "match_count": 2,
       "titles": [
         {
-          "title": "中信证券：对美股科技股持谨慎的观点",
-          "url": "https://flash.jin10.com/detail/20261212145845750800",
-          "source": "金十数据",
+          "title": "网络安全成年度最强主题！美股“网安三巨头”股价全部翻倍",
+          "url": "https://wallstreetcn.com/articles/3787957",
+          "source": "华尔街见闻",
           "ranks": [
-            1
+            10
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时31分"
-        },
-        {
-          "title": "中信证券：对美股科技股持谨慎的观点",
-          "url": "https://wallstreetcn.com/livenews/3214377",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时31分"
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 07时53分]"
         },
         {
           "title": "美股收盘：油价重挫助力纳指反弹 中概股迎来普涨行情",
           "url": "https://www.cls.cn/detail/2560358",
           "source": "财联社热门",
           "ranks": [
-            9
+            13
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时31分"
-        },
-        {
-          "title": "油价回落提供支撑 美股科技股抛压有所缓和 纳指期货转涨 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2560202",
-          "source": "财联社热门",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时31分"
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 07时53分]"
         }
       ]
     },
@@ -108,15 +75,15 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "创业板V型反弹跌幅收窄至不足1%，Deepseek概念逆势大涨，算力硬件下跌，恒科指午后转涨，MINIMAX暴涨22%",
-          "url": "https://wallstreetcn.com/articles/3787864",
-          "source": "华尔街见闻",
+          "title": "不止DeepSeek 多家头部大模型厂商正与昇腾展开合作",
+          "url": "https://wallstreetcn.com/livenews/3214396",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            5
+            26
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "15时31分"
+          "time_info": "07时53分"
         }
       ]
     },
@@ -125,15 +92,15 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "金价60多年来罕见大跌",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B760%E5%A4%9A%E5%B9%B4%E6%9D%A5%E7%BD%95%E8%A7%81%E5%A4%A7%E8%B7%8C%23&t=31&band_rank=4&Refer=top",
-          "source": "微博",
+          "title": "国际金价或将创下十多年来最大跌幅",
+          "url": "https://www.toutiao.com/trending/7718105694150951451/",
+          "source": "今日头条",
           "ranks": [
-            4
+            16
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "15时31分"
+          "appearance_count": 2,
+          "time_info": "[07时52分 ~ 07时53分]"
         }
       ]
     }
