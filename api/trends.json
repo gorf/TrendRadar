@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T20:41:57.288068+08:00",
-  "total_titles_processed": 568,
+  "generated_at": "2026-12-14T12:16:58.318851+08:00",
+  "total_titles_processed": 315,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "chatgpt openai",
-      "match_count": 7,
+      "match_count": 5,
       "titles": [
         {
           "title": "OpenAI，炸场！看完GPT-6.3实测，冯骥用“惨绝人寰”概括其感受，但他劝人别焦虑，靠AI获得竞争力基本是幻觉",
@@ -14,187 +14,115 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "20时41分"
-        },
-        {
-          "title": "OpenAI重磅发布GPT-6.3 Astra！原生音视频感知，性能和成本碾压Fable 5.2",
-          "url": "https://wallstreetcn.com/articles/3787933",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[07时52分 ~ 07时53分]"
-        },
-        {
-          "title": "OpenAI中国首家实体公司来了：不做大模型，专攻供应链",
-          "url": "https://www.cls.cn/detail/2560254",
-          "source": "财联社热门",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[07时52分 ~ 07时53分]"
-        },
-        {
-          "title": "如何评价 OpenAI 刚刚发布的证明了拓展黎曼，ABC，Schanuel 猜想，以及算术张量几何新分支？",
-          "url": "https://www.zhihu.com/question/2115273409206694942",
-          "source": "知乎",
-          "ranks": [
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[07时52分 ~ 07时53分]"
+          "time_info": "12时16分"
         },
         {
           "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
           "url": "https://m.thepaper.cn/newsDetail_forward_34689109",
           "source": "澎湃新闻",
           "ranks": [
-            8
+            6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "20时41分"
+          "time_info": "12时16分"
         },
         {
-          "title": "OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
-          "url": "https://wallstreetcn.com/livenews/3214449",
-          "source": "华尔街见闻-快讯",
+          "title": "OpenAI数学团队该解散吗",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E6%95%B0%E5%AD%A6%E5%9B%A2%E9%98%9F%E8%AF%A5%E8%A7%A3%E6%95%A3%E5%90%97",
+          "source": "bilibili 热搜",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "12时16分"
+        },
+        {
+          "title": "OpenAI好大的瓜，奥特曼又要失位CEO了…",
+          "url": "https://wallstreetcn.com/articles/3787989",
+          "source": "华尔街见闻",
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "20时41分"
+          "time_info": "12时16分"
         },
         {
-          "title": "OpenAI 连发 12 篇重大数学猜想研究手稿，涉及 Claude 未公开证明的 ABC 猜想，怎样看待双方竞争？",
-          "url": "https://www.zhihu.com/question/2115266573271421948",
+          "title": "怎么看 GPT-6.2 在 GitHub 三家大客户同期支出暴跌 95%，OpenAI 紧急推出 GPT-6.3？",
+          "url": "https://www.zhihu.com/question/2115017996183790325",
           "source": "知乎",
           "ranks": [
-            18
+            12
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "20时41分"
+          "time_info": "12时16分"
         }
       ]
     },
     {
       "keyword_group": "美股",
-      "match_count": 4,
+      "match_count": 2,
       "titles": [
         {
-          "title": "AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象",
-          "url": "https://wallstreetcn.com/articles/3787973",
-          "source": "华尔街见闻",
-          "ranks": [
-            4
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "20时41分"
-        },
-        {
-          "title": "网络安全成年度最强主题！美股“网安三巨头”股价全部翻倍",
-          "url": "https://wallstreetcn.com/articles/3787957",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[07时52分 ~ 07时53分]"
-        },
-        {
-          "title": "美股收盘：油价重挫助力纳指反弹 中概股迎来普涨行情",
-          "url": "https://www.cls.cn/detail/2560358",
+          "title": "美银多视角研判美股：熊市预警4项亮起，AI行情或到2028年中才见顶！",
+          "url": "https://www.cls.cn/detail/2560645",
           "source": "财联社热门",
           "ranks": [
-            13
+            8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[07时52分 ~ 07时53分]"
+          "appearance_count": 1,
+          "time_info": "12时16分"
         },
         {
-          "title": "AI交易退潮，资金重回“旧经济”：美股价值股创2000年以来最大领先优势",
-          "url": "https://wallstreetcn.com/articles/3787972",
-          "source": "华尔街见闻",
+          "title": "Anthropic在美股夜间交易之初一度下跌3.5%。",
+          "url": "https://wallstreetcn.com/livenews/3214585",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            7
+            28
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "20时41分"
+          "time_info": "12时16分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "证监会",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "12月14日投资避雷针：中国证监会严肃查处 这家公司或启动退市程序",
+          "url": "https://www.cls.cn/detail/2560843",
+          "source": "财联社热门",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "12时16分"
         }
       ]
     },
     {
       "keyword_group": "DeepSeek",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "不止DeepSeek，Kimi、Minimax等多家大模型厂商和昇腾合作",
-          "url": "https://www.cls.cn/detail/2560595",
-          "source": "财联社热门",
-          "ranks": [
-            2
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "20时41分"
-        },
-        {
-          "title": "不止DeepSeek 多家头部大模型厂商正与昇腾展开合作",
-          "url": "https://wallstreetcn.com/livenews/3214396",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时53分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
       "match_count": 1,
       "titles": [
         {
-          "title": "三星会长李在镕长女入职谷歌",
-          "url": "https://www.toutiao.com/trending/7718467503257682441/",
-          "source": "今日头条",
+          "title": "如何看 MiniMax 订阅接入并推荐 DeepSeek，搭配 M4 可降低 72% 的成本？",
+          "url": "https://www.zhihu.com/question/2115564864575952713",
+          "source": "知乎",
           "ranks": [
-            26
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "20时41分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "国际金价或将创下十多年来最大跌幅",
-          "url": "https://www.toutiao.com/trending/7718105694150951451/",
-          "source": "今日头条",
-          "ranks": [
-            16
+            8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[07时52分 ~ 07时53分]"
+          "appearance_count": 1,
+          "time_info": "12时16分"
         }
       ]
     }
