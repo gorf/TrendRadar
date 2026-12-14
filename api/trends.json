@@ -1,94 +1,199 @@
 {
-  "generated_at": "2026-12-14T12:16:58.318851+08:00",
-  "total_titles_processed": 315,
+  "generated_at": "2026-12-15T06:09:40.599573+08:00",
+  "total_titles_processed": 312,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "chatgpt openai",
-      "match_count": 5,
+      "keyword_group": "DeepSeek",
+      "match_count": 10,
       "titles": [
         {
-          "title": "OpenAI，炸场！看完GPT-6.3实测，冯骥用“惨绝人寰”概括其感受，但他劝人别焦虑，靠AI获得竞争力基本是幻觉",
-          "url": "https://wallstreetcn.com/articles/3787978",
-          "source": "华尔街见闻",
+          "title": "如何评价 Deepseek V4.1-Flash-1214？",
+          "url": "https://www.zhihu.com/question/2115879674416981763",
+          "source": "知乎",
           "ranks": [
-            3
+            1
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时16分"
+          "time_info": "06时09分"
         },
         {
-          "title": "AI再次挑战百年数学难题！OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34689109",
-          "source": "澎湃新闻",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "12时16分"
-        },
-        {
-          "title": "OpenAI数学团队该解散吗",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%E6%95%B0%E5%AD%A6%E5%9B%A2%E9%98%9F%E8%AF%A5%E8%A7%A3%E6%95%A3%E5%90%97",
+          "title": "DeepSeek Flash1214实测",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%20Flash1214%E5%AE%9E%E6%B5%8B",
           "source": "bilibili 热搜",
           "ranks": [
-            7
+            2
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时16分"
+          "time_info": "06时09分"
         },
         {
-          "title": "OpenAI好大的瓜，奥特曼又要失位CEO了…",
-          "url": "https://wallstreetcn.com/articles/3787989",
-          "source": "华尔街见闻",
+          "title": "DeepSeekV4.1Flash发布",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&amp;topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
+          "source": "贴吧",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
+        },
+        {
+          "title": "“DeepSeek想要变成人了”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9CDeepSeek%E6%83%B3%E8%A6%81%E5%8F%98%E6%88%90%E4%BA%BA%E4%BA%86%E2%80%9D",
+          "source": "百度热搜",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
+        },
+        {
+          "title": "DeepSeek V4.1八大硬核实测",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%20V4.1%E5%85%AB%E5%A4%A7%E7%A1%AC%E6%A0%B8%E5%AE%9E%E6%B5%8B",
+          "source": "bilibili 热搜",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
+        },
+        {
+          "title": "DeepSeek正式发布新模型",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8B",
+          "source": "bilibili 热搜",
           "ranks": [
             8
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时16分"
+          "time_info": "06时09分"
         },
         {
-          "title": "怎么看 GPT-6.2 在 GitHub 三家大客户同期支出暴跌 95%，OpenAI 紧急推出 GPT-6.3？",
-          "url": "https://www.zhihu.com/question/2115017996183790325",
+          "title": "如何评价 DeepSeek v4.1 Flash 1214？",
+          "url": "https://www.zhihu.com/question/2115889046778135032",
           "source": "知乎",
           "ranks": [
-            12
+            8
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时16分"
+          "time_info": "06时09分"
+        },
+        {
+          "title": "加速“国芯配国模”，昇腾携手DeepSeek、Kimi等迈向“原生共建”",
+          "url": "https://wallstreetcn.com/articles/3788004",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
+        },
+        {
+          "title": "DeepSeek成本仅GPT零头",
+          "url": "https://s.weibo.com/weibo?q=DeepSeek%E6%88%90%E6%9C%AC%E4%BB%85GPT%E9%9B%B6%E5%A4%B4&t=31&band_rank=25&Refer=top",
+          "source": "微博",
+          "ranks": [
+            25
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
+        },
+        {
+          "title": "DeepSeek正式发布新模型",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8B%23&t=31&band_rank=27&Refer=top",
+          "source": "微博",
+          "ranks": [
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
         }
       ]
     },
     {
       "keyword_group": "美股",
+      "match_count": 4,
+      "titles": [
+        {
+          "title": "精准预测沃什“言行”，Citadel证券预言：美联储不会对美股“视而不见”，明年3月后停止加息",
+          "url": "https://wallstreetcn.com/articles/3787995",
+          "source": "华尔街见闻",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
+        },
+        {
+          "title": "周一（12月14日），美股行业ETF普遍下跌，全球航空业ETF收跌3.32%，半导体ETF跌2.85%，全球科技股指数ETF、科技行业ETF、区域银行ETF、银行业ETF、能源业ETF、网络股指数ETF跌1.95%-0.46%。",
+          "url": "https://wallstreetcn.com/livenews/3215153",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
+        },
+        {
+          "title": "美股三大期指小幅走高 AI产业链财报成焦点 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2561903",
+          "source": "财联社热门",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
+        },
+        {
+          "title": "美股费城半导体指数跌3%，存储芯片指数涨0.29%早盘冲高回落，光通信网络指数跌0.1%，半导体设备指数跌1.6%，科技股七巨头指数跌1.3%、超大市值科技股指数跌0.9%。 标普500指数初步收跌1%，原材料、科技、电信板块跌1.6%，金融板块跌1.1%，公用事业板块涨0.9%。 纳斯达克100指数初步收跌1.2%，成分股中，TTWO初步收跌9.3%，拼多多跌5.9%，MPWR、德州仪器、英特尔至少跌4.9%，高通跌4.5%，希捷科技涨2.7%，西部数据涨4%，新思科技涨4.3%，Datadog涨6.5%。",
+          "url": "https://wallstreetcn.com/livenews/3215142",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            15
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
       "match_count": 2,
       "titles": [
         {
-          "title": "美银多视角研判美股：熊市预警4项亮起，AI行情或到2028年中才见顶！",
-          "url": "https://www.cls.cn/detail/2560645",
-          "source": "财联社热门",
+          "title": "美股上涨，闪迪涨超8%，Anthropic面临大规模解禁跌3%，美债走强，油价上涨，黄金下跌",
+          "url": "https://wallstreetcn.com/articles/3788013",
+          "source": "华尔街见闻",
           "ranks": [
-            8
+            2
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时16分"
+          "time_info": "06时09分"
         },
         {
-          "title": "Anthropic在美股夜间交易之初一度下跌3.5%。",
-          "url": "https://wallstreetcn.com/livenews/3214585",
+          "title": "中长期美债收益率跌超3个基点",
+          "url": "https://wallstreetcn.com/livenews/3215125",
           "source": "华尔街见闻-快讯",
           "ranks": [
-            28
+            30
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时16分"
+          "time_info": "06时09分"
         }
       ]
     },
@@ -97,32 +202,49 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "12月14日投资避雷针：中国证监会严肃查处 这家公司或启动退市程序",
-          "url": "https://www.cls.cn/detail/2560843",
+          "title": "证监会：加力发挥“国家队”稳市作用，支持中央汇金公司发挥类“平准基金”功能",
+          "url": "https://www.cls.cn/detail/2561589",
           "source": "财联社热门",
           "ranks": [
-            12
+            2
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时16分"
+          "time_info": "06时09分"
         }
       ]
     },
     {
-      "keyword_group": "DeepSeek",
+      "keyword_group": "金价",
       "match_count": 1,
       "titles": [
         {
-          "title": "如何看 MiniMax 订阅接入并推荐 DeepSeek，搭配 M4 可降低 72% 的成本？",
-          "url": "https://www.zhihu.com/question/2115564864575952713",
-          "source": "知乎",
+          "title": "金价大跌 有人3万多买金饰",
+          "url": "https://www.toutiao.com/trending/7719129340735210022/",
+          "source": "今日头条",
           "ranks": [
-            8
+            1
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "12时16分"
+          "time_info": "06时09分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美元",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "美元指数涨约0.4%，一度逼近106关口，日元跌向162",
+          "url": "https://wallstreetcn.com/livenews/3215127",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时09分"
         }
       ]
     }
