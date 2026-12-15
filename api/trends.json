@@ -1,34 +1,145 @@
 {
-  "generated_at": "2026-12-15T06:09:40.599573+08:00",
+  "generated_at": "2026-12-16T00:34:31.862432+08:00",
   "total_titles_processed": 312,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "DeepSeek",
-      "match_count": 10,
+      "keyword_group": "美股",
+      "match_count": 6,
       "titles": [
         {
-          "title": "如何评价 Deepseek V4.1-Flash-1214？",
-          "url": "https://www.zhihu.com/question/2115879674416981763",
-          "source": "知乎",
+          "title": "美股高开低走，Anthropic解锁日大涨7%，美元指数站上106关口，比特币击穿4.5万美元",
+          "url": "https://wallstreetcn.com/articles/3788130",
+          "source": "华尔街见闻",
           "ranks": [
-            1
+            9
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时09分"
+          "time_info": "00时34分"
         },
         {
-          "title": "DeepSeek Flash1214实测",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%20Flash1214%E5%AE%9E%E6%B5%8B",
-          "source": "bilibili 热搜",
+          "title": "甲骨文财报提振市场情绪 PPI通胀公布后美股三大期指涨幅收窄 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2563037",
+          "source": "财联社热门",
           "ranks": [
-            2
+            10
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时09分"
+          "time_info": "00时34分"
         },
+        {
+          "title": "摩根大通警告：美股或较高点回撤20%，美联储政策成最大风险",
+          "url": "https://www.cls.cn/detail/2563026",
+          "source": "财联社热门",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
+        },
+        {
+          "title": "美股会重演2018年圣诞暴跌吗",
+          "url": "https://www.toutiao.com/trending/7719529074799939123/",
+          "source": "今日头条",
+          "ranks": [
+            23
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
+        },
+        {
+          "title": "行业ETF中，半导体ETF美股盘初涨1.57%，全球航空业ETF涨1.24%，网络股指数ETF、科技行业ETF、可选消费ETF、全球科技股指数ETF至多涨0.8%，能源业ETF跌0.3%，医疗业ETF跌0.6%。 标普500指数的11个板块中，房地产板块涨1.1%，可选消费、电信、科技板块至少涨超0.7%。",
+          "url": "https://wallstreetcn.com/livenews/3215682",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            26
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
+        },
+        {
+          "title": "美股开盘：纳斯达克100指数涨0.9%，半导体指数涨1.8%",
+          "url": "https://wallstreetcn.com/livenews/3215680",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 5,
+      "titles": [
+        {
+          "title": "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？",
+          "url": "https://wallstreetcn.com/articles/3788088",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
+        },
+        {
+          "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点",
+          "url": "https://www.cls.cn/detail/2562931",
+          "source": "财联社热门",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
+        },
+        {
+          "title": "OpenAI宣称攻克了比尔猜想",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%AE%A3%E7%A7%B0%E6%94%BB%E5%85%8B%E4%BA%86%E6%AF%94%E5%B0%94%E7%8C%9C%E6%83%B3",
+          "source": "bilibili 热搜",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
+        },
+        {
+          "title": "OpenAI攻克强力数猜想",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E6%94%BB%E5%85%8B%E5%BC%BA%E5%8A%9B%E6%95%B0%E7%8C%9C%E6%83%B3",
+          "source": "bilibili 热搜",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
+        },
+        {
+          "title": "如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？",
+          "url": "https://www.zhihu.com/question/2116092199033164333",
+          "source": "知乎",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek",
+      "match_count": 3,
+      "titles": [
         {
           "title": "DeepSeekV4.1Flash发布",
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&amp;topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
@@ -38,134 +149,29 @@
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时09分"
+          "time_info": "00时34分"
         },
         {
-          "title": "“DeepSeek想要变成人了”",
-          "url": "https://www.baidu.com/s?wd=%E2%80%9CDeepSeek%E6%83%B3%E8%A6%81%E5%8F%98%E6%88%90%E4%BA%BA%E4%BA%86%E2%80%9D",
-          "source": "百度热搜",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        },
-        {
-          "title": "DeepSeek V4.1八大硬核实测",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%20V4.1%E5%85%AB%E5%A4%A7%E7%A1%AC%E6%A0%B8%E5%AE%9E%E6%B5%8B",
-          "source": "bilibili 热搜",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        },
-        {
-          "title": "DeepSeek正式发布新模型",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8B",
-          "source": "bilibili 热搜",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        },
-        {
-          "title": "如何评价 DeepSeek v4.1 Flash 1214？",
-          "url": "https://www.zhihu.com/question/2115889046778135032",
+          "title": "如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？",
+          "url": "https://www.zhihu.com/question/2116136372243272950",
           "source": "知乎",
           "ranks": [
-            8
+            16
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时09分"
+          "time_info": "00时34分"
         },
         {
-          "title": "加速“国芯配国模”，昇腾携手DeepSeek、Kimi等迈向“原生共建”",
-          "url": "https://wallstreetcn.com/articles/3788004",
-          "source": "华尔街见闻",
+          "title": "DeepSeek Flash1214生成实测",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%20Flash1214",
+          "source": "bilibili 热搜",
           "ranks": [
-            9
+            24
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时09分"
-        },
-        {
-          "title": "DeepSeek成本仅GPT零头",
-          "url": "https://s.weibo.com/weibo?q=DeepSeek%E6%88%90%E6%9C%AC%E4%BB%85GPT%E9%9B%B6%E5%A4%B4&t=31&band_rank=25&Refer=top",
-          "source": "微博",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        },
-        {
-          "title": "DeepSeek正式发布新模型",
-          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83%E6%96%B0%E6%A8%A1%E5%9E%8B%23&t=31&band_rank=27&Refer=top",
-          "source": "微博",
-          "ranks": [
-            27
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "精准预测沃什“言行”，Citadel证券预言：美联储不会对美股“视而不见”，明年3月后停止加息",
-          "url": "https://wallstreetcn.com/articles/3787995",
-          "source": "华尔街见闻",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        },
-        {
-          "title": "周一（12月14日），美股行业ETF普遍下跌，全球航空业ETF收跌3.32%，半导体ETF跌2.85%，全球科技股指数ETF、科技行业ETF、区域银行ETF、银行业ETF、能源业ETF、网络股指数ETF跌1.95%-0.46%。",
-          "url": "https://wallstreetcn.com/livenews/3215153",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        },
-        {
-          "title": "美股三大期指小幅走高 AI产业链财报成焦点 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2561903",
-          "source": "财联社热门",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        },
-        {
-          "title": "美股费城半导体指数跌3%，存储芯片指数涨0.29%早盘冲高回落，光通信网络指数跌0.1%，半导体设备指数跌1.6%，科技股七巨头指数跌1.3%、超大市值科技股指数跌0.9%。 标普500指数初步收跌1%，原材料、科技、电信板块跌1.6%，金融板块跌1.1%，公用事业板块涨0.9%。 纳斯达克100指数初步收跌1.2%，成分股中，TTWO初步收跌9.3%，拼多多跌5.9%，MPWR、德州仪器、英特尔至少跌4.9%，高通跌4.5%，希捷科技涨2.7%，西部数据涨4%，新思科技涨4.3%，Datadog涨6.5%。",
-          "url": "https://wallstreetcn.com/livenews/3215142",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
+          "time_info": "00时34分"
         }
       ]
     },
@@ -174,77 +180,43 @@
       "match_count": 2,
       "titles": [
         {
-          "title": "美股上涨，闪迪涨超8%，Anthropic面临大规模解禁跌3%，美债走强，油价上涨，黄金下跌",
+          "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
           "url": "https://wallstreetcn.com/articles/3788013",
           "source": "华尔街见闻",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        },
-        {
-          "title": "中长期美债收益率跌超3个基点",
-          "url": "https://wallstreetcn.com/livenews/3215125",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            30
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "证监会",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "证监会：加力发挥“国家队”稳市作用，支持中央汇金公司发挥类“平准基金”功能",
-          "url": "https://www.cls.cn/detail/2561589",
-          "source": "财联社热门",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时09分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "金价大跌 有人3万多买金饰",
-          "url": "https://www.toutiao.com/trending/7719129340735210022/",
-          "source": "今日头条",
           "ranks": [
             1
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时09分"
+          "time_info": "00时34分"
+        },
+        {
+          "title": "德银：不必对美债收益率曲线可能倒挂感到警觉",
+          "url": "https://wallstreetcn.com/livenews/3215700",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时34分"
         }
       ]
     },
     {
-      "keyword_group": "美元",
+      "keyword_group": "谷歌 google gemini",
       "match_count": 1,
       "titles": [
         {
-          "title": "美元指数涨约0.4%，一度逼近106关口，日元跌向162",
-          "url": "https://wallstreetcn.com/livenews/3215127",
+          "title": "【美股开盘：纳斯达克100指数涨0.9%，半导体指数涨1.8%】美股盘初，特斯拉涨3.7%，Nebius集团涨4.3%，美光、Anthropic、CoreWeave、Cerebras系统、Lumentum、阿斯麦ADR、闪迪、谷歌A至多涨5.6%，英伟达跌0.2%。中概ETF CQQQ涨0.4%。",
+          "url": "https://wallstreetcn.com/livenews/3215679",
           "source": "华尔街见闻-快讯",
           "ranks": [
             28
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "06时09分"
+          "time_info": "00时34分"
         }
       ]
     }
