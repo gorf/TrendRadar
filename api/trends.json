@@ -1,12 +1,134 @@
 {
-  "generated_at": "2026-12-16T15:56:23.379154+08:00",
-  "total_titles_processed": 580,
+  "generated_at": "2026-12-17T02:47:12.983766+08:00",
+  "total_titles_processed": 309,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "美股",
-      "match_count": 8,
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 6,
       "titles": [
+        {
+          "title": "谷歌公司：沉浸式音频概览测试版已上线Gemini Notebook。",
+          "url": "https://wallstreetcn.com/livenews/3216405",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "02时47分"
+        },
+        {
+          "title": "美国联邦贸易委员会（FTC）：要求谷歌公司支付10亿美元了结指控。 就谷歌违反儿童在线隐私保护法一事达成和解。",
+          "url": "https://wallstreetcn.com/livenews/3216404",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "02时47分"
+        },
+        {
+          "title": "谷歌(GOOG.O)：沉浸式音频概览测试版已上线Gemini Notebook。",
+          "url": "https://flash.jin10.com/detail/20261217020805160800",
+          "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "02时47分"
+        },
+        {
+          "title": "谷歌将在Workspace套餐中纳入Gemini for Business。",
+          "url": "https://wallstreetcn.com/livenews/3216391",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "02时47分"
+        },
+        {
+          "title": "谷歌：在2027年1月31日之前，任何拥有个人Google或Google Workspace账户的用户均可在Google Vids中免费生成最多25个AI视频。",
+          "url": "https://wallstreetcn.com/livenews/3216381",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "02时47分"
+        },
+        {
+          "title": "高知特与谷歌云合作，为客服AI智能体引入行业专属智能",
+          "url": "https://wallstreetcn.com/livenews/3216380",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            27
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "02时47分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "DeepSeekV4.1Flash发布",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&amp;topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
+          "source": "贴吧",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时46分 ~ 02时47分]"
+        },
+        {
+          "title": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
+          "url": "https://www.zhihu.com/question/2116243809835152317",
+          "source": "知乎",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时46分 ~ 02时47分]"
+        },
+        {
+          "title": "怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？",
+          "url": "https://www.zhihu.com/question/2116459641458668892",
+          "source": "知乎",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时46分 ~ 02时47分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "美股三大期指集体反弹 AI概念股回暖纳指期货涨1.4% | 今夜看点",
+          "url": "https://www.cls.cn/detail/2564140",
+          "source": "财联社热门",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时46分 ~ 02时47分]"
+        },
         {
           "title": "美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负",
           "url": "https://wallstreetcn.com/articles/3788207",
@@ -14,238 +136,27 @@
           "ranks": [
             8
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时56分"
-        },
-        {
-          "title": "美股高开低走，Anthropic解锁日大涨7%，美元指数站上106关口，比特币击穿4.5万美元",
-          "url": "https://wallstreetcn.com/articles/3788130",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
+          "appearance_count": 2,
+          "time_info": "[02时46分 ~ 02时47分]"
         },
         {
-          "title": "美股会重演2018年圣诞暴跌吗？科技股仓位降至历史第2百分位，空头须防年末逼空",
-          "url": "https://wallstreetcn.com/articles/3788166",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时56分"
-        },
-        {
-          "title": "甲骨文财报提振市场情绪 PPI通胀公布后美股三大期指涨幅收窄 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2563037",
+          "title": "抛售愈演愈烈！华尔街科技老将清仓英伟达 料美股明年Q1触底",
+          "url": "https://www.cls.cn/detail/2563805",
           "source": "财联社热门",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "摩根大通警告：美股或较高点回撤20%，美联储政策成最大风险",
-          "url": "https://www.cls.cn/detail/2563026",
-          "source": "财联社热门",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "美股会重演2018年圣诞暴跌吗",
-          "url": "https://www.toutiao.com/trending/7719529074799939123/",
-          "source": "今日头条",
-          "ranks": [
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "行业ETF中，半导体ETF美股盘初涨1.57%，全球航空业ETF涨1.24%，网络股指数ETF、科技行业ETF、可选消费ETF、全球科技股指数ETF至多涨0.8%，能源业ETF跌0.3%，医疗业ETF跌0.6%。 标普500指数的11个板块中，房地产板块涨1.1%，可选消费、电信、科技板块至少涨超0.7%。",
-          "url": "https://wallstreetcn.com/livenews/3215682",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "美股开盘：纳斯达克100指数涨0.9%，半导体指数涨1.8%",
-          "url": "https://wallstreetcn.com/livenews/3215680",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            27
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "chatgpt openai",
-      "match_count": 7,
-      "titles": [
-        {
-          "title": "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？",
-          "url": "https://wallstreetcn.com/articles/3788088",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点",
-          "url": "https://www.cls.cn/detail/2562931",
-          "source": "财联社热门",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "OpenAI宣称攻克了比尔猜想",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%AE%A3%E7%A7%B0%E6%94%BB%E5%85%8B%E4%BA%86%E6%AF%94%E5%B0%94%E7%8C%9C%E6%83%B3",
-          "source": "bilibili 热搜",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "OpenAI攻克强力数猜想",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%E6%94%BB%E5%85%8B%E5%BC%BA%E5%8A%9B%E6%95%B0%E7%8C%9C%E6%83%B3",
-          "source": "bilibili 热搜",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "莱文特的数学成果能超过OpenAI吗",
-          "url": "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
-          "source": "bilibili 热搜",
-          "ranks": [
-            11
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时56分"
-        },
-        {
-          "title": "如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？",
-          "url": "https://www.zhihu.com/question/2116092199033164333",
-          "source": "知乎",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "如何看待 2026 年 12 月 15 日，ChatGPT 的聊天模式和 codex 正式合并？",
-          "url": "https://www.zhihu.com/question/2116101745856222039",
-          "source": "知乎",
           "ranks": [
             13
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时56分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "DeepSeekV4.1Flash发布",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&amp;topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
-          "source": "贴吧",
-          "ranks": [
-            2,
-            5
-          ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[00时34分 ~ 15时56分]"
-        },
-        {
-          "title": "怎么看待 deepseek v4.1 flash 1214 在 AA 榜单拿下 41 分？符合你心理预期吗？",
-          "url": "https://www.zhihu.com/question/2116459641458668892",
-          "source": "知乎",
-          "ranks": [
-            12
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时56分"
-        },
-        {
-          "title": "如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？",
-          "url": "https://www.zhihu.com/question/2116136372243272950",
-          "source": "知乎",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
-        {
-          "title": "DeepSeek Flash1214生成实测",
-          "url": "https://search.bilibili.com/all?keyword=DeepSeek%20Flash1214",
-          "source": "bilibili 热搜",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
+          "time_info": "[02时46分 ~ 02时47分]"
         }
       ]
     },
     {
       "keyword_group": "美债",
-      "match_count": 3,
+      "match_count": 2,
       "titles": [
-        {
-          "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
-          "url": "https://wallstreetcn.com/articles/3788013",
-          "source": "华尔街见闻",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时34分"
-        },
         {
           "title": "通胀与信贷压力夹击，道指年内首次转跌！纳指100“死叉”，黄金美债齐涨，原油下挫",
           "url": "https://wallstreetcn.com/articles/3788130",
@@ -253,37 +164,71 @@
           "ranks": [
             1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时56分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时46分 ~ 02时47分]"
         },
         {
-          "title": "德银：不必对美债收益率曲线可能倒挂感到警觉",
-          "url": "https://wallstreetcn.com/livenews/3215700",
+          "title": "布伦特原油日内涨幅达4.0%，报86.54美元/桶。 上海原油连续主力合约日内涨5%，现报561.90元。 美国国债收益率涨幅扩大，30年期美债收益率涨幅突出，投资者关注油价涨势。",
+          "url": "https://wallstreetcn.com/livenews/3216395",
           "source": "华尔街见闻-快讯",
           "ranks": [
-            8
+            12
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时34分"
+          "time_info": "02时47分"
         }
       ]
     },
     {
-      "keyword_group": "谷歌 google gemini",
+      "keyword_group": "chatgpt openai",
       "match_count": 1,
       "titles": [
         {
-          "title": "【美股开盘：纳斯达克100指数涨0.9%，半导体指数涨1.8%】美股盘初，特斯拉涨3.7%，Nebius集团涨4.3%，美光、Anthropic、CoreWeave、Cerebras系统、Lumentum、阿斯麦ADR、闪迪、谷歌A至多涨5.6%，英伟达跌0.2%。中概ETF CQQQ涨0.4%。",
-          "url": "https://wallstreetcn.com/livenews/3215679",
-          "source": "华尔街见闻-快讯",
+          "title": "莱文特的数学成果能超过OpenAI吗",
+          "url": "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
+          "source": "bilibili 热搜",
           "ranks": [
             28
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时46分 ~ 02时47分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "科技股反弹提振市场，纳指涨1%，美光涨超6%，布油涨3%、金价下跌",
+          "url": "https://wallstreetcn.com/articles/3788231",
+          "source": "华尔街见闻",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时46分 ~ 02时47分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美元",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "彭博美元指数创2025年4月2日以来新高。",
+          "url": "https://wallstreetcn.com/livenews/3216401",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "00时34分"
+          "time_info": "02时47分"
         }
       ]
     }
