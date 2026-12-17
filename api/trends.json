@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T08:49:37.430378+08:00",
-  "total_titles_processed": 477,
+  "generated_at": "2026-12-17T14:59:35.415134+08:00",
+  "total_titles_processed": 708,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "谷歌 google gemini",
-      "match_count": 9,
+      "match_count": 10,
       "titles": [
         {
           "title": "谷歌公司：沉浸式音频概览测试版已上线Gemini Notebook。",
@@ -30,6 +30,29 @@
           "time_info": "02时47分"
         },
         {
+          "title": "谷歌发布新版Gemini智能体",
+          "url": "https://www.douyin.com/hot/2811761",
+          "source": "抖音",
+          "ranks": [
+            17,
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时49分 ~ 14时59分]"
+        },
+        {
+          "title": "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化",
+          "url": "https://wallstreetcn.com/articles/3788279",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时59分"
+        },
+        {
           "title": "谷歌(GOOG.O)：沉浸式音频概览测试版已上线Gemini Notebook。",
           "url": "https://flash.jin10.com/detail/20261217020805160800",
           "source": "金十数据",
@@ -52,24 +75,13 @@
           "time_info": "02时47分"
         },
         {
-          "title": "谷歌发布新版Gemini智能体",
-          "url": "https://www.douyin.com/hot/2811761",
-          "source": "抖音",
-          "ranks": [
-            17
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时49分"
-        },
-        {
           "title": "谷歌进军消费级AI智能体市场",
           "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E8%BF%9B%E5%86%9B%E6%B6%88%E8%B4%B9%E7%BA%A7AI%E6%99%BA%E8%83%BD%E4%BD%93%E5%B8%82%E5%9C%BA",
           "source": "bilibili 热搜",
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时49分"
         },
@@ -80,7 +92,7 @@
           "ranks": [
             22
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "08时49分"
         },
@@ -110,7 +122,7 @@
     },
     {
       "keyword_group": "美股",
-      "match_count": 6,
+      "match_count": 8,
       "titles": [
         {
           "title": "芯片利好点燃美股，纳指涨1.5%，美元创21个月新高，原油反弹，黄金比特币双挫",
@@ -119,9 +131,9 @@
           "ranks": [
             1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时49分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时49分 ~ 14时59分]"
         },
         {
           "title": "【早报】深夜，美股科技股全线爆发；原油大涨、黄金回落；科创半导体ETF华夏增持2股",
@@ -130,9 +142,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时49分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时49分 ~ 14时59分]"
+        },
+        {
+          "title": "美股收盘：芯片股强劲反弹费半暴涨6% 道指终结五连跌",
+          "url": "https://www.cls.cn/detail/2564337",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[08时49分 ~ 14时59分]"
         },
         {
           "title": "美股三大期指集体反弹 AI概念股回暖纳指期货涨1.4% | 今夜看点",
@@ -147,15 +170,15 @@
           "time_info": "[02时46分 ~ 08时49分]"
         },
         {
-          "title": "美股收盘：芯片股强劲反弹费半暴涨6% 道指终结五连跌",
-          "url": "https://www.cls.cn/detail/2564337",
-          "source": "财联社热门",
+          "title": "贝森特批评美联储缺乏前瞻性，暗示过度加息拖累美股",
+          "url": "https://wallstreetcn.com/articles/3788285",
+          "source": "华尔街见闻",
           "ranks": [
             4
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "08时49分"
+          "time_info": "14时59分"
         },
         {
           "title": "美股“全线溃败”：银行接棒科技下跌，道指跟着纳指转负",
@@ -178,6 +201,17 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[02时46分 ~ 02时47分]"
+        },
+        {
+          "title": "美股回调何时会演变成大跌？德银列出三种可能的导火索",
+          "url": "https://wallstreetcn.com/articles/3788258",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时59分"
         }
       ]
     },
@@ -190,11 +224,12 @@
           "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28374706&amp;topic_name=DeepSeekV4.1Flash%E5%8F%91%E5%B8%83",
           "source": "贴吧",
           "ranks": [
-            8
+            8,
+            13
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时46分 ~ 08时49分]"
+          "appearance_count": 4,
+          "time_info": "[02时46分 ~ 14时59分]"
         },
         {
           "title": "DeepSeek 逼近 500 tokens/s，人眼根本读不了这么快，大模型继续提速究竟有什么意义？",
@@ -222,37 +257,8 @@
       ]
     },
     {
-      "keyword_group": "chatgpt openai",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "莱文特的数学成果能超过OpenAI吗",
-          "url": "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
-          "source": "bilibili 热搜",
-          "ranks": [
-            28,
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时46分 ~ 08时49分]"
-        },
-        {
-          "title": "Astra 6.3和Skydive突破之后，网络热议：OpenAI将在6个月内解决机器人技术难题？",
-          "url": "https://wallstreetcn.com/articles/3788208",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "08时49分"
-        }
-      ]
-    },
-    {
       "keyword_group": "美债",
-      "match_count": 2,
+      "match_count": 3,
       "titles": [
         {
           "title": "通胀与信贷压力夹击，道指年内首次转跌！纳指100“死叉”，黄金美债齐涨，原油下挫",
@@ -275,6 +281,46 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "02时47分"
+        },
+        {
+          "title": "LPL金融：AI投资放缓或利好债市 中期美债有望受益",
+          "url": "https://flash.jin10.com/detail/20261217141306101800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "14时59分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "莱文特的数学成果能超过OpenAI吗",
+          "url": "https://search.bilibili.com/all?keyword=%E8%8E%B1%E6%96%87%E7%89%B9%E7%9A%84%E6%95%B0%E5%AD%A6%E6%88%90%E6%9E%9C%E8%83%BD%E8%B6%85%E8%BF%87OpenAI%E5%90%97",
+          "source": "bilibili 热搜",
+          "ranks": [
+            28,
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[02时46分 ~ 08时49分]"
+        },
+        {
+          "title": "Astra 6.3和Skydive突破之后，网络热议：OpenAI将在6个月内解决机器人技术难题？",
+          "url": "https://wallstreetcn.com/articles/3788208",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "08时49分"
         }
       ]
     },
