@@ -1,68 +1,140 @@
 {
-  "generated_at": "2026-12-19T01:34:08.050526+08:00",
-  "total_titles_processed": 302,
+  "generated_at": "2026-12-19T05:45:12.447090+08:00",
+  "total_titles_processed": 407,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "证监会",
-      "match_count": 2,
+      "keyword_group": "美股",
+      "match_count": 9,
       "titles": [
         {
-          "title": "证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
-          "url": "https://www.cls.cn/detail/2566409",
+          "title": "系好安全带，今夜，美股史上最大规模期权到期！",
+          "url": "https://wallstreetcn.com/articles/3788431",
+          "source": "华尔街见闻",
+          "ranks": [
+            5,
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[01时33分 ~ 05时45分]"
+        },
+        {
+          "title": "美股三大期指涨跌不一 美光业绩创纪录仍遭抛售 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2566535",
           "source": "财联社热门",
           "ranks": [
-            1
+            5
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时33分 ~ 01时34分]"
+          "appearance_count": 4,
+          "time_info": "[01时33分 ~ 05时45分]"
         },
         {
-          "title": "证监会贯彻中央经济工作会议精神，召开专家企业家座谈会",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34732706",
-          "source": "澎湃新闻",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时33分 ~ 01时34分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
-          "url": "https://www.zhihu.com/question/2117209904180207647",
-          "source": "知乎",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时33分 ~ 01时34分]"
-        },
-        {
-          "title": "谷歌推出Gemini Helium人工智能模型，可降低编程成本。",
-          "url": "https://wallstreetcn.com/livenews/3217755",
+          "title": "周五（12月18日），美股行业ETF普遍收涨，能源业ETF涨2.32%，网络股指数ETF、可选消费ETF涨2%，科技行业ETF涨1.69%，半导体ETF涨0.5%表现靠后。 标普500指数的11个板块中，能源板块涨2.37%，可选消费板块涨2.1%，信息技术/科技板块涨1.78%，电信板块涨1.63%。",
+          "url": "https://wallstreetcn.com/livenews/3217843",
           "source": "华尔街见闻-快讯",
           "ranks": [
-            20
+            10
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "01时34分"
+          "time_info": "05时45分"
+        },
+        {
+          "title": "周五（12月18日），彭博电动汽车价格回报指数涨0.41%，报2695.80点，本周累计上涨2.82%，期内维持上涨状态，12月14日美股盘初显著上涨，17日再次扩大涨幅。",
+          "url": "https://wallstreetcn.com/livenews/3217838",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            15
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
+        },
+        {
+          "title": "美股强势反弹 标普纳指创逾一年最大三日涨幅",
+          "url": "https://flash.jin10.com/detail/20261219050706084800",
+          "source": "金十数据",
+          "ranks": [
+            16
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
+        },
+        {
+          "title": "金十图示：2026年12月18日（周五）美股热门股票行情一览（美股收盘）",
+          "url": "https://flash.jin10.com/detail/20261219050604326800",
+          "source": "金十数据",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
+        },
+        {
+          "title": "金十图示：2026年12月18日（周五）热门中概股行情一览（美股收盘）",
+          "url": "https://flash.jin10.com/detail/20261219050602526800",
+          "source": "金十数据",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
+        },
+        {
+          "title": "本周，美股费城半导体指数累涨10.8%，存储芯片指数涨9.2%，光通信网络指数涨15.5%，半导体设备指数涨10.4%，科技股七巨头指数涨4.3%、超大市值科技股指数涨7.2%。标普累涨约3.3%，道指涨1.2%，纳斯达克100指数涨5.5%。 标普500指数初步收涨1.4%，能源板块涨2.3%，可选消费板块涨2.1%，科技板块涨1.7%。 纳斯达克100指数初步收涨1.5%，成分股中，Applovin初步收涨9.4%，CoreWeave涨7.7%，Axon涨6.3%，CrowdStrike涨5.8%，思科涨4.6%，西部数据跌3.8%，闪迪跌4.5%，美光跌6.2%。",
+          "url": "https://wallstreetcn.com/livenews/3217831",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
+        },
+        {
+          "title": "美股收盘：三大股指收涨 Anthropic涨超12%",
+          "url": "https://flash.jin10.com/detail/20261219050223138800",
+          "source": "金十数据",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
         }
       ]
     },
     {
       "keyword_group": "chatgpt openai",
-      "match_count": 2,
+      "match_count": 4,
       "titles": [
+        {
+          "title": "OpenAI安全主管将向首席研究官报告。（华尔街日报）",
+          "url": "https://wallstreetcn.com/livenews/3217853",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
+        },
+        {
+          "title": "【OpenAI：我们的研究人员往往无法判断其AI工具做出了什么决定】OpenAI表示，其研究人员往往无法判断自己的AI工具在代表他们运行实验时做出了什么决定，即使是在研究人员认为最重要的选择上。在针对他们认为最重要的决策问题时，研究人员在尝试作答的情况下，回答准确率为51%，而随机猜测的准确率仅为33%。OpenAI指出，重要的结果会经过额外的检查。事后，研究人员对Codex约6%的决定提出了异议。OpenAI警告称，异议如此之少可能仅仅意味着研究人员并不知道Codex到底做了什么。 这些发现指出了该行业可能存在的一个日益严重的问题。随着自主代理（autonomous agents）在构建AI的工作中承担更多任务，机器最终可能会在有关该技术的关键决策中占据更大比重。",
+          "url": "https://wallstreetcn.com/livenews/3217850",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            5
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
+        },
         {
           "title": "OpenAI推出面向营销领域的ChatGPT。",
           "url": "https://wallstreetcn.com/livenews/3217769",
@@ -70,7 +142,7 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "01时34分"
         },
@@ -81,43 +153,83 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "01时34分"
         }
       ]
     },
     {
-      "keyword_group": "美股",
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "如何评价 Google DeepMind 于 12 月 18 日发布的新通用模型 Gemini Helium？",
+          "url": "https://www.zhihu.com/question/2117404159565620833",
+          "source": "知乎",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[05时44分 ~ 05时45分]"
+        },
+        {
+          "title": "谷歌创始人布林回归后，多位 AI 元老出走，诺奖团队被拆散，为什么最近 Gemini 反而越来越强了？",
+          "url": "https://www.zhihu.com/question/2117209904180207647",
+          "source": "知乎",
+          "ranks": [
+            11
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[01时33分 ~ 05时45分]"
+        },
+        {
+          "title": "谷歌推出Gemini Helium人工智能模型，可降低编程成本。",
+          "url": "https://wallstreetcn.com/livenews/3217755",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时34分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "证监会",
       "match_count": 2,
       "titles": [
         {
-          "title": "系好安全带，今夜，美股史上最大规模期权到期！",
-          "url": "https://wallstreetcn.com/articles/3788431",
-          "source": "华尔街见闻",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时33分 ~ 01时34分]"
-        },
-        {
-          "title": "美股三大期指涨跌不一 美光业绩创纪录仍遭抛售 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2566535",
+          "title": "证监会贯彻中央经济工作会议精神 召开专家企业家座谈会",
+          "url": "https://www.cls.cn/detail/2566409",
           "source": "财联社热门",
           "ranks": [
-            5
+            1,
+            2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时33分 ~ 01时34分]"
+          "appearance_count": 4,
+          "time_info": "[01时33分 ~ 05时45分]"
+        },
+        {
+          "title": "证监会贯彻中央经济工作会议精神，召开专家企业家座谈会",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34732706",
+          "source": "澎湃新闻",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[01时33分 ~ 05时45分]"
         }
       ]
     },
     {
       "keyword_group": "美债",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
         {
           "title": "空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨",
@@ -127,8 +239,36 @@
             2
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时33分 ~ 01时34分]"
+          "appearance_count": 4,
+          "time_info": "[01时33分 ~ 05时45分]"
+        },
+        {
+          "title": "热门美债交易押注10年期收益率即将跌破4%",
+          "url": "https://wallstreetcn.com/livenews/3217829",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美元",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "美元指数18日上涨",
+          "url": "https://flash.jin10.com/detail/20261219051049798800",
+          "source": "金十数据",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "05时45分"
         }
       ]
     }
