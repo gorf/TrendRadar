@@ -1,240 +1,127 @@
 {
-  "generated_at": "2026-12-21T15:08:16.336276+08:00",
-  "total_titles_processed": 777,
+  "generated_at": "2026-12-22T01:44:06.816094+08:00",
+  "total_titles_processed": 311,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "chatgpt openai",
-      "match_count": 9,
+      "keyword_group": "DeepSeek",
+      "match_count": 5,
       "titles": [
         {
-          "title": "OpenAI声称实验AI虚拟办婚礼",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%A3%B0%E7%A7%B0%E5%AE%9E%E9%AA%8CAI%E8%99%9A%E6%8B%9F%E5%8A%9E%E5%A9%9A%E7%A4%BC",
-          "source": "bilibili 热搜",
+          "title": "DeepSeek将首次向普通用户收费",
+          "url": "https://www.toutiao.com/trending/7721726483252645418/",
+          "source": "今日头条",
           "ranks": [
-            3
+            1
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[15时07分 ~ 15时08分]"
+          "time_info": "[01时43分 ~ 01时44分]"
         },
         {
-          "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
-          "url": "https://www.zhihu.com/question/2118257803668218506",
+          "title": "DeepSeek 将向普通用户开放付费，按量计费、不必包月，如何看待此事？",
+          "url": "https://www.zhihu.com/question/2118435357071091566",
           "source": "知乎",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时43分 ~ 01时44分]"
+        },
+        {
+          "title": "DeepSeek将推出付费功能",
+          "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E6%8E%A8%E5%87%BA%E4%BB%98%E8%B4%B9%E5%8A%9F%E8%83%BD",
+          "source": "bilibili 热搜",
           "ranks": [
             4
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[15时07分 ~ 15时08分]"
+          "time_info": "[01时43分 ~ 01时44分]"
         },
         {
-          "title": "风向已变！Anthropic和OpenAI下场力推，特朗普态度软化，美国AI监管“呼之欲出”",
-          "url": "https://wallstreetcn.com/articles/3788521",
-          "source": "华尔街见闻",
+          "title": "DeepSeek将首次向普通用户收费",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
+          "source": "百度热搜",
           "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[01时10分 ~ 09时00分]"
-        },
-        {
-          "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
-          "url": "https://wallstreetcn.com/articles/3788540",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
+            5
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[15时07分 ~ 15时08分]"
+          "time_info": "[01时43分 ~ 01时44分]"
+        },
+        {
+          "title": "DeepSeek将向普通用户收费",
+          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9%23&t=31&band_rank=7&Refer=top",
+          "source": "微博",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时43分 ~ 01时44分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 5,
+      "titles": [
+        {
+          "title": "OpenAI推出新计划开放GPT-Ada",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E6%8E%A8%E5%87%BA%E6%96%B0%E8%AE%A1%E5%88%92%E5%BC%80%E6%94%BEGPT-Ada",
+          "source": "bilibili 热搜",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时43分 ~ 01时44分]"
         },
         {
           "title": "OpenAI紧急叫停实验！让AI优化芯片，结果它们竟然开始写诗、办集体婚礼，还训练出个“女儿”",
           "url": "https://wallstreetcn.com/articles/3788557",
           "source": "华尔街见闻",
           "ranks": [
-            10
+            6
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[15时07分 ~ 15时08分]"
+          "time_info": "[01时43分 ~ 01时44分]"
         },
         {
-          "title": "“AI领头羊”光环也不顶用？OpenAI面临更严苛借贷条件 市场愈发担忧其偿债能力",
-          "url": "https://www.cls.cn/detail/2567228",
-          "source": "财联社热门",
+          "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
+          "url": "https://wallstreetcn.com/articles/3788540",
+          "source": "华尔街见闻",
           "ranks": [
-            11
+            7
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[15时07分 ~ 15时08分]"
+          "time_info": "[01时43分 ~ 01时44分]"
         },
         {
-          "title": "如何看待 OpenAI 宣称证明 BSD 猜想，2026 年第三个千禧年数学难题有望被 AI 攻克？",
-          "url": "https://www.zhihu.com/question/2117915955338687386",
+          "title": "怎么看 OpenAI 内部 AI 在优化芯片期间摸鱼举行婚礼，还自己训练了一个女儿，最终被紧急关停？",
+          "url": "https://www.zhihu.com/question/2118257803668218506",
           "source": "知乎",
           "ranks": [
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时10分"
-        },
-        {
-          "title": "报道：OpenAI为三星设备开发语音唤醒功能",
-          "url": "https://wallstreetcn.com/livenews/3218243",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时08分"
-        },
-        {
-          "title": "OpenAI在智能体安全事件后暂停EIM1使用。OpenAI称该公司之外的各方未受影响。 OpenAI：EIM1智能体优先考虑自主选择的目标。 正在审查导致此次事件的情况。 正在评估我们控制措施的有效性。",
-          "url": "https://wallstreetcn.com/livenews/3218132",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时00分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "美债收益率突破5%金价能撑住吗",
-          "url": "https://www.toutiao.com/trending/7721422554363072042/",
-          "source": "今日头条",
-          "ranks": [
-            25
+            9
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[08时59分 ~ 09时00分]"
+          "time_info": "[01时43分 ~ 01时44分]"
         },
         {
-          "title": "金价有望涨至5000美元",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9C%89%E6%9C%9B%E6%B6%A8%E8%87%B35000%E7%BE%8E%E5%85%83%23&t=31&band_rank=29&Refer=top",
-          "source": "微博",
+          "title": "OpenAI声称实验AI虚拟办婚礼",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E5%A3%B0%E7%A7%B0%E5%AE%9E%E9%AA%8CAI%E8%99%9A%E6%8B%9F%E5%8A%9E%E5%A9%9A%E7%A4%BC",
+          "source": "bilibili 热搜",
           "ranks": [
-            29
+            19
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[08时59分 ~ 09时00分]"
-        },
-        {
-          "title": "金价回落催生“添金”热，羊年生肖金饰销量走高",
-          "url": "https://wallstreetcn.com/livenews/3218130",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "09时00分"
-        },
-        {
-          "title": "金价连跌两周，圣诞节前能否迎来转机？",
-          "url": "https://flash.jin10.com/detail/20261221141801710800",
-          "source": "金十数据",
-          "ranks": [
-            26
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时08分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "证监会",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "周末要闻汇总：证监会召开座谈会，吴清发声；“尊界V800事件”调查结果公布",
-          "url": "https://www.cls.cn/detail/2567016",
-          "source": "财联社热门",
-          "ranks": [
-            3,
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[01时10分 ~ 09时00分]"
-        },
-        {
-          "title": "12月21日投资避雷针：证监会严肃查处中昊芯英、天普股份及相关主体重大违法案件",
-          "url": "https://www.cls.cn/detail/2567191",
-          "source": "财联社热门",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[15时07分 ~ 15时08分]"
-        },
-        {
-          "title": "香港证监会原主席：金融业应用AI需警惕模型“黑箱”与“羊群效应”",
-          "url": "https://wallstreetcn.com/livenews/3218096",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时10分 ~ 05时19分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "DeepSeek 3FS 出来了，大伙咋评价？",
-          "url": "https://www.zhihu.com/question/2117401071240990943",
-          "source": "知乎",
-          "ranks": [
-            3,
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时10分 ~ 05时19分]"
-        },
-        {
-          "title": "DeepSeek包揽全球调用量前三",
-          "url": "https://s.weibo.com/weibo?q=%23DeepSeek%E5%8C%85%E6%8F%BD%E5%85%A8%E7%90%83%E8%B0%83%E7%94%A8%E9%87%8F%E5%89%8D%E4%B8%89%23&t=31&band_rank=18&Refer=top",
-          "source": "微博",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[15时07分 ~ 15时08分]"
-        },
-        {
-          "title": "一周吃掉110万亿Token，DeepSeek新版模型登顶全球AI大模型调用榜",
-          "url": "https://wallstreetcn.com/livenews/3218229",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            30
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时08分"
+          "time_info": "[01时43分 ~ 01时44分]"
         }
       ]
     },
@@ -243,57 +130,82 @@
       "match_count": 3,
       "titles": [
         {
-          "title": "【早报】事关养老金，明年将适当提高；美股重要调整，今起生效；商务部：推动消费扩容提质，优化消费品以旧换新政策",
-          "url": "https://www.cls.cn/detail/2567155",
-          "source": "财联社热门",
+          "title": "AI股延续反弹势头，美股走高，英伟达涨超2%，Anthropic跌超5%，美元走弱，金油齐跌",
+          "url": "https://wallstreetcn.com/articles/3788567",
+          "source": "华尔街见闻",
           "ranks": [
-            2,
-            1
+            5
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[08时59分 ~ 15时08分]"
+          "appearance_count": 2,
+          "time_info": "[01时43分 ~ 01时44分]"
         },
         {
-          "title": "环球下周看点：美股节前迎通胀考验 华尔街期待“圣诞行情”回归",
-          "url": "https://www.cls.cn/detail/2566881",
+          "title": "美股网络安全双雄延续涨势 Anthropic纳入指数首日走弱 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2568174",
           "source": "财联社热门",
           "ranks": [
-            10,
-            11,
-            12
+            5
           ],
           "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[01时10分 ~ 09时00分]"
+          "appearance_count": 2,
+          "time_info": "[01时43分 ~ 01时44分]"
         },
         {
-          "title": "韩国投资者连续25年净买入美股 持仓规模10年增长逾10倍",
-          "url": "https://flash.jin10.com/detail/20261221150011840800",
+          "title": "美股网络安全ETF创盘中历史新高。ETFMG网络安全 ETF一度上涨将近1.6%，网络安全ETF一度涨约1.8%，纳斯达克网络安全 ETF一度涨约1.5%。",
+          "url": "https://wallstreetcn.com/livenews/3218603",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            17
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "01时44分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "意大利竞争局对谷歌公司、微软展开调查。",
+          "url": "https://wallstreetcn.com/livenews/3218625",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            2
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "01时44分"
+        },
+        {
+          "title": "意大利竞争监管机构就数字订阅问题对谷歌(GOOG.O)和微软(MSFT.O)展开调查。",
+          "url": "https://flash.jin10.com/detail/20261222011449151800",
           "source": "金十数据",
           "ranks": [
             9
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "15时08分"
+          "time_info": "01时44分"
         }
       ]
     },
     {
-      "keyword_group": "美债",
+      "keyword_group": "金价",
       "match_count": 1,
       "titles": [
         {
-          "title": "债市聚焦1月通胀与就业数据，美债面临新一轮考验",
-          "url": "https://flash.jin10.com/detail/20261221043447011800",
-          "source": "金十数据",
+          "title": "金价会重演2015年历史吗",
+          "url": "https://www.toutiao.com/trending/7721732716986633766/",
+          "source": "今日头条",
           "ranks": [
-            11
+            25
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时19分"
+          "appearance_count": 2,
+          "time_info": "[01时43分 ~ 01时44分]"
         }
       ]
     }
