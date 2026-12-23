@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T05:19:03.640509+08:00",
-  "total_titles_processed": 310,
+  "generated_at": "2026-12-23T10:01:34.290364+08:00",
+  "total_titles_processed": 503,
   "failed_sources": [],
   "trends": [
     {
@@ -23,11 +23,12 @@
           "url": "https://wallstreetcn.com/articles/3788650",
           "source": "华尔街见闻",
           "ranks": [
-            9
+            9,
+            7
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[05时18分 ~ 05时19分]"
+          "appearance_count": 3,
+          "time_info": "[05时18分 ~ 10时01分]"
         },
         {
           "title": "OpenAI扩大金融数据合作",
@@ -36,7 +37,7 @@
           "ranks": [
             8
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时19分"
         },
@@ -47,7 +48,7 @@
           "ranks": [
             15
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时19分"
         },
@@ -58,7 +59,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时19分"
         },
@@ -69,7 +70,68 @@
           "ranks": [
             25
           ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "05时19分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 5,
+      "titles": [
+        {
+          "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2569423",
+          "source": "财联社热门",
+          "ranks": [
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[05时18分 ~ 10时01分]"
+        },
+        {
+          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+          "url": "https://wallstreetcn.com/articles/3788662",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
           "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时01分"
+        },
+        {
+          "title": "【早报】深夜，英伟达信用评级遭下调；美股存储、半导体板块，全线重挫；原油大涨、黄金收跌",
+          "url": "https://www.cls.cn/detail/2569585",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时01分"
+        },
+        {
+          "title": "美股收盘：芯片股重挫 纳指跌逾1%终结四连涨 英伟达信用评级遭下调",
+          "url": "https://www.cls.cn/detail/2569564",
+          "source": "财联社热门",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "10时01分"
+        },
+        {
+          "title": "美股费城半导体指数跌4.7%，存储芯片指数跌5%收于“日高”附近，光通信网络指数跌6.1%，半导体设备指数跌4.4%，科技股七巨头指数跌0.7%、超大市值科技股指数跌1.2%。 纳斯达克100指数初步收跌1.3%，成分股中，铿腾电子初步收跌14.1%，新思科技跌11%跌幅第二大，泰瑞达、Lumentum跌超8%，Rocket Lab、迈威尔科技、MPWR、Astera Labs跌超7%，Nebius集团、闪迪跌超5%，CoreWeave跌4.9%，英伟达跌4.7%，拼多多ADR涨超1%，吉利德科学涨3.8%，比特币涨超4%重返4.7万美元之际，Strategy涨6.4%。 标普500指数初步收跌0.4%，科技板块跌2%，能源板块涨1.6%。",
+          "url": "https://wallstreetcn.com/livenews/3219340",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            7
+          ],
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时19分"
         }
@@ -108,35 +170,7 @@
           "ranks": [
             16
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "05时19分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "美股连涨势头被强行打断 AI产业链个股领跌 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2569423",
-          "source": "财联社热门",
-          "ranks": [
-            5
-          ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[05时18分 ~ 05时19分]"
-        },
-        {
-          "title": "美股费城半导体指数跌4.7%，存储芯片指数跌5%收于“日高”附近，光通信网络指数跌6.1%，半导体设备指数跌4.4%，科技股七巨头指数跌0.7%、超大市值科技股指数跌1.2%。 纳斯达克100指数初步收跌1.3%，成分股中，铿腾电子初步收跌14.1%，新思科技跌11%跌幅第二大，泰瑞达、Lumentum跌超8%，Rocket Lab、迈威尔科技、MPWR、Astera Labs跌超7%，Nebius集团、闪迪跌超5%，CoreWeave跌4.9%，英伟达跌4.7%，拼多多ADR涨超1%，吉利德科学涨3.8%，比特币涨超4%重返4.7万美元之际，Strategy涨6.4%。 标普500指数初步收跌0.4%，科技板块跌2%，能源板块涨1.6%。",
-          "url": "https://wallstreetcn.com/livenews/3219340",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            7
-          ],
-          "is_new": true,
           "appearance_count": 1,
           "time_info": "05时19分"
         }
@@ -153,7 +187,7 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时19分"
         },
@@ -164,7 +198,7 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时19分"
         }
@@ -179,11 +213,12 @@
           "url": "https://search.bilibili.com/all?keyword=DeepSeek%E5%B0%86%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9",
           "source": "bilibili 热搜",
           "ranks": [
-            13
+            13,
+            11
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[05时18分 ~ 05时19分]"
+          "appearance_count": 3,
+          "time_info": "[05时18分 ~ 10时01分]"
         }
       ]
     },
@@ -198,7 +233,7 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "05时19分"
         }
