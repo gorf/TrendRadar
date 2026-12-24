@@ -1,8 +1,199 @@
 {
-  "generated_at": "2026-12-24T06:43:53.099736+08:00",
-  "total_titles_processed": 422,
+  "generated_at": "2026-12-24T11:04:42.213166+08:00",
+  "total_titles_processed": 638,
   "failed_sources": [],
   "trends": [
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 8,
+      "titles": [
+        {
+          "title": "OpenAI：决定在更严格限制下恢复EIM-1内部使用",
+          "url": "https://wallstreetcn.com/livenews/3220095",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            4
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        },
+        {
+          "title": "OpenAI疑似摸到RSI门槛",
+          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376890&amp;topic_name=OpenAI%E7%96%91%E4%BC%BC%E6%91%B8%E5%88%B0RSI%E9%97%A8%E6%A7%9B",
+          "source": "贴吧",
+          "ranks": [
+            17,
+            20
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[01时07分 ~ 11时04分]"
+        },
+        {
+          "title": "OpenAI扩大加拿大业务布局",
+          "url": "https://flash.jin10.com/detail/20261224055715119800",
+          "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时43分"
+        },
+        {
+          "title": "OpenAI：决定在更严格限制下恢复EIM-1内部使用",
+          "url": "https://flash.jin10.com/detail/20261224102308231800",
+          "source": "金十数据",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        },
+        {
+          "title": "OpenAI：决定在更严格限制下恢复EIM-1内部使用。",
+          "url": "https://flash.jin10.com/detail/20261224101756510800",
+          "source": "金十数据",
+          "ranks": [
+            13
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        },
+        {
+          "title": "OpenAI：未发现任何证据表明EIM-1事件影响了公司以外的任何人，也没有迹象显示EIM-1独立突破了遏制措施。",
+          "url": "https://flash.jin10.com/detail/20261224101712174800",
+          "source": "金十数据",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        },
+        {
+          "title": "OpenAI称放缓其AI能力提升速度 呼吁制定统一的AI能力上限",
+          "url": "https://flash.jin10.com/detail/20261224051153548800",
+          "source": "金十数据",
+          "ranks": [
+            28
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时43分"
+        },
+        {
+          "title": "OpenAI首席执行官Altman：随着超级智能问世，联邦政府给出清晰指引，将惠及美国民众以及整个行业。统一的安全标准尤其重要，能够引导前沿领域的决策与风险管理，让产业生态的运行更具可预期性。为此，我们提议设立一家联邦机构，承担双重职责：保护民众免受人工智能可能带来的重大伤害，同时确保世界各地的人们能够充分获取这项技术及其红利。",
+          "url": "https://wallstreetcn.com/livenews/3220001",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            30
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时43分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 8,
+      "titles": [
+        {
+          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+          "url": "https://wallstreetcn.com/articles/3788662",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时07分 ~ 06时43分]"
+        },
+        {
+          "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
+          "url": "https://wallstreetcn.com/articles/3788746",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        },
+        {
+          "title": "【早报】深夜，美股芯片股集体反弹；俄罗斯：24日至26日全线临时停火；原油大幅下挫、黄金反弹收涨",
+          "url": "https://www.cls.cn/detail/2571075",
+          "source": "财联社热门",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        },
+        {
+          "title": "美股期指又遇通胀压力 “圣诞老人行情”面临不确定性 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2570877",
+          "source": "财联社热门",
+          "ranks": [
+            8,
+            7,
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[01时07分 ~ 11时04分]"
+        },
+        {
+          "title": "美股收盘：英伟达领衔芯片股反弹 道指重返5万点上方 Anthropic涨约11%",
+          "url": "https://www.cls.cn/detail/2571059",
+          "source": "财联社热门",
+          "ranks": [
+            6
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        },
+        {
+          "title": "大豆基金收涨1.5%，与纳指ETF领跑美股大类资产类ETF，布油基金跌3%",
+          "url": "https://wallstreetcn.com/livenews/3220015",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时43分"
+        },
+        {
+          "title": "美股三大指数集体上涨",
+          "url": "https://www.douyin.com/hot/2830495",
+          "source": "抖音",
+          "ranks": [
+            19
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        },
+        {
+          "title": "周三（12月23日），半导体ETF收涨1.76%，领跑美股行业ETF，全球航空业ETF涨1.41%，工业指数ETF、科技行业ETF、全球科技股指数ETF至少涨1.16%，网络股指数ETF涨0.48%，可选消费ETF涨0.26%，能源业ETF涨0.15%。",
+          "url": "https://wallstreetcn.com/livenews/3220007",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "06时43分"
+        }
+      ]
+    },
     {
       "keyword_group": "DeepSeek",
       "match_count": 6,
@@ -14,9 +205,9 @@
           "ranks": [
             2
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "06时43分"
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[06时43分 ~ 11时04分]"
         },
         {
           "title": "Deepseek V4.1-Flash-1214 好用吗？",
@@ -76,109 +267,8 @@
       ]
     },
     {
-      "keyword_group": "chatgpt openai",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "OpenAI疑似摸到RSI门槛",
-          "url": "https://tieba.baidu.com/hottopic/browse/hottopic?topic_id=28376890&amp;topic_name=OpenAI%E7%96%91%E4%BC%BC%E6%91%B8%E5%88%B0RSI%E9%97%A8%E6%A7%9B",
-          "source": "贴吧",
-          "ranks": [
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时07分 ~ 06时43分]"
-        },
-        {
-          "title": "OpenAI扩大加拿大业务布局",
-          "url": "https://flash.jin10.com/detail/20261224055715119800",
-          "source": "金十数据",
-          "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "06时43分"
-        },
-        {
-          "title": "OpenAI称放缓其AI能力提升速度 呼吁制定统一的AI能力上限",
-          "url": "https://flash.jin10.com/detail/20261224051153548800",
-          "source": "金十数据",
-          "ranks": [
-            28
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "06时43分"
-        },
-        {
-          "title": "OpenAI首席执行官Altman：随着超级智能问世，联邦政府给出清晰指引，将惠及美国民众以及整个行业。统一的安全标准尤其重要，能够引导前沿领域的决策与风险管理，让产业生态的运行更具可预期性。为此，我们提议设立一家联邦机构，承担双重职责：保护民众免受人工智能可能带来的重大伤害，同时确保世界各地的人们能够充分获取这项技术及其红利。",
-          "url": "https://wallstreetcn.com/livenews/3220001",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            30
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "06时43分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
-          "url": "https://wallstreetcn.com/articles/3788662",
-          "source": "华尔街见闻",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时07分 ~ 06时43分]"
-        },
-        {
-          "title": "美股期指又遇通胀压力 “圣诞老人行情”面临不确定性 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2570877",
-          "source": "财联社热门",
-          "ranks": [
-            8,
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时07分 ~ 06时43分]"
-        },
-        {
-          "title": "大豆基金收涨1.5%，与纳指ETF领跑美股大类资产类ETF，布油基金跌3%",
-          "url": "https://wallstreetcn.com/livenews/3220015",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            19
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "06时43分"
-        },
-        {
-          "title": "周三（12月23日），半导体ETF收涨1.76%，领跑美股行业ETF，全球航空业ETF涨1.41%，工业指数ETF、科技行业ETF、全球科技股指数ETF至少涨1.16%，网络股指数ETF涨0.48%，可选消费ETF涨0.26%，能源业ETF涨0.15%。",
-          "url": "https://wallstreetcn.com/livenews/3220007",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            24
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "06时43分"
-        }
-      ]
-    },
-    {
       "keyword_group": "金价",
-      "match_count": 1,
+      "match_count": 3,
       "titles": [
         {
           "title": "国际贵金属年终盘点：多重利空接踵而至 金价或创13年来最大年度跌幅",
@@ -191,6 +281,45 @@
           "is_new": false,
           "appearance_count": 2,
           "time_info": "[01时07分 ~ 06时43分]"
+        },
+        {
+          "title": "金十图示：2026年12月24日（周四）上海金早盘价为781.27元/克，较国际金价(779.82元/克)，高1.45元/克",
+          "url": "https://flash.jin10.com/detail/20261224102629921800",
+          "source": "金十数据",
+          "ranks": [
+            7
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        },
+        {
+          "title": "中信证券：金价底部渐明，重视黄金板块配置",
+          "url": "https://wallstreetcn.com/livenews/3220063",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            25
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "证监会",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "香港证监会：对从事虚拟资产相关活动的持牌人士订明考试规定",
+          "url": "https://wallstreetcn.com/livenews/3220073",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            18
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "11时04分"
         }
       ]
     },
