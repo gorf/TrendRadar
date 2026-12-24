@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T11:04:42.213166+08:00",
-  "total_titles_processed": 638,
+  "generated_at": "2026-12-24T19:17:00.079951+08:00",
+  "total_titles_processed": 889,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "chatgpt openai",
-      "match_count": 8,
+      "match_count": 9,
       "titles": [
         {
           "title": "OpenAI：决定在更严格限制下恢复EIM-1内部使用",
@@ -14,7 +14,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
         },
@@ -24,11 +24,23 @@
           "source": "贴吧",
           "ranks": [
             17,
-            20
+            20,
+            30
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[01时07分 ~ 11时04分]"
+          "appearance_count": 5,
+          "time_info": "[01时07分 ~ 19时17分]"
+        },
+        {
+          "title": "OpenAI CEO：AI模型已在某些方面超越人类，应设联邦机构划定智能上限！",
+          "url": "https://www.cls.cn/detail/2571216",
+          "source": "财联社热门",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[19时16分 ~ 19时17分]"
         },
         {
           "title": "OpenAI扩大加拿大业务布局",
@@ -48,7 +60,7 @@
           "ranks": [
             10
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
         },
@@ -59,7 +71,7 @@
           "ranks": [
             13
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
         },
@@ -70,7 +82,7 @@
           "ranks": [
             14
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
         },
@@ -103,6 +115,17 @@
       "match_count": 8,
       "titles": [
         {
+          "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
+          "url": "https://wallstreetcn.com/articles/3788746",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[11时04分 ~ 19时17分]"
+        },
+        {
           "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
           "url": "https://wallstreetcn.com/articles/3788662",
           "source": "华尔街见闻",
@@ -114,24 +137,13 @@
           "time_info": "[01时07分 ~ 06时43分]"
         },
         {
-          "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
-          "url": "https://wallstreetcn.com/articles/3788746",
-          "source": "华尔街见闻",
-          "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "11时04分"
-        },
-        {
           "title": "【早报】深夜，美股芯片股集体反弹；俄罗斯：24日至26日全线临时停火；原油大幅下挫、黄金反弹收涨",
           "url": "https://www.cls.cn/detail/2571075",
           "source": "财联社热门",
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
         },
@@ -155,7 +167,7 @@
           "ranks": [
             6
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
         },
@@ -177,7 +189,7 @@
           "ranks": [
             19
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
         },
@@ -268,7 +280,7 @@
     },
     {
       "keyword_group": "金价",
-      "match_count": 3,
+      "match_count": 4,
       "titles": [
         {
           "title": "国际贵金属年终盘点：多重利空接踵而至 金价或创13年来最大年度跌幅",
@@ -283,13 +295,24 @@
           "time_info": "[01时07分 ~ 06时43分]"
         },
         {
+          "title": "金价年末偏空连续回落",
+          "url": "https://www.toutiao.com/trending/7722662641319022089/",
+          "source": "今日头条",
+          "ranks": [
+            29
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[19时16分 ~ 19时17分]"
+        },
+        {
           "title": "金十图示：2026年12月24日（周四）上海金早盘价为781.27元/克，较国际金价(779.82元/克)，高1.45元/克",
           "url": "https://flash.jin10.com/detail/20261224102629921800",
           "source": "金十数据",
           "ranks": [
             7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
         },
@@ -300,7 +323,7 @@
           "ranks": [
             25
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
         }
@@ -308,7 +331,7 @@
     },
     {
       "keyword_group": "证监会",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
         {
           "title": "香港证监会：对从事虚拟资产相关活动的持牌人士订明考试规定",
@@ -317,9 +340,37 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "11时04分"
+        },
+        {
+          "title": "中国人民银行行长潘功胜与中国证监会主席吴清举行会谈",
+          "url": "https://wallstreetcn.com/livenews/3220360",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时17分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "银行消保 金融监管 人民银行",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "中国人民银行行长潘功胜会见香港金融管理局总裁余伟文",
+          "url": "https://wallstreetcn.com/livenews/3220341",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            28
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "19时17分"
         }
       ]
     },
