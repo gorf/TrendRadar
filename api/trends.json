@@ -1,292 +1,78 @@
 {
-  "generated_at": "2026-12-25T21:24:16.222033+08:00",
-  "total_titles_processed": 907,
+  "generated_at": "2026-12-26T03:39:51.432706+08:00",
+  "total_titles_processed": 311,
   "failed_sources": [],
   "trends": [
     {
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "马斯克回应对其人工智能（AI）研发能力的质疑：如果让现有超级智能（SI）公司从零开始创建SpaceX和特斯拉，它们是否有能力做到？ 我当初创立OpenAI，是因为认为谷歌联合创始人拉里·佩奇对AI安全缺乏足够重视，而佩奇曾因我主张以人为本而称我为物种主义者。 后来，Anthropic又从OpenAI分拆出来。",
+          "url": "https://wallstreetcn.com/livenews/3221084",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时39分"
+        },
+        {
+          "title": "马斯克：（回应对其AI研发能力的质疑）如果让现有超级智能（SI）公司从零开始创建SpaceX和特斯拉，它们是否有能力做到？我当初创立OpenAI，是因为认为谷歌联合创始人拉里·佩奇对AI安全缺乏足够重视，而佩奇曾因我主张以人为本而称我为物种主义者。后来，Anthropic又从OpenAI分拆出来。",
+          "url": "https://flash.jin10.com/detail/20261226023921289800",
+          "source": "金十数据",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时39分"
+        },
+        {
+          "title": "谷歌Antigravity正式支持中文",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAntigravity%E6%AD%A3%E5%BC%8F%E6%94%AF%E6%8C%81%E4%B8%AD%E6%96%87",
+          "source": "bilibili 热搜",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时39分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "证监会",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34787473",
+          "source": "澎湃新闻",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "03时39分"
+        }
+      ]
+    },
+    {
       "keyword_group": "美股",
-      "match_count": 10,
+      "match_count": 1,
       "titles": [
         {
           "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
           "url": "https://wallstreetcn.com/articles/3788839",
           "source": "华尔街见闻",
           "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[13时20分 ~ 21时24分]"
-        },
-        {
-          "title": "美股收盘：三大指数齐涨迎圣诞 芯片股逆势走弱 Anthropic创上市新高",
-          "url": "https://www.cls.cn/detail/2572282",
-          "source": "财联社热门",
-          "ranks": [
-            3,
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[07时23分 ~ 13时21分]"
-        },
-        {
-          "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
-          "url": "https://wallstreetcn.com/articles/3788746",
-          "source": "华尔街见闻",
-          "ranks": [
             3
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "02时31分"
-        },
-        {
-          "title": "周四（12月24日），美股行业ETF普遍收涨，金融业ETF涨1.01%，医疗业ETF、银行业ETF、网络股指数ETF至少涨0.9%，能源业ETF、区域银行ETF、全球航空业ETF至少涨0.84%，半导体ETF跌0.67%。 2026年迄今，能源业ETF累计上涨42.55%，生物科技指数ETF涨31.77%，半导体ETF涨24.91%。",
-          "url": "https://wallstreetcn.com/livenews/3220544",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        },
-        {
-          "title": "美股收盘：三大股指收涨",
-          "url": "https://flash.jin10.com/detail/20261225020109933800",
-          "source": "金十数据",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        },
-        {
-          "title": "本周，标普累涨1.7%，道指涨1.8%，纳斯达克100指数涨0.6%。美股费城半导体指数累跌4.3%，存储芯片指数跌5.2%，光通信网络指数跌5.7%，半导体设备指数跌1.8%，科技股七巨头指数涨2.3%、超大市值科技股指数涨1.2%。 周四当天，美国股市提前收盘，标普500指数初步收涨0.6%，房地产、电信板块涨超1%，科技板块涨0.2%表现最差。 纳斯达克100指数初步收涨0.4%，成分股中，加密货币概念股Strategy初步收涨7.2%，Axon涨3.9%，Workday、CoreWeave、Adobe、T-Mobile至少涨1.9%，Diamondback能源涨1.5%，MPWR跌1.8%，阿斯麦ADR跌2.2%，lumentum、英特尔跌2.3%，迈威尔科技跌3%，Astera Lab跌3.2%，泰瑞达跌3.5%。 周五，美股将休市。",
-          "url": "https://wallstreetcn.com/livenews/3220540",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        },
-        {
-          "title": "美股费城半导体指数跌幅扩大至将近0.7%，ETF跌超0.5%。",
-          "url": "https://wallstreetcn.com/livenews/3220534",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        },
-        {
-          "title": "金十图示：2026年12月24日（周四）美股热门股票行情一览（美股盘中）",
-          "url": "https://flash.jin10.com/detail/20261225013138016800",
-          "source": "金十数据",
-          "ranks": [
-            15
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        },
-        {
-          "title": "金十图示：2026年12月24日（周四）热门中概股行情一览（美股盘中）",
-          "url": "https://flash.jin10.com/detail/20261225013049424800",
-          "source": "金十数据",
-          "ranks": [
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        },
-        {
-          "title": "美股多只网络安全ETF盘中刷新历史纪录。 CIBR与HACK两只ETF均涨超1%，BUG ETF涨近2%，该ETF今年以来价格已经实现翻倍。 个股中，Fortinet、思科、派拓网络PANW、Arista Networks等个股均创52周新高。",
-          "url": "https://wallstreetcn.com/livenews/3220527",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "证监会",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "央行行长潘功胜与证监会主席吴清举行会谈",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34778591",
-          "source": "澎湃新闻",
-          "ranks": [
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        },
-        {
-          "title": "证监会就资本市场改革发展稳定相关工作与中国人民银行、国务院国资委、金融监管总局等交流",
-          "url": "https://wallstreetcn.com/livenews/3220956",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            19
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "21时24分"
-        },
-        {
-          "title": "证监会：虚高评级可注销备案",
-          "url": "https://wallstreetcn.com/livenews/3220929",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            26
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "21时24分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "中长期美债收益率本周涨超5个基点",
-          "url": "https://wallstreetcn.com/livenews/3220607",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时23分"
-        },
-        {
-          "title": "圣诞节前夕AI交易延续复苏，标普有望录得周线两连涨，Anthropic涨超4%，美债持平，金涨油跌",
-          "url": "https://wallstreetcn.com/articles/3788839",
-          "source": "华尔街见闻",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        },
-        {
-          "title": "美债面临1830亿美元供给的额外压力",
-          "url": "https://wallstreetcn.com/livenews/3220517",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            28
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时31分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "谷歌Antigravity正式支持中文",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAntigravity%E6%AD%A3%E5%BC%8F%E6%94%AF%E6%8C%81%E4%B8%AD%E6%96%87",
-          "source": "bilibili 热搜",
-          "ranks": [
-            2
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "21时24分"
-        },
-        {
-          "title": "Google重置Gemini配额",
-          "url": "https://search.bilibili.com/all?keyword=Google%E9%87%8D%E7%BD%AEGemini%E9%85%8D%E9%A2%9D",
-          "source": "bilibili 热搜",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[13时20分 ~ 13时21分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "chatgpt openai",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....",
-          "url": "https://wallstreetcn.com/articles/3788836",
-          "source": "华尔街见闻",
-          "ranks": [
-            7,
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时31分 ~ 13时21分]"
-        },
-        {
-          "title": "亚马逊正讨论与Meta和OpenAI的智能体进行整合。（英国金融时报）",
-          "url": "https://wallstreetcn.com/livenews/3220930",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            27
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "21时24分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "如何看待 Deepseek 拿着最少的卡却被抱着最大的期望？",
-          "url": "https://www.zhihu.com/question/2119460478824996971",
-          "source": "知乎",
-          "ranks": [
-            6,
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时31分 ~ 07时23分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "金价回调，消费者购金意愿升温",
-          "url": "https://wallstreetcn.com/livenews/3220589",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "07时23分"
+          "time_info": "03时39分"
         }
       ]
     }
