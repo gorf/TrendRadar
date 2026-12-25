@@ -1,12 +1,35 @@
 {
-  "generated_at": "2026-12-25T07:23:49.967859+08:00",
-  "total_titles_processed": 426,
+  "generated_at": "2026-12-25T13:21:09.124127+08:00",
+  "total_titles_processed": 659,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 9,
+      "match_count": 10,
       "titles": [
+        {
+          "title": "美股收盘：三大指数齐涨迎圣诞 芯片股逆势走弱 Anthropic创上市新高",
+          "url": "https://www.cls.cn/detail/2572282",
+          "source": "财联社热门",
+          "ranks": [
+            3,
+            5
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[07时23分 ~ 13时21分]"
+        },
+        {
+          "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
+          "url": "https://wallstreetcn.com/articles/3788839",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时20分 ~ 13时21分]"
+        },
         {
           "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
           "url": "https://wallstreetcn.com/articles/3788746",
@@ -17,17 +40,6 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "02时31分"
-        },
-        {
-          "title": "美股收盘：三大指数齐涨迎圣诞 芯片股逆势走弱 Anthropic创上市新高",
-          "url": "https://www.cls.cn/detail/2572282",
-          "source": "财联社热门",
-          "ranks": [
-            3
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "07时23分"
         },
         {
           "title": "周四（12月24日），美股行业ETF普遍收涨，金融业ETF涨1.01%，医疗业ETF、银行业ETF、网络股指数ETF至少涨0.9%，能源业ETF、区域银行ETF、全球航空业ETF至少涨0.84%，半导体ETF跌0.67%。 2026年迄今，能源业ETF累计上涨42.55%，生物科技指数ETF涨31.77%，半导体ETF涨24.91%。",
@@ -119,7 +131,7 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时23分"
         },
@@ -183,6 +195,23 @@
       ]
     },
     {
+      "keyword_group": "谷歌 google gemini",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "Google重置Gemini配额",
+          "url": "https://search.bilibili.com/all?keyword=Google%E9%87%8D%E7%BD%AEGemini%E9%85%8D%E9%A2%9D",
+          "source": "bilibili 热搜",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时20分 ~ 13时21分]"
+        }
+      ]
+    },
+    {
       "keyword_group": "chatgpt openai",
       "match_count": 1,
       "titles": [
@@ -195,8 +224,8 @@
             6
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时31分 ~ 07时23分]"
+          "appearance_count": 4,
+          "time_info": "[02时31分 ~ 13时21分]"
         }
       ]
     },
@@ -211,7 +240,7 @@
           "ranks": [
             20
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "07时23分"
         }
