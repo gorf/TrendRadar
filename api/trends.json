@@ -1,117 +1,8 @@
 {
-  "generated_at": "2026-12-26T20:42:53.762166+08:00",
-  "total_titles_processed": 871,
+  "generated_at": "2026-12-27T01:58:35.361411+08:00",
+  "total_titles_processed": 308,
   "failed_sources": [],
   "trends": [
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "马斯克回应对其人工智能（AI）研发能力的质疑：如果让现有超级智能（SI）公司从零开始创建SpaceX和特斯拉，它们是否有能力做到？ 我当初创立OpenAI，是因为认为谷歌联合创始人拉里·佩奇对AI安全缺乏足够重视，而佩奇曾因我主张以人为本而称我为物种主义者。 后来，Anthropic又从OpenAI分拆出来。",
-          "url": "https://wallstreetcn.com/livenews/3221084",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时39分"
-        },
-        {
-          "title": "马斯克：（回应对其AI研发能力的质疑）如果让现有超级智能（SI）公司从零开始创建SpaceX和特斯拉，它们是否有能力做到？我当初创立OpenAI，是因为认为谷歌联合创始人拉里·佩奇对AI安全缺乏足够重视，而佩奇曾因我主张以人为本而称我为物种主义者。后来，Anthropic又从OpenAI分拆出来。",
-          "url": "https://flash.jin10.com/detail/20261226023921289800",
-          "source": "金十数据",
-          "ranks": [
-            6,
-            23
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[03时39分 ~ 07时48分]"
-        },
-        {
-          "title": "谷歌Antigravity正式支持中文",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8CAntigravity%E6%AD%A3%E5%BC%8F%E6%94%AF%E6%8C%81%E4%B8%AD%E6%96%87",
-          "source": "bilibili 热搜",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时39分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "金价暴跌核心原因",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=6&Refer=top",
-          "source": "微博",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[13时17分 ~ 13时18分]"
-        },
-        {
-          "title": "金价今年跌超16%，明年或将怎么走？",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34790484",
-          "source": "澎湃新闻",
-          "ranks": [
-            14
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "20时42分"
-        },
-        {
-          "title": "金价暴跌金饰还卖1095元",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E9%87%91%E9%A5%B0%E8%BF%98%E5%8D%961095%E5%85%83%23&t=31&band_rank=14&Refer=top",
-          "source": "微博",
-          "ranks": [
-            14
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "20时42分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "证监会",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
-          "url": "https://www.cls.cn/detail/2573383",
-          "source": "财联社热门",
-          "ranks": [
-            3,
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[07时48分 ~ 20时42分]"
-        },
-        {
-          "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34787473",
-          "source": "澎湃新闻",
-          "ranks": [
-            2,
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[03时39分 ~ 13时18分]"
-        }
-      ]
-    },
     {
       "keyword_group": "DeepSeek",
       "match_count": 2,
@@ -123,71 +14,93 @@
           "ranks": [
             3
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "20时42分"
+          "time_info": "01时58分"
         },
         {
           "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
           "url": "https://www.zhihu.com/question/1954971259898159605",
           "source": "知乎",
           "ranks": [
-            10
+            7
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
-          "time_info": "20时42分"
+          "time_info": "01时58分"
         }
       ]
     },
     {
       "keyword_group": "chatgpt openai",
-      "match_count": 1,
+      "match_count": 2,
       "titles": [
         {
-          "title": "怎么看 OpenAI 首次披露 7 个未发布内部模型，2026 年模型能力指数增量是去年的 2.37 倍？",
-          "url": "https://www.zhihu.com/question/2119531997949343398",
-          "source": "知乎",
+          "title": "AI狂飙引发离职潮！OpenAI等三巨头至少16人出走",
+          "url": "https://www.cls.cn/detail/2573493",
+          "source": "财联社热门",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时58分"
+        },
+        {
+          "title": "OpenAI与Anthropic撕掉普惠面具",
+          "url": "https://www.toutiao.com/trending/7723603712395972150/",
+          "source": "今日头条",
+          "ranks": [
+            30
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时58分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "金价",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "凯投宏观高级气候与大宗商品经济学家哈马德·侯赛因：从整体来看，强势美元以及美联储进一步收紧货币政策的预期仍在给黄金带来压力。展望未来，美联储的鹰派立场限制了金价短期内的上涨空间。",
+          "url": "https://flash.jin10.com/detail/20261227002732642800",
+          "source": "金十数据",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "01时58分"
+        },
+        {
+          "title": "金价今年跌超16%，明年或将怎么走？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34790484",
+          "source": "澎湃新闻",
           "ranks": [
             13
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[13时17分 ~ 13时18分]"
+          "appearance_count": 1,
+          "time_info": "01时58分"
         }
       ]
     },
     {
-      "keyword_group": "黄金",
+      "keyword_group": "证监会",
       "match_count": 1,
       "titles": [
         {
-          "title": "国内主流黄金品牌金饰价格小幅上调，逼近1100元关口",
-          "url": "https://wallstreetcn.com/livenews/3221150",
-          "source": "华尔街见闻-快讯",
+          "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
+          "url": "https://www.cls.cn/detail/2573383",
+          "source": "财联社热门",
           "ranks": [
-            18
+            1
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "13时18分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
-          "url": "https://wallstreetcn.com/articles/3788839",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "03时39分"
+          "time_info": "01时58分"
         }
       ]
     }
