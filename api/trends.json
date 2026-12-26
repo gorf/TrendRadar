@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T01:58:35.361411+08:00",
-  "total_titles_processed": 308,
+  "generated_at": "2026-12-27T05:39:53.288147+08:00",
+  "total_titles_processed": 372,
   "failed_sources": [],
   "trends": [
     {
@@ -15,8 +15,8 @@
             3
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时58分"
+          "appearance_count": 2,
+          "time_info": "[01时58分 ~ 05时39分]"
         },
         {
           "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
@@ -40,11 +40,12 @@
           "url": "https://www.cls.cn/detail/2573493",
           "source": "财联社热门",
           "ranks": [
-            12
+            12,
+            13
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时58分"
+          "appearance_count": 2,
+          "time_info": "[01时58分 ~ 05时39分]"
         },
         {
           "title": "OpenAI与Anthropic撕掉普惠面具",
@@ -64,22 +65,23 @@
       "match_count": 2,
       "titles": [
         {
+          "title": "金价今年跌超16%，明年或将怎么走？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34790484",
+          "source": "澎湃新闻",
+          "ranks": [
+            13,
+            14
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[01时58分 ~ 05时39分]"
+        },
+        {
           "title": "凯投宏观高级气候与大宗商品经济学家哈马德·侯赛因：从整体来看，强势美元以及美联储进一步收紧货币政策的预期仍在给黄金带来压力。展望未来，美联储的鹰派立场限制了金价短期内的上涨空间。",
           "url": "https://flash.jin10.com/detail/20261227002732642800",
           "source": "金十数据",
           "ranks": [
             9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时58分"
-        },
-        {
-          "title": "金价今年跌超16%，明年或将怎么走？",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34790484",
-          "source": "澎湃新闻",
-          "ranks": [
-            13
           ],
           "is_new": false,
           "appearance_count": 1,
@@ -99,8 +101,8 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "01时58分"
+          "appearance_count": 2,
+          "time_info": "[01时58分 ~ 05时39分]"
         }
       ]
     }
