@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T13:18:10.053060+08:00",
-  "total_titles_processed": 627,
+  "generated_at": "2026-12-26T20:42:53.762166+08:00",
+  "total_titles_processed": 871,
   "failed_sources": [],
   "trends": [
     {
@@ -44,9 +44,60 @@
       ]
     },
     {
+      "keyword_group": "金价",
+      "match_count": 3,
+      "titles": [
+        {
+          "title": "金价暴跌核心原因",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=6&Refer=top",
+          "source": "微博",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[13时17分 ~ 13时18分]"
+        },
+        {
+          "title": "金价今年跌超16%，明年或将怎么走？",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34790484",
+          "source": "澎湃新闻",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "20时42分"
+        },
+        {
+          "title": "金价暴跌金饰还卖1095元",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E9%87%91%E9%A5%B0%E8%BF%98%E5%8D%961095%E5%85%83%23&t=31&band_rank=14&Refer=top",
+          "source": "微博",
+          "ranks": [
+            14
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "20时42分"
+        }
+      ]
+    },
+    {
       "keyword_group": "证监会",
       "match_count": 2,
       "titles": [
+        {
+          "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
+          "url": "https://www.cls.cn/detail/2573383",
+          "source": "财联社热门",
+          "ranks": [
+            3,
+            1
+          ],
+          "is_new": false,
+          "appearance_count": 4,
+          "time_info": "[07时48分 ~ 20时42分]"
+        },
         {
           "title": "证监会就资本市场改革发展稳定相关工作与央行、国务院国资委、金融监管总局等交流",
           "url": "https://m.thepaper.cn/newsDetail_forward_34787473",
@@ -58,18 +109,34 @@
           "is_new": false,
           "appearance_count": 4,
           "time_info": "[03时39分 ~ 13时18分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "如何评价 DeepSeek 在 DeepSWE 所得 80 分中有 50 分为假阳性，修正后得分不足 GPT 一半？",
+          "url": "https://www.zhihu.com/question/2119826990555517875",
+          "source": "知乎",
+          "ranks": [
+            3
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "20时42分"
         },
         {
-          "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
-          "url": "https://www.cls.cn/detail/2573383",
-          "source": "财联社热门",
+          "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
+          "url": "https://www.zhihu.com/question/1954971259898159605",
+          "source": "知乎",
           "ranks": [
-            3,
-            1
+            10
           ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[07时48分 ~ 13时18分]"
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "20时42分"
         }
       ]
     },
@@ -91,23 +158,6 @@
       ]
     },
     {
-      "keyword_group": "金价",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "金价暴跌核心原因",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7%E6%9A%B4%E8%B7%8C%E6%A0%B8%E5%BF%83%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=6&Refer=top",
-          "source": "微博",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[13时17分 ~ 13时18分]"
-        }
-      ]
-    },
-    {
       "keyword_group": "黄金",
       "match_count": 1,
       "titles": [
@@ -118,7 +168,7 @@
           "ranks": [
             18
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "13时18分"
         }
