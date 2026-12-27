@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T05:39:53.288147+08:00",
-  "total_titles_processed": 372,
+  "generated_at": "2026-12-27T09:17:55.409383+08:00",
+  "total_titles_processed": 481,
   "failed_sources": [],
   "trends": [
     {
@@ -12,11 +12,12 @@
           "url": "https://www.zhihu.com/question/2119826990555517875",
           "source": "知乎",
           "ranks": [
-            3
+            3,
+            10
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时58分 ~ 05时39分]"
+          "appearance_count": 3,
+          "time_info": "[01时58分 ~ 09时17分]"
         },
         {
           "title": "每次都想对 DeepSeek 说谢谢是什么毛病？",
@@ -41,11 +42,12 @@
           "source": "财联社热门",
           "ranks": [
             12,
-            13
+            13,
+            11
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时58分 ~ 05时39分]"
+          "appearance_count": 3,
+          "time_info": "[01时58分 ~ 09时17分]"
         },
         {
           "title": "OpenAI与Anthropic撕掉普惠面具",
@@ -101,8 +103,8 @@
             1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[01时58分 ~ 05时39分]"
+          "appearance_count": 3,
+          "time_info": "[01时58分 ~ 09时17分]"
         }
       ]
     }
