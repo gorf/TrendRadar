@@ -1,141 +1,117 @@
 {
-  "generated_at": "2026-12-28T15:53:56.279794+08:00",
-  "total_titles_processed": 714,
+  "generated_at": "2026-12-29T02:48:04.623355+08:00",
+  "total_titles_processed": 304,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "证监会",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "周末要闻汇总：事关资本市场，证监会、央行等部门将谋划出台更多增量政策",
-          "url": "https://www.cls.cn/detail/2573663",
-          "source": "财联社热门",
-          "ranks": [
-            2,
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[04时32分 ~ 08时47分]"
-        },
-        {
-          "title": "【早报】证监会、央行等部门将谋划出台更多增量政策；商务部：对美两起贸易壁垒调查结论将适时公布",
-          "url": "https://www.cls.cn/detail/2573840",
-          "source": "财联社热门",
-          "ranks": [
-            2,
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时47分 ~ 15时53分]"
-        },
-        {
-          "title": "【早报】证监会等多部门发声！加力发挥“国家队”稳市作用；央行：完善资本市场稳市机制，提供充足流动性保障",
-          "url": "https://www.cls.cn/detail/2573383",
-          "source": "财联社热门",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时32分"
-        },
-        {
-          "title": "12月28日投资避雷针：两公司因涉嫌信披违法违规 遭证监会立案",
-          "url": "https://www.cls.cn/detail/2573884",
-          "source": "财联社热门",
-          "ranks": [
-            13
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时53分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
+      "keyword_group": "DeepSeek",
       "match_count": 3,
       "titles": [
         {
-          "title": "特朗普称美国对古巴发动军事打击，美股期指短线跳水",
-          "url": "https://wallstreetcn.com/articles/3789038",
-          "source": "华尔街见闻",
+          "title": "DeepSeek研究员：明年AI将强到无法想象",
+          "url": "https://www.toutiao.com/trending/7724325123490057770/",
+          "source": "今日头条",
           "ranks": [
-            6
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时53分"
-        },
-        {
-          "title": "周一亚市盘初，美股期货小幅走低，标普500指数期货跌0.2%，纳斯达克100指数期货跌0.3%，道指期货基本持平。",
-          "url": "https://wallstreetcn.com/livenews/3221369",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            20
+            5
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时47分"
+          "appearance_count": 2,
+          "time_info": "[02时47分 ~ 02时48分]"
         },
         {
-          "title": "美股股指期货短线跳水，纳指期货跌幅扩大至1%，标普500指数期货跌约0.5%，美元涨势扩大。特朗普表示，美国军方已对古巴发动精确打击。",
-          "url": "https://wallstreetcn.com/livenews/3221560",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            21
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时53分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "DeepSeek研究员称不能大睡",
-          "url": "https://s.weibo.com/weibo?q=DeepSeek%E7%A0%94%E7%A9%B6%E5%91%98%E7%A7%B0%E4%B8%8D%E8%83%BD%E5%A4%A7%E7%9D%A1&t=31&band_rank=8&Refer=top",
-          "source": "微博",
-          "ranks": [
-            8
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时53分"
-        },
-        {
-          "title": "DeepSeek Harness 0.4.0 首个候选版本发布，新增会话全文搜索等，哪些亮点值得关注？",
-          "url": "https://www.zhihu.com/question/2120502745593671812",
+          "title": "如何评价 Deepseek 刘胜与的年终总结《在这广袤的原野上，在这时代的浪涛中》？",
+          "url": "https://www.zhihu.com/question/2120869524287382304",
           "source": "知乎",
           "ranks": [
-            9
+            5
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时32分"
+          "appearance_count": 2,
+          "time_info": "[02时47分 ~ 02时48分]"
+        },
+        {
+          "title": "华尔街为何没出DeepSeek？",
+          "url": "https://wallstreetcn.com/articles/3789001",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时47分 ~ 02时48分]"
         }
       ]
     },
     {
       "keyword_group": "chatgpt openai",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标",
+          "url": "https://www.cls.cn/detail/2574638",
+          "source": "财联社热门",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时47分 ~ 02时48分]"
+        },
+        {
+          "title": "营收放缓、烧钱惊人、估值遇冷，OpenAI的万亿美元IPO能否如期而至？",
+          "url": "https://wallstreetcn.com/articles/3789029",
+          "source": "华尔街见闻",
+          "ranks": [
+            8
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时47分 ~ 02时48分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 2,
+      "titles": [
+        {
+          "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时47分 ~ 02时48分]"
+        },
+        {
+          "title": "美股避险情绪升温 军工、稀土概念走强 芯片板块继续承压 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2574867",
+          "source": "财联社热门",
+          "ranks": [
+            4
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时47分 ~ 02时48分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "谷歌 google gemini",
       "match_count": 1,
       "titles": [
         {
-          "title": "如何看待 OpenAI 连发 8 篇数学手稿，声称通过新的上同调理论证明完整 BSD 猜想？",
-          "url": "https://www.zhihu.com/question/2120539458550358185",
+          "title": "怎么看谷歌也开始限制 Gemini 进行部分数学研究，类似 P=NP 这样的千禧年难题不允许再研究？",
+          "url": "https://www.zhihu.com/question/2120802897441060862",
           "source": "知乎",
           "ranks": [
-            18
+            11
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "04时32分"
+          "appearance_count": 2,
+          "time_info": "[02时47分 ~ 02时48分]"
         }
       ]
     },
@@ -144,15 +120,15 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "金价大幅回落 水贝柜台前人挤人",
-          "url": "https://www.toutiao.com/trending/7723546135708647460/",
+          "title": "金价大跌16%为何金店价格还坚挺",
+          "url": "https://www.toutiao.com/trending/7724329962466971171/",
           "source": "今日头条",
           "ranks": [
-            24
+            21
           ],
           "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时47分"
+          "appearance_count": 2,
+          "time_info": "[02时47分 ~ 02时48分]"
         }
       ]
     }
