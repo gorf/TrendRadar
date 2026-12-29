@@ -1,106 +1,11 @@
 {
-  "generated_at": "2026-12-29T18:40:12.176220+08:00",
-  "total_titles_processed": 743,
+  "generated_at": "2026-12-30T02:39:57.773196+08:00",
+  "total_titles_processed": 309,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "DeepSeek",
-      "match_count": 8,
-      "titles": [
-        {
-          "title": "DeepSeek研究员：明年AI将强到无法想象",
-          "url": "https://www.toutiao.com/trending/7724325123490057770/",
-          "source": "今日头条",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时47分 ~ 02时48分]"
-        },
-        {
-          "title": "如何评价 Deepseek 刘胜与的年终总结《在这广袤的原野上，在这时代的浪涛中》？",
-          "url": "https://www.zhihu.com/question/2120869524287382304",
-          "source": "知乎",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时47分 ~ 02时48分]"
-        },
-        {
-          "title": "DeepSeek大神：明年AI将强到无法想象",
-          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%A4%A7%E7%A5%9E%EF%BC%9A%E6%98%8E%E5%B9%B4AI%E5%B0%86%E5%BC%BA%E5%88%B0%E6%97%A0%E6%B3%95%E6%83%B3%E8%B1%A1",
-          "source": "百度热搜",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "10时15分"
-        },
-        {
-          "title": "如何看待全球大模型周调用量 TOP5 中国占四席且 DeepSeek 过半，说明国产模型已经赢在使用量了吗？",
-          "url": "https://www.zhihu.com/question/2120922892573660117",
-          "source": "知乎",
-          "ranks": [
-            13,
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[10时15分 ~ 18时40分]"
-        },
-        {
-          "title": "华尔街为何没出DeepSeek？",
-          "url": "https://wallstreetcn.com/articles/3789001",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时47分 ~ 02时48分]"
-        },
-        {
-          "title": "DeepSeek崩了",
-          "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%B4%A9%E4%BA%86&t=31&band_rank=19&Refer=top",
-          "source": "微博",
-          "ranks": [
-            19
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[18时39分 ~ 18时40分]"
-        },
-        {
-          "title": "DeepSeek崩了 官方：正修复",
-          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%B4%A9%E4%BA%86+%E5%AE%98%E6%96%B9%EF%BC%9A%E6%AD%A3%E4%BF%AE%E5%A4%8D",
-          "source": "百度热搜",
-          "ranks": [
-            24
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[18时39分 ~ 18时40分]"
-        },
-        {
-          "title": "DeepSeek月内第10次故障：网页和API性能下降，对话服务等受影响",
-          "url": "https://wallstreetcn.com/livenews/3222409",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            22
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "18时40分"
-        }
-      ]
-    },
-    {
       "keyword_group": "美股",
-      "match_count": 6,
+      "match_count": 4,
       "titles": [
         {
           "title": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压",
@@ -110,221 +15,120 @@
             2
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[10时15分 ~ 18时40分]"
-        },
-        {
-          "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
-          "url": "https://wallstreetcn.com/articles/3789038",
-          "source": "华尔街见闻",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时47分 ~ 02时48分]"
-        },
-        {
-          "title": "【早报】深夜，美股、原油、黄金全线下跌；特朗普：不认为有必要对古巴采取更多行动；2家A股公司提示退市风险",
-          "url": "https://www.cls.cn/detail/2575028",
-          "source": "财联社热门",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
           "appearance_count": 1,
-          "time_info": "10时15分"
+          "time_info": "02时39分"
         },
         {
-          "title": "美股避险情绪升温 军工、稀土概念走强 芯片板块继续承压 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2574867",
+          "title": "美股网安巨头再冲历史新高 欧股剑指八连涨 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2576173",
           "source": "财联社热门",
-          "ranks": [
-            4,
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时47分 ~ 10时15分]"
-        },
-        {
-          "title": "美股收盘：美国空袭古巴引发避险情绪 三大指数集体收跌",
-          "url": "https://www.cls.cn/detail/2575017",
-          "source": "财联社热门",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "10时15分"
-        },
-        {
-          "title": "美股量子计算概念股盘前走高，IonQ Inc涨近7%，Rigetti Computing涨超4%，D-Wave Quantum涨超3%，SEALSQ Corp涨近3%。",
-          "url": "https://wallstreetcn.com/livenews/3222412",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            21
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "18时40分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "chatgpt openai",
-      "match_count": 5,
-      "titles": [
-        {
-          "title": "万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标",
-          "url": "https://www.cls.cn/detail/2574638",
-          "source": "财联社热门",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时47分 ~ 10时15分]"
-        },
-        {
-          "title": "OpenAI Codex额度重置",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%20Codex%E9%A2%9D%E5%BA%A6%E9%87%8D%E7%BD%AE",
-          "source": "bilibili 热搜",
-          "ranks": [
-            2
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "10时15分"
-        },
-        {
-          "title": "营收放缓、烧钱惊人、估值遇冷，OpenAI的万亿美元IPO能否如期而至？",
-          "url": "https://wallstreetcn.com/articles/3789029",
-          "source": "华尔街见闻",
-          "ranks": [
-            8,
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时47分 ~ 10时15分]"
-        },
-        {
-          "title": "收入缺口440亿美元！OpenAI增长放缓，万亿美元IPO面临考验",
-          "url": "https://wallstreetcn.com/articles/3789076",
-          "source": "华尔街见闻",
           "ranks": [
             9
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[18时39分 ~ 18时40分]"
+          "appearance_count": 1,
+          "time_info": "02时39分"
         },
         {
-          "title": "Anthropic、OpenAI前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升",
-          "url": "https://wallstreetcn.com/articles/3789069",
-          "source": "华尔街见闻",
+          "title": "金十图示：2026年12月29日（周二）美股热门股票行情一览（美股盘中）",
+          "url": "https://flash.jin10.com/detail/20261230013113203800",
+          "source": "金十数据",
           "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[18时39分 ~ 18时40分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 4,
-      "titles": [
-        {
-          "title": "谷歌重置Gemini额度",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E9%87%8D%E7%BD%AEGemini%E9%A2%9D%E5%BA%A6",
-          "source": "bilibili 热搜",
-          "ranks": [
-            4
+            23
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "10时15分"
+          "time_info": "02时39分"
         },
         {
-          "title": "怎么看谷歌也开始限制 Gemini 进行部分数学研究，类似 P=NP 这样的千禧年难题不允许再研究？",
-          "url": "https://www.zhihu.com/question/2120802897441060862",
-          "source": "知乎",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时47分 ~ 10时15分]"
-        },
-        {
-          "title": "谷歌出手限制AI破解加密体系",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%87%BA%E6%89%8B%E9%99%90%E5%88%B6AI%E7%A0%B4%E8%A7%A3%E5%8A%A0%E5%AF%86%E4%BD%93%E7%B3%BB",
-          "source": "bilibili 热搜",
+          "title": "金十图示：2026年12月29日（周二）热门中概股行情一览（美股盘中）",
+          "url": "https://flash.jin10.com/detail/20261230013017730800",
+          "source": "金十数据",
           "ranks": [
             24
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "10时15分"
-        },
-        {
-          "title": "Gemini4 Neon十项高难实测",
-          "url": "https://search.bilibili.com/all?keyword=Gemini4%20Neon%E5%8D%81%E9%A1%B9%E9%AB%98%E9%9A%BE%E5%AE%9E%E6%B5%8B",
-          "source": "bilibili 热搜",
-          "ranks": [
-            30
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "10时15分"
+          "time_info": "02时39分"
         }
       ]
     },
     {
-      "keyword_group": "金价",
+      "keyword_group": "美元",
       "match_count": 2,
       "titles": [
         {
-          "title": "金价大跌16%为何金店价格还坚挺",
-          "url": "https://www.toutiao.com/trending/7724329962466971171/",
-          "source": "今日头条",
+          "title": "美元指数涨至106.75，为2025年3月以来最高。 欧元兑美元跌至1.0624，创2025年3月以来新低。",
+          "url": "https://wallstreetcn.com/livenews/3222783",
+          "source": "华尔街见闻-快讯",
           "ranks": [
-            21
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时47分 ~ 02时48分]"
-        },
-        {
-          "title": "美国突袭古巴金价为何没波动",
-          "url": "https://www.toutiao.com/trending/7724371656117849609/",
-          "source": "今日头条",
-          "ranks": [
-            21
+            4
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "10时15分"
+          "time_info": "02时39分"
+        },
+        {
+          "title": "美元指数扩大涨幅至106.789，续创2025年3月以来最高水平。",
+          "url": "https://flash.jin10.com/detail/20261230021809510800",
+          "source": "金十数据",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时39分"
         }
       ]
     },
     {
-      "keyword_group": "证监会",
+      "keyword_group": "DeepSeek",
       "match_count": 1,
       "titles": [
         {
-          "title": "证监会研究推出主动ETF联接基金",
-          "url": "https://s.weibo.com/weibo?q=%E8%AF%81%E7%9B%91%E4%BC%9A%E7%A0%94%E7%A9%B6%E6%8E%A8%E5%87%BA%E4%B8%BB%E5%8A%A8ETF%E8%81%94%E6%8E%A5%E5%9F%BA%E9%87%91&t=31&band_rank=29&Refer=top",
-          "source": "微博",
+          "title": "如何看待全球大模型周调用量 TOP5 中国占四席且 DeepSeek 过半，说明国产模型已经赢在使用量了吗？",
+          "url": "https://www.zhihu.com/question/2120922892573660117",
+          "source": "知乎",
           "ranks": [
-            29
+            16
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[18时39分 ~ 18时40分]"
+          "appearance_count": 1,
+          "time_info": "02时39分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "如何看待 ChatGPT 输入框能预测用户下一句话？ 它能猜到用户要修改什么，为什么不一开始就做好？",
+          "url": "https://www.zhihu.com/question/2120977077507847315",
+          "source": "知乎",
+          "ranks": [
+            12
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时39分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美债",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "古巴局势扰动，美股半导体指数跌1%，量子计算股上涨，金油齐涨，美债下挫",
+          "url": "https://wallstreetcn.com/articles/3789121",
+          "source": "华尔街见闻",
+          "ranks": [
+            6
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "02时39分"
         }
       ]
     }
