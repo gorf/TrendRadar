@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T10:15:41.853211+08:00",
-  "total_titles_processed": 495,
+  "generated_at": "2026-12-29T18:40:12.176220+08:00",
+  "total_titles_processed": 743,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "DeepSeek",
-      "match_count": 5,
+      "match_count": 8,
       "titles": [
         {
           "title": "DeepSeek研究员：明年AI将强到无法想象",
@@ -36,9 +36,21 @@
           "ranks": [
             5
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时15分"
+        },
+        {
+          "title": "如何看待全球大模型周调用量 TOP5 中国占四席且 DeepSeek 过半，说明国产模型已经赢在使用量了吗？",
+          "url": "https://www.zhihu.com/question/2120922892573660117",
+          "source": "知乎",
+          "ranks": [
+            13,
+            16
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[10时15分 ~ 18时40分]"
         },
         {
           "title": "华尔街为何没出DeepSeek？",
@@ -52,22 +64,55 @@
           "time_info": "[02时47分 ~ 02时48分]"
         },
         {
-          "title": "如何看待全球大模型周调用量 TOP5 中国占四席且 DeepSeek 过半，说明国产模型已经赢在使用量了吗？",
-          "url": "https://www.zhihu.com/question/2120922892573660117",
-          "source": "知乎",
+          "title": "DeepSeek崩了",
+          "url": "https://s.weibo.com/weibo?q=DeepSeek%E5%B4%A9%E4%BA%86&t=31&band_rank=19&Refer=top",
+          "source": "微博",
           "ranks": [
-            13
+            19
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时39分 ~ 18时40分]"
+        },
+        {
+          "title": "DeepSeek崩了 官方：正修复",
+          "url": "https://www.baidu.com/s?wd=DeepSeek%E5%B4%A9%E4%BA%86+%E5%AE%98%E6%96%B9%EF%BC%9A%E6%AD%A3%E4%BF%AE%E5%A4%8D",
+          "source": "百度热搜",
+          "ranks": [
+            24
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时39分 ~ 18时40分]"
+        },
+        {
+          "title": "DeepSeek月内第10次故障：网页和API性能下降，对话服务等受影响",
+          "url": "https://wallstreetcn.com/livenews/3222409",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            22
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "10时15分"
+          "time_info": "18时40分"
         }
       ]
     },
     {
       "keyword_group": "美股",
-      "match_count": 5,
+      "match_count": 6,
       "titles": [
+        {
+          "title": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压",
+          "url": "https://wallstreetcn.com/articles/3789038",
+          "source": "华尔街见闻",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[10时15分 ~ 18时40分]"
+        },
         {
           "title": "美袭古巴冲击“圣诞行情”，三大美股指回落，芯片指数盘中跌超1%，稀土股大涨",
           "url": "https://wallstreetcn.com/articles/3789038",
@@ -86,18 +131,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "10时15分"
-        },
-        {
-          "title": "美袭古巴冲击“圣诞行情”，美股三大指数收跌，芯片股逆势收涨，美元走强，大宗商品承压",
-          "url": "https://wallstreetcn.com/articles/3789038",
-          "source": "华尔街见闻",
-          "ranks": [
-            2
-          ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时15分"
         },
@@ -120,9 +154,82 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时15分"
+        },
+        {
+          "title": "美股量子计算概念股盘前走高，IonQ Inc涨近7%，Rigetti Computing涨超4%，D-Wave Quantum涨超3%，SEALSQ Corp涨近3%。",
+          "url": "https://wallstreetcn.com/livenews/3222412",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            21
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时40分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 5,
+      "titles": [
+        {
+          "title": "万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标",
+          "url": "https://www.cls.cn/detail/2574638",
+          "source": "财联社热门",
+          "ranks": [
+            3
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[02时47分 ~ 10时15分]"
+        },
+        {
+          "title": "OpenAI Codex额度重置",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%20Codex%E9%A2%9D%E5%BA%A6%E9%87%8D%E7%BD%AE",
+          "source": "bilibili 热搜",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "10时15分"
+        },
+        {
+          "title": "营收放缓、烧钱惊人、估值遇冷，OpenAI的万亿美元IPO能否如期而至？",
+          "url": "https://wallstreetcn.com/articles/3789029",
+          "source": "华尔街见闻",
+          "ranks": [
+            8,
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 3,
+          "time_info": "[02时47分 ~ 10时15分]"
+        },
+        {
+          "title": "收入缺口440亿美元！OpenAI增长放缓，万亿美元IPO面临考验",
+          "url": "https://wallstreetcn.com/articles/3789076",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时39分 ~ 18时40分]"
+        },
+        {
+          "title": "Anthropic、OpenAI前研究员证词曝光：为抢发新模型降低安全标准，质疑模型安全影响晋升",
+          "url": "https://wallstreetcn.com/articles/3789069",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时39分 ~ 18时40分]"
         }
       ]
     },
@@ -137,7 +244,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时15分"
         },
@@ -159,7 +266,7 @@
           "ranks": [
             24
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时15分"
         },
@@ -170,49 +277,9 @@
           "ranks": [
             30
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时15分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "chatgpt openai",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "万亿估值承压？OpenAI收入增速放缓，Q4业绩未达内部目标",
-          "url": "https://www.cls.cn/detail/2574638",
-          "source": "财联社热门",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时47分 ~ 10时15分]"
-        },
-        {
-          "title": "OpenAI Codex额度重置",
-          "url": "https://search.bilibili.com/all?keyword=OpenAI%20Codex%E9%A2%9D%E5%BA%A6%E9%87%8D%E7%BD%AE",
-          "source": "bilibili 热搜",
-          "ranks": [
-            2
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "10时15分"
-        },
-        {
-          "title": "营收放缓、烧钱惊人、估值遇冷，OpenAI的万亿美元IPO能否如期而至？",
-          "url": "https://wallstreetcn.com/articles/3789029",
-          "source": "华尔街见闻",
-          "ranks": [
-            8,
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时47分 ~ 10时15分]"
         }
       ]
     },
@@ -238,9 +305,26 @@
           "ranks": [
             21
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时15分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "证监会",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "证监会研究推出主动ETF联接基金",
+          "url": "https://s.weibo.com/weibo?q=%E8%AF%81%E7%9B%91%E4%BC%9A%E7%A0%94%E7%A9%B6%E6%8E%A8%E5%87%BA%E4%B8%BB%E5%8A%A8ETF%E8%81%94%E6%8E%A5%E5%9F%BA%E9%87%91&t=31&band_rank=29&Refer=top",
+          "source": "微博",
+          "ranks": [
+            29
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[18时39分 ~ 18时40分]"
         }
       ]
     }
