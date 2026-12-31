@@ -1,241 +1,73 @@
 {
-  "generated_at": "2026-12-31T18:27:16.843513+08:00",
-  "total_titles_processed": 750,
+  "generated_at": "2027-01-01T02:32:16.215216+08:00",
+  "total_titles_processed": 306,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 16,
+      "match_count": 5,
       "titles": [
-        {
-          "title": "AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
-          "url": "https://wallstreetcn.com/articles/3789207",
-          "source": "华尔街见闻",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "10时20分"
-        },
         {
           "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
           "url": "https://wallstreetcn.com/articles/3789207",
           "source": "华尔街见闻",
           "ranks": [
-            1
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "18时27分"
-        },
-        {
-          "title": "【早报】连跌3天，美股、原油、黄金全线下行；美联储会议纪要：所有与会者均支持加息；“国家队”发声：坚定看好中国资本市场",
-          "url": "https://www.cls.cn/detail/2577841",
-          "source": "财联社热门",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "10时20分"
-        },
-        {
-          "title": "美股收盘：三大指数连续第三日收跌 网络安全股逆势走强 美联储纪要释放加息信号",
-          "url": "https://www.cls.cn/detail/2577822",
-          "source": "财联社热门",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "10时20分"
-        },
-        {
-          "title": "金十图示：2026年12月30日（周三）美股热门股票行情一览（美股收盘）",
-          "url": "https://flash.jin10.com/detail/20261231051022431800",
-          "source": "金十数据",
-          "ranks": [
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
-        },
-        {
-          "title": "美股三大期指小幅走高 市场静待美联储会议纪要 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2577572",
-          "source": "财联社热门",
-          "ranks": [
-            7,
-            13
+            3
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[05时55分 ~ 10时20分]"
-        },
-        {
-          "title": "布油基金收跌超2.1%，与小盘股ETF、地产ETF领跌美股大类资产类ETF",
-          "url": "https://wallstreetcn.com/livenews/3223784",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            6
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
-        },
-        {
-          "title": "金十图示：2026年12月30日（周三）热门中概股行情一览（美股收盘）",
-          "url": "https://flash.jin10.com/detail/20261231051004034800",
-          "source": "金十数据",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
-        },
-        {
-          "title": "美股全线下跌",
-          "url": "https://www.toutiao.com/trending/7725237820817673789/",
-          "source": "今日头条",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "10时20分"
+          "time_info": "[02时31分 ~ 02时32分]"
         },
         {
           "title": "美股回调到什么程度，美联储才会在意？12月纪要透露了官员的容忍度",
           "url": "https://wallstreetcn.com/articles/3789262",
           "source": "华尔街见闻",
           "ranks": [
+            7
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时31分 ~ 02时32分]"
+        },
+        {
+          "title": "美股矿业、油气板块逆势走强 网络安全牛股再冲新高 | 今夜看点",
+          "url": "https://www.cls.cn/detail/2578933",
+          "source": "财联社热门",
+          "ranks": [
             9
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时31分 ~ 02时32分]"
+        },
+        {
+          "title": "金十图示：2026年12月31日（周四）美股热门股票行情一览（美股盘中）",
+          "url": "https://flash.jin10.com/detail/20270101013649163800",
+          "source": "金十数据",
+          "ranks": [
+            10
           ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "18时27分"
+          "time_info": "02时32分"
         },
         {
-          "title": "周三（12月30日），美股行业ETF几乎全线溃败，区域银行ETF收跌1.77%，银行业ETF跌1.71%，半导体ETF跌1.55%，能源业ETF跌0.7%，全球科技股指数ETF、科技行业ETF、可选消费ETF、网络股指数ETF至多跌0.68%，全球航空业ETF涨1.19%。",
-          "url": "https://wallstreetcn.com/livenews/3223781",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
-        },
-        {
-          "title": "美股费城半导体指数跌1.5%，存储芯片指数跌1.2%，光通信网络指数跌0.8%，半导体设备指数跌1.7%，科技股七巨头指数跌1.1%、超大市值科技股指数跌0.9%。 标普500指数初步收跌0.9%，原材料、电信、公用事业、房地产板块至多跌超1.4%，科技、能源板块跌超0.6%。 纳斯达克100指数初步收跌0.8%，成分股中，Nebius集团初步收跌3.2%，核电股CEG、拉姆研究、铿腾电子、Meta、拼多多、英伟达至少跌超2.2%，SpaceX跌2%，特斯拉涨0.7%，Palantir涨2.2%，CrowdStrike、莫德纳涨3.4%，Datadog涨3.8%。",
-          "url": "https://wallstreetcn.com/livenews/3223777",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            12
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
-        },
-        {
-          "title": "美股收盘：三大股指收跌 英伟达跌超2%",
-          "url": "https://flash.jin10.com/detail/20261231050123431800",
+          "title": "金十图示：2026年12月31日（周四）热门中概股行情一览（美股盘中）",
+          "url": "https://flash.jin10.com/detail/20270101013646647800",
           "source": "金十数据",
           "ranks": [
-            14
+            11
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "05时55分"
-        },
-        {
-          "title": "美股开盘：闪迪、海力士涨超1%",
-          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E8%82%A1%E5%BC%80%E7%9B%98%EF%BC%9A%E9%97%AA%E8%BF%AA%E3%80%81%E6%B5%B7%E5%8A%9B%E5%A3%AB%E6%B6%A8%E8%B6%851%25",
-          "source": "百度热搜",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
-        },
-        {
-          "title": "周三（12月30日）纽约尾盘，彭博谷物分类指数跌0.03%，报28.9515点，美股开盘以来呈现出V形走势。 CBOT玉米期货跌0.45%，CBOT小麦期货涨0.55%。 CBOT大豆期货跌0.1%，报12.60美元/蒲式耳，豆粕期货涨0.47%，豆油期货跌1.59%。",
-          "url": "https://wallstreetcn.com/livenews/3223763",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
-        },
-        {
-          "title": "美股费城半导体指数跌2%，英伟达跌3.29%，博通跌1.80%，美光跌2.21%，英特尔跌2.01%，AMD跌1.46%，高通跌2.10%，台积电跌0.61%，阿斯麦跌0.78%。",
-          "url": "https://wallstreetcn.com/livenews/3223760",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            28
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
+          "time_info": "02时32分"
         }
       ]
     },
     {
       "keyword_group": "谷歌 google gemini",
-      "match_count": 5,
+      "match_count": 2,
       "titles": [
-        {
-          "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的 Gemini 权重是随机数？",
-          "url": "https://www.zhihu.com/question/2121637234361364601",
-          "source": "知乎",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "10时20分"
-        },
-        {
-          "title": "模型被盗引发焦虑，谷歌拉响最高警报",
-          "url": "https://news.ifeng.com/c/8zHgOFONKrf",
-          "source": "凤凰网",
-          "ranks": [
-            7,
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[05时55分 ~ 18时27分]"
-        },
-        {
-          "title": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？",
-          "url": "https://wallstreetcn.com/articles/3789192",
-          "source": "华尔街见闻",
-          "ranks": [
-            9,
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[05时55分 ~ 10时20分]"
-        },
-        {
-          "title": "谷歌两款Gemini 4代码被盗",
-          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E4%B8%A4%E6%AC%BEGemini%204%E4%BB%A3%E7%A0%81%E8%A2%AB%E7%9B%97",
-          "source": "bilibili 热搜",
-          "ranks": [
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
-        },
         {
           "title": "AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击，但黑客并未得逞",
           "url": "https://wallstreetcn.com/articles/3789259",
@@ -243,9 +75,20 @@
           "ranks": [
             10
           ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时31分 ~ 02时32分]"
+        },
+        {
+          "title": "印度推迟UPI份额上限，利好PhonePe和Google Pay",
+          "url": "https://wallstreetcn.com/livenews/3224471",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            10
+          ],
           "is_new": true,
           "appearance_count": 1,
-          "time_info": "18时27分"
+          "time_info": "02时32分"
         }
       ]
     },
@@ -254,26 +97,60 @@
       "match_count": 2,
       "titles": [
         {
-          "title": "AI担忧与美债收益率双重施压，标普年内首现“死叉”，网络安全股普涨，避险买盘推升美元",
-          "url": "https://wallstreetcn.com/articles/3789121",
-          "source": "华尔街见闻",
-          "ranks": [
-            3
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "05时55分"
-        },
-        {
-          "title": "美联储纪要公布在即，美股窄幅震荡，美债企稳，日元拉升，美油五连跌",
-          "url": "https://wallstreetcn.com/articles/3789207",
+          "title": "特朗普据报考虑再度大规模打击伊朗，油价飙升6%，美股美债跌幅扩大，纽约铜一度暴涨18%",
+          "url": "https://wallstreetcn.com/articles/3789302",
           "source": "华尔街见闻",
           "ranks": [
             4
           ],
           "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时31分 ~ 02时32分]"
+        },
+        {
+          "title": "美国两年期国债收益率涨至4.96%，创2024年5月份以来新高。 国际油价上涨之际，10年期美债收益率涨11个基点至5.1852%。",
+          "url": "https://wallstreetcn.com/livenews/3224454",
+          "source": "华尔街见闻-快讯",
+          "ranks": [
+            26
+          ],
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "05时55分"
+          "time_info": "02时32分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "证监会",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "先行赔付21条出台，证监会明确从出资到追偿全流程规范",
+          "url": "https://www.cls.cn/detail/2578915",
+          "source": "财联社热门",
+          "ranks": [
+            2
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时31分 ~ 02时32分]"
+        }
+      ]
+    },
+    {
+      "keyword_group": "DeepSeek",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "DeepSeek 比 Kimi 好在哪里？",
+          "url": "https://www.zhihu.com/question/1885121338173289950",
+          "source": "知乎",
+          "ranks": [
+            18
+          ],
+          "is_new": false,
+          "appearance_count": 2,
+          "time_info": "[02时31分 ~ 02时32分]"
         }
       ]
     },
@@ -282,16 +159,15 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "金价700多专柜1000多的原因",
-          "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E4%BB%B7700%E5%A4%9A%E4%B8%93%E6%9F%9C1000%E5%A4%9A%E7%9A%84%E5%8E%9F%E5%9B%A0%23&t=31&band_rank=13&Refer=top",
-          "source": "微博",
+          "title": "2026年周大福等金价跌超650元",
+          "url": "https://www.toutiao.com/trending/7725479583780179498/",
+          "source": "今日头条",
           "ranks": [
-            13,
-            2
+            30
           ],
           "is_new": false,
           "appearance_count": 2,
-          "time_info": "[05时55分 ~ 10时20分]"
+          "time_info": "[02时31分 ~ 02时32分]"
         }
       ]
     },
@@ -300,15 +176,15 @@
       "match_count": 1,
       "titles": [
         {
-          "title": "周三（12月30日）纽约尾盘，ICE美元指数涨0.18%，报106.997点，日内交投区间为106.697-107.020点，逼近2025年3月3日盘中最高位107.408点、当年1月13日顶部110.176点。 彭博美元指数涨0.18%，报1272.99点，日内交投区间为1269.98-1273.27点。",
-          "url": "https://wallstreetcn.com/livenews/3223765",
+          "title": "彭博美元现货指数涨超0.2%，刷新2025年3月以来盘中最高位至1275.70点，12月份迄今累计涨幅达到2.1%，四季度迄今累计涨幅达到4.6%。",
+          "url": "https://wallstreetcn.com/livenews/3224470",
           "source": "华尔街见闻-快讯",
           "ranks": [
-            23
+            11
           ],
-          "is_new": false,
+          "is_new": true,
           "appearance_count": 1,
-          "time_info": "05时55分"
+          "time_info": "02时32分"
         }
       ]
     }
