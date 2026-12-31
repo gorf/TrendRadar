@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T10:20:31.490047+08:00",
-  "total_titles_processed": 505,
+  "generated_at": "2026-12-31T18:27:16.843513+08:00",
+  "total_titles_processed": 750,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "美股",
-      "match_count": 14,
+      "match_count": 16,
       "titles": [
         {
           "title": "AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
@@ -14,9 +14,20 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
+        },
+        {
+          "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
+          "url": "https://wallstreetcn.com/articles/3789207",
+          "source": "华尔街见闻",
+          "ranks": [
+            1
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时27分"
         },
         {
           "title": "【早报】连跌3天，美股、原油、黄金全线下行；美联储会议纪要：所有与会者均支持加息；“国家队”发声：坚定看好中国资本市场",
@@ -25,7 +36,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         },
@@ -36,7 +47,7 @@
           "ranks": [
             4
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         },
@@ -92,9 +103,20 @@
           "ranks": [
             9
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
+        },
+        {
+          "title": "美股回调到什么程度，美联储才会在意？12月纪要透露了官员的容忍度",
+          "url": "https://wallstreetcn.com/articles/3789262",
+          "source": "华尔街见闻",
+          "ranks": [
+            9
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时27分"
         },
         {
           "title": "周三（12月30日），美股行业ETF几乎全线溃败，区域银行ETF收跌1.77%，银行业ETF跌1.71%，半导体ETF跌1.55%，能源业ETF跌0.7%，全球科技股指数ETF、科技行业ETF、可选消费ETF、网络股指数ETF至多跌0.68%，全球航空业ETF涨1.19%。",
@@ -166,7 +188,7 @@
     },
     {
       "keyword_group": "谷歌 google gemini",
-      "match_count": 4,
+      "match_count": 5,
       "titles": [
         {
           "title": "如何看待谷歌代码被盗后，网友发现 Hugging Face 上疑似泄露的 Gemini 权重是随机数？",
@@ -175,7 +197,7 @@
           "ranks": [
             1
           ],
-          "is_new": true,
+          "is_new": false,
           "appearance_count": 1,
           "time_info": "10时20分"
         },
@@ -188,8 +210,8 @@
             8
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[05时55分 ~ 10时20分]"
+          "appearance_count": 3,
+          "time_info": "[05时55分 ~ 18时27分]"
         },
         {
           "title": "平安夜被偷家，5TB截图疯传，谷歌到底丢了什么？最值钱的模型权重丢没丢？",
@@ -213,6 +235,17 @@
           "is_new": false,
           "appearance_count": 1,
           "time_info": "05时55分"
+        },
+        {
+          "title": "AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击，但黑客并未得逞",
+          "url": "https://wallstreetcn.com/articles/3789259",
+          "source": "华尔街见闻",
+          "ranks": [
+            10
+          ],
+          "is_new": true,
+          "appearance_count": 1,
+          "time_info": "18时27分"
         }
       ]
     },
