@@ -1,34 +1,40 @@
 {
-  "generated_at": "2027-01-01T15:59:24.114803+08:00",
-  "total_titles_processed": 682,
+  "generated_at": "2027-01-02T00:33:22.544988+08:00",
+  "total_titles_processed": 311,
   "failed_sources": [],
   "trends": [
     {
-      "keyword_group": "美股",
-      "match_count": 11,
+      "keyword_group": "美债",
+      "match_count": 2,
       "titles": [
         {
-          "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
-          "url": "https://wallstreetcn.com/articles/3789207",
+          "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
+          "url": "https://wallstreetcn.com/articles/3789302",
           "source": "华尔街见闻",
           "ranks": [
-            3
+            1
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时31分 ~ 02时32分]"
+          "appearance_count": 1,
+          "time_info": "00时33分"
         },
         {
-          "title": "美股矿业、油气板块逆势走强 网络安全牛股再冲新高 | 今夜看点",
-          "url": "https://www.cls.cn/detail/2578933",
-          "source": "财联社热门",
+          "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
+          "url": "https://wallstreetcn.com/articles/3789356",
+          "source": "华尔街见闻",
           "ranks": [
-            9
+            10
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时31分 ~ 08时09分]"
-        },
+          "appearance_count": 1,
+          "time_info": "00时33分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "美股",
+      "match_count": 2,
+      "titles": [
         {
           "title": "美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好",
           "url": "https://www.cls.cn/detail/2579083",
@@ -37,254 +43,19 @@
             6
           ],
           "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时09分 ~ 15时59分]"
-        },
-        {
-          "title": "美股回调到什么程度，美联储才会在意？12月纪要透露了官员的容忍度",
-          "url": "https://wallstreetcn.com/articles/3789262",
-          "source": "华尔街见闻",
-          "ranks": [
-            7
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时31分 ~ 02时32分]"
+          "appearance_count": 1,
+          "time_info": "00时33分"
         },
         {
           "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
           "url": "https://wallstreetcn.com/articles/3789343",
           "source": "华尔街见闻",
           "ranks": [
-            10
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时59分"
-        },
-        {
-          "title": "金十图示：2026年12月31日（周四）美股热门股票行情一览（美股盘中）",
-          "url": "https://flash.jin10.com/detail/20270101013649163800",
-          "source": "金十数据",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时32分"
-        },
-        {
-          "title": "英伟达跌落美股市值榜首 历史上类似遭遇者多在次年大幅反弹",
-          "url": "https://www.cls.cn/detail/2578949",
-          "source": "财联社热门",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时09分"
-        },
-        {
-          "title": "金十图示：2026年12月31日（周四）热门中概股行情一览（美股盘中）",
-          "url": "https://flash.jin10.com/detail/20270101013646647800",
-          "source": "金十数据",
-          "ranks": [
-            11
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时32分"
-        },
-        {
-          "title": "加拿大股市连涨四年，年度表现超美股",
-          "url": "https://wallstreetcn.com/livenews/3224540",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            14
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时09分"
-        },
-        {
-          "title": "美股三大股指全年涨幅创四年来最小",
-          "url": "https://www.toutiao.com/trending/7725607709042544189/",
-          "source": "今日头条",
-          "ranks": [
-            17
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时09分"
-        },
-        {
-          "title": "周四（12月31日），美股行业ETF几乎全线溃败，全球航空业ETF收跌3.56%，半导体ETF跌1.4%，科技行业ETF、全球科技股指数ETF至多跌1.36%，网络股指数ETF跌0.66%，能源业ETF涨0.16%。 2026年全年，能源业ETF累计上涨44.13%，生物科技指数ETF涨28.87%，半导体ETF涨20.05%，医疗业ETF、日常消费品ETF、全球科技股指数ETF、科技行业ETF至少涨13.8%，可选消费ETF则跌1.32%，全球航空业ETF、区域银行ETF、银行业ETF至多跌5.39%。",
-          "url": "https://wallstreetcn.com/livenews/3224522",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            30
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时09分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 5,
-      "titles": [
-        {
-          "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
-          "url": "https://wallstreetcn.com/articles/3789302",
-          "source": "华尔街见闻",
-          "ranks": [
-            2,
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时09分 ~ 15时59分]"
-        },
-        {
-          "title": "特朗普据报考虑再度大规模打击伊朗，油价飙升6%，美股美债跌幅扩大，纽约铜一度暴涨18%",
-          "url": "https://wallstreetcn.com/articles/3789302",
-          "source": "华尔街见闻",
-          "ranks": [
-            4
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时31分 ~ 02时32分]"
-        },
-        {
-          "title": "两年期美债收益率2026年收官日涨超13.5个基点，全年涨超151个基点",
-          "url": "https://wallstreetcn.com/livenews/3224546",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
             8
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "08时09分"
-        },
-        {
-          "title": "20年期美债ETF收跌超1.7%，领跌美股大类资产类ETF，布油基金全年涨约114%",
-          "url": "https://wallstreetcn.com/livenews/3224528",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            25
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "08时09分"
-        },
-        {
-          "title": "美国两年期国债收益率涨至4.96%，创2024年5月份以来新高。 国际油价上涨之际，10年期美债收益率涨11个基点至5.1852%。",
-          "url": "https://wallstreetcn.com/livenews/3224454",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            26
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时32分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "DeepSeek",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "DeepSeek 比 Kimi 好在哪里？",
-          "url": "https://www.zhihu.com/question/1885121338173289950",
-          "source": "知乎",
-          "ranks": [
-            18
-          ],
-          "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[02时31分 ~ 08时09分]"
-        },
-        {
-          "title": "如何评价 DeepSeek Harness 理科学习插件 DSH-Grind？",
-          "url": "https://www.zhihu.com/question/2121213492174905998",
-          "source": "知乎",
-          "ranks": [
-            17,
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[08时09分 ~ 15时59分]"
-        },
-        {
-          "title": "知情人士：元戎启行调整研发架构，前DeepSeek核心研究员阮翀职责扩大",
-          "url": "https://flash.jin10.com/detail/20270101144305483800",
-          "source": "金十数据",
-          "ranks": [
-            14
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时59分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "AI巨头接连遇袭！报道：Anthropic遭遇类似谷歌的网络攻击，但黑客并未得逞",
-          "url": "https://wallstreetcn.com/articles/3789259",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时31分 ~ 02时32分]"
-        },
-        {
-          "title": "印度推迟UPI份额上限，利好PhonePe和Google Pay",
-          "url": "https://wallstreetcn.com/livenews/3224471",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "02时32分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "chatgpt openai",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "中国男子被困柬埔寨诈骗园区，偷偷向ChatGPT求助，成功逃脱",
-          "url": "https://news.ifeng.com/c/8zKPOgPbbWh",
-          "source": "凤凰网",
-          "ranks": [
-            9
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时59分"
-        },
-        {
-          "title": "怎么看待 OpenAI 宣称证伪了宇宙监督猜想？",
-          "url": "https://www.zhihu.com/question/2122245020744996650",
-          "source": "知乎",
-          "ranks": [
-            16
-          ],
-          "is_new": true,
-          "appearance_count": 1,
-          "time_info": "15时59分"
+          "time_info": "00时33分"
         }
       ]
     },
@@ -297,46 +68,28 @@
           "url": "https://www.cls.cn/detail/2578915",
           "source": "财联社热门",
           "ranks": [
-            2,
-            5
-          ],
-          "is_new": false,
-          "appearance_count": 4,
-          "time_info": "[02时31分 ~ 15时59分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "金价",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "2026年周大福等金价跌超650元",
-          "url": "https://www.toutiao.com/trending/7725479583780179498/",
-          "source": "今日头条",
-          "ranks": [
-            30
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[02时31分 ~ 02时32分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美元",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "彭博美元现货指数涨超0.2%，刷新2025年3月以来盘中最高位至1275.70点，12月份迄今累计涨幅达到2.1%，四季度迄今累计涨幅达到4.6%。",
-          "url": "https://wallstreetcn.com/livenews/3224470",
-          "source": "华尔街见闻-快讯",
-          "ranks": [
-            11
+            7
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "02时32分"
+          "time_info": "00时33分"
+        }
+      ]
+    },
+    {
+      "keyword_group": "chatgpt openai",
+      "match_count": 1,
+      "titles": [
+        {
+          "title": "怎么看待 OpenAI 宣称证伪了宇宙监督猜想？",
+          "url": "https://www.zhihu.com/question/2122245020744996650",
+          "source": "知乎",
+          "ranks": [
+            17
+          ],
+          "is_new": false,
+          "appearance_count": 1,
+          "time_info": "00时33分"
         }
       ]
     }
