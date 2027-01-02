@@ -1,163 +1,44 @@
 {
-  "generated_at": "2027-01-02T19:14:04.184300+08:00",
-  "total_titles_processed": 833,
+  "generated_at": "2027-01-03T02:03:25.170804+08:00",
+  "total_titles_processed": 308,
   "failed_sources": [],
   "trends": [
     {
       "keyword_group": "chatgpt openai",
-      "match_count": 4,
+      "match_count": 3,
       "titles": [
         {
           "title": "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故",
           "url": "https://www.cls.cn/detail/2579291",
           "source": "财联社热门",
           "ranks": [
-            13,
             7
           ],
           "is_new": false,
-          "appearance_count": 3,
-          "time_info": "[11时13分 ~ 19时14分]"
+          "appearance_count": 1,
+          "time_info": "02时03分"
         },
         {
-          "title": "鉴于 ChatGPT 频繁重置，这是否意味着算力成本已大幅降低？",
-          "url": "https://www.zhihu.com/question/2120575641338880747",
-          "source": "知乎",
+          "title": "被曝打包上传用户隐私数据，OpenAI回应：系程序错误，已存储但未使用，正分批删除",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34837581",
+          "source": "澎湃新闻",
           "ranks": [
-            12,
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[06时37分 ~ 11时13分]"
-        },
-        {
-          "title": "怎么看待 OpenAI 宣称证伪了宇宙监督猜想？",
-          "url": "https://www.zhihu.com/question/2122245020744996650",
-          "source": "知乎",
-          "ranks": [
-            17,
-            16
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时33分 ~ 06时37分]"
-        },
-        {
-          "title": "OpenAI 确认 Codex 存在漏洞，关闭分析功能仍会上传本地代码，会带来哪些实际安全隐患？",
-          "url": "https://www.zhihu.com/question/2122214576288699715",
-          "source": "知乎",
-          "ranks": [
-            18
+            20
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "11时13分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美股",
-      "match_count": 3,
-      "titles": [
-        {
-          "title": "美股收盘：三大股指全年涨幅创四年来最小 AI交易疑虑与货币紧缩压制风险偏好",
-          "url": "https://www.cls.cn/detail/2579083",
-          "source": "财联社热门",
-          "ranks": [
-            6,
-            10,
-            13
-          ],
-          "is_new": false,
-          "appearance_count": 5,
-          "time_info": "[00时33分 ~ 19时14分]"
+          "time_info": "02时03分"
         },
         {
-          "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
-          "url": "https://wallstreetcn.com/articles/3789343",
-          "source": "华尔街见闻",
-          "ranks": [
-            8
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "00时33分"
-        },
-        {
-          "title": "2026年美股赢家输家大洗牌，能源股狂飙40%领跑，AI交易退烧、价值股逆袭",
-          "url": "https://wallstreetcn.com/articles/3789347",
-          "source": "华尔街见闻",
-          "ranks": [
-            10
-          ],
-          "is_new": false,
-          "appearance_count": 1,
-          "time_info": "06时37分"
-        }
-      ]
-    },
-    {
-      "keyword_group": "美债",
-      "match_count": 2,
-      "titles": [
-        {
-          "title": "美股四连跌收官2026、标普全年仍涨6%，油价与美铜暴涨，通胀预期重挫美债，美元全年涨超9%",
-          "url": "https://wallstreetcn.com/articles/3789302",
-          "source": "华尔街见闻",
-          "ranks": [
-            1
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时33分 ~ 06时37分]"
-        },
-        {
-          "title": "美债年末大抛售，10年期收益率逼近5.2%，创1999年来最高年终水平",
-          "url": "https://wallstreetcn.com/articles/3789356",
-          "source": "华尔街见闻",
-          "ranks": [
-            10,
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时33分 ~ 06时37分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "证监会",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "先行赔付21条出台，证监会明确从出资到追偿全流程规范",
-          "url": "https://www.cls.cn/detail/2578915",
-          "source": "财联社热门",
-          "ranks": [
-            7,
-            9
-          ],
-          "is_new": false,
-          "appearance_count": 2,
-          "time_info": "[00时33分 ~ 06时37分]"
-        }
-      ]
-    },
-    {
-      "keyword_group": "谷歌 google gemini",
-      "match_count": 1,
-      "titles": [
-        {
-          "title": "Gemini开年额度全部重置",
-          "url": "https://search.bilibili.com/all?keyword=Gemini%E5%BC%80%E5%B9%B4%E9%A2%9D%E5%BA%A6%E5%85%A8%E9%83%A8%E9%87%8D%E7%BD%AE",
+          "title": "OpenAI称找到宇宙监督猜想反例",
+          "url": "https://search.bilibili.com/all?keyword=OpenAI%E7%A7%B0%E6%89%BE%E5%88%B0%E5%AE%87%E5%AE%99%E7%9B%91%E7%9D%A3%E7%8C%9C%E6%83%B3%E5%8F%8D%E4%BE%8B",
           "source": "bilibili 热搜",
           "ranks": [
-            3
+            22
           ],
           "is_new": false,
           "appearance_count": 1,
-          "time_info": "11时13分"
+          "time_info": "02时03分"
         }
       ]
     }
